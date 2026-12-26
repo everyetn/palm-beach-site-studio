@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2044%2044'%3E%3Crect%20x='2'%20y='2'%20width='40'%20height='40'%20rx='10'%20fill='%231B1916'%20stroke='%23E0A21A'%20stroke-width='2'/%3E%3Ctext%20x='22'%20y='29'%20font-family='Georgia,serif'%20font-size='22'%20font-weight='700'%20text-anchor='middle'%20fill='%23E0A21A'%3EM%3C/text%3E%3C/svg%3E">
+  <title>Mingo Shawarma — Venezuelan &amp; Arabic Shawarma in Greenacres</title>
+  <meta name="description" content="Mingo Shawarma in Greenacres, FL: shawarmas, Barquisimeto-style pepitos, pepiwarmas, crispy chicken burgers, and Venezuelan pastelitos. Rated 4.9 from 137 reviews.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --slate: #1B1916;
+      --slate-2: #26221D;
+      --saffron: #E0A21A;
+      --saffron-2: #F0C15A;
+      --pom: #9C2F3C;
+      --spice: #C4652D;
+      --cream: #F6EBD7;
+      --muted: #CDBFA8;
+      --line: rgba(224, 162, 26, 0.35);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--slate);
+      color: var(--cream);
+      font-family: "Source Sans 3", system-ui, sans-serif;
+      line-height: 1.55;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    h1, h2, h3 { font-family: Oswald, Impact, sans-serif; font-weight: 600; letter-spacing: 0.02em; text-transform: uppercase; margin: 0; }
+
+    #pbc-preview-bar {
+      background: #100E0C;
+      color: var(--cream);
+      padding: 10px 18px;
+      display: flex; align-items: center; justify-content: center; gap: 14px; flex-wrap: wrap;
+      font-size: 13px;
+      border-bottom: 1px solid var(--saffron);
+    }
+    #pbc-preview-bar strong { color: var(--saffron); }
+    #pbc-preview-bar a { background: var(--saffron); color: #1B1916; font-weight: 700; padding: 6px 14px; }
+
+    .mashrabiya {
+      height: 18px;
+      background-color: #141210;
+      background-image:
+        linear-gradient(45deg, transparent 46%, var(--saffron) 46%, var(--saffron) 54%, transparent 54%),
+        linear-gradient(-45deg, transparent 46%, var(--pom) 46%, var(--pom) 54%, transparent 54%);
+      background-size: 18px 18px;
+      opacity: 0.9;
+    }
+
+    .wrap { width: min(1180px, calc(100% - 40px)); margin: 0 auto; }
+
+    header.site { background: #141210; border-bottom: 1px solid rgba(224,162,26,.2); }
+    .nav { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 16px 0; }
+    .brand strong { display: block; font-family: Oswald, sans-serif; font-size: 26px; letter-spacing: 0.08em; text-transform: uppercase; }
+    .brand span { display: block; color: var(--saffron); font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; }
+    nav.links { display: flex; gap: 20px; align-items: center; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; }
+    nav.links a { color: var(--muted); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-height: 46px; padding: 0 18px;
+      font-family: Oswald, sans-serif; letter-spacing: 0.08em; text-transform: uppercase; font-size: 16px;
+      border: 1px solid var(--saffron);
+    }
+    .btn-saffron { background: var(--saffron); color: #1B1916; }
+    .btn-pom { background: var(--pom); border-color: var(--pom); color: #fff; }
+    .btn-line { color: var(--cream); }
+
+    .hero { position: relative; padding: 0; }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      min-height: 640px;
+    }
+    .hero-copy {
+      padding: 64px 48px 56px 0;
+      display: flex; flex-direction: column; justify-content: center;
+    }
+    .kicker { color: var(--saffron); letter-spacing: 0.22em; text-transform: uppercase; font-size: 13px; font-weight: 700; margin: 0 0 14px; }
+    h1 { font-size: clamp(52px, 7vw, 92px); line-height: 0.88; }
+    h1 span { color: var(--saffron); display: block; }
+    h1 em { font-style: normal; color: #E7B0B4; display: block; }
+    .lede { font-size: 18px; color: var(--muted); max-width: 46ch; margin: 20px 0 26px; }
+    .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+    .hero-meta { display: flex; gap: 26px; flex-wrap: wrap; margin-top: 32px; border-top: 1px solid var(--line); padding-top: 18px; }
+    .hero-meta b { display: block; font-family: Oswald, sans-serif; font-size: 28px; color: var(--saffron-2); letter-spacing: 0.04em; }
+    .hero-meta span { color: var(--muted); font-size: 14px; }
+
+    .hero-visual { position: relative; min-height: 520px; }
+    .hero-visual img.main { width: 100%; height: 100%; object-fit: cover; position: absolute; inset: 0; }
+    .hero-visual .inset {
+      position: absolute; left: -36px; bottom: 36px;
+      width: 46%;
+      border: 6px solid var(--slate);
+      box-shadow: 0 18px 40px rgba(0,0,0,.35);
+    }
+    .hero-visual .inset img { width: 100%; height: 210px; object-fit: cover; }
+    .hero-visual .tag {
+      position: absolute; right: 18px; top: 18px;
+      background: var(--pom); color: white;
+      font-family: Oswald, sans-serif; letter-spacing: 0.08em; text-transform: uppercase;
+      padding: 10px 12px; font-size: 15px;
+    }
+
+    section { padding: 78px 0; }
+    h2 { font-size: clamp(38px, 5vw, 64px); line-height: 0.92; margin-bottom: 12px; }
+    .section-head { display: flex; justify-content: space-between; gap: 24px; align-items: end; margin-bottom: 32px; }
+    .section-head p { max-width: 46ch; color: var(--muted); margin: 0; }
+
+    .menu { background: var(--slate-2); }
+    .menu-layout { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 28px; }
+    .menu-photo { position: relative; }
+    .menu-photo img { width: 100%; height: 100%; min-height: 520px; object-fit: cover; }
+    .menu-photo span {
+      position: absolute; left: 0; bottom: 0;
+      background: var(--saffron); color: #1B1916;
+      font-family: Oswald, sans-serif; text-transform: uppercase; letter-spacing: 0.08em;
+      padding: 10px 14px;
+    }
+    .menu-list { border-top: 1px solid var(--line); }
+    .dish {
+      display: grid;
+      grid-template-columns: 72px 1fr;
+      gap: 16px;
+      padding: 18px 0;
+      border-bottom: 1px solid rgba(246, 235, 215, 0.12);
+    }
+    .dish .idx { font-family: Oswald, sans-serif; color: var(--saffron); font-size: 28px; }
+    .dish h3 { font-size: 28px; }
+    .dish p { margin: 4px 0 0; color: var(--muted); }
+
+    .plates { display: grid; grid-template-columns: 1.2fr 0.8fr 0.8fr; gap: 14px; }
+    .plates figure { margin: 0; position: relative; background: #111; }
+    .plates img { width: 100%; height: 340px; object-fit: cover; }
+    .plates figcaption {
+      position: absolute; left: 12px; bottom: 12px;
+      background: rgba(20, 16, 12, 0.82);
+      padding: 6px 10px;
+      font-family: Oswald, sans-serif; letter-spacing: 0.08em; text-transform: uppercase;
+    }
+
+    .split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0;
+      border: 1px solid var(--line);
+    }
+    .split .panel { padding: 36px; }
+    .split .panel + .panel { border-left: 1px solid var(--line); background: #211C18; }
+    .hours { width: 100%; border-collapse: collapse; }
+    .hours td { padding: 9px 0; border-bottom: 1px solid rgba(246,235,215,.12); }
+    .hours td:last-child { text-align: right; color: var(--saffron-2); }
+    .contact-stack p { color: var(--muted); }
+    .contact-stack a.big { font-family: Oswald, sans-serif; font-size: 36px; color: var(--saffron); letter-spacing: 0.04em; }
+    .socials { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 12px; }
+    .socials a { border-bottom: 1px solid var(--saffron); }
+
+    footer.site { padding: 26px 0 34px; color: var(--muted); border-top: 1px solid rgba(224,162,26,.2); }
+    footer.site .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+
+    @media (max-width: 920px) {
+      nav.links a:not(.btn) { display: none; }
+      .hero-grid, .menu-layout, .split { grid-template-columns: 1fr; }
+      .hero-copy { padding: 42px 0 28px; }
+      .hero-visual { min-height: 460px; }
+      .hero-visual .inset { left: 16px; width: 52%; }
+      .split .panel + .panel { border-left: 0; border-top: 1px solid var(--line); }
+      .plates { grid-template-columns: 1fr; }
+      .menu-photo img { min-height: 360px; }
+      .section-head { flex-direction: column; align-items: start; }
+    }
+    @media (max-width: 560px) {
+      .wrap { width: min(1180px, calc(100% - 28px)); }
+      h1 { font-size: 52px; }
+      .hero-visual { min-height: 380px; }
+    }
+  </style>
+</head>
+<body>
+  <div id="pbc-preview-bar">
+    <span>Custom preview built for <strong>Mingo Shawarma</strong></span>
+    <a href="../claim/mingo-shawarma/">Claim This Website &rarr;</a>
+  </div>
+  <div class="mashrabiya" aria-hidden="true"></div>
+
+  <header class="site">
+    <div class="wrap nav">
+      <a class="brand" href="#top">
+        <strong>Mingo Shawarma</strong>
+        <span>Greenacres · Venezuelan &amp; Arabic</span>
+      </a>
+      <nav class="links" aria-label="Primary">
+        <a href="#menu">Menu</a>
+        <a href="#plates">Plates</a>
+        <a href="#visit">Hours &amp; Visit</a>
+        <a class="btn btn-saffron" href="tel:+15617881490">Call (561) 788-1490</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="kicker">Greenacres · South Military Trail</p>
+          <h1>Caracas heat.<span>Levantine spice.</span><em>One shawarma.</em></h1>
+          <p class="lede">Mingo Shawarma brings Venezuelan and Arabic street food together: shawarmas, Barquisimeto-style pepitos, pepiwarmas, crispy chicken burgers, Venezuelan pastelitos, and a spicy sauce worth asking for.</p>
+          <div class="hero-actions">
+            <a class="btn btn-saffron" href="#menu">See the Menu</a>
+            <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Mingo+Shawarma%2C+3181+South+Military+Trail%2C+Greenacres%2C+FL+33463">Get Directions</a>
+          </div>
+          <div class="hero-meta">
+            <div><b>4.9 ★</b><span>137 reviews</span></div>
+            <div><b>Greenacres</b><span>3181 South Military Trail</span></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img class="main" src="img/hero-shawarma-plate.jpg" alt="Shawarma plate with sauces" width="1400" height="1867">
+          <div class="inset"><img src="img/shawarma-wraps.jpg" alt="Sliced shawarma wraps" width="1400" height="933"></div>
+          <div class="tag">Night street kitchen</div>
+        </div>
+      </div>
+    </section>
+    <div class="mashrabiya" aria-hidden="true"></div>
+
+    <section id="menu" class="menu">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Signature menu</p>
+            <h2>Shawarma, pepitos<br>&amp; pastelitos</h2>
+          </div>
+          <p>The menu is built around the signatures guests already know from the counter: wrapped shawarma, Barquisimeto-style pepitos, pepiwarmas, crispy chicken, and Venezuelan pastelitos.</p>
+        </div>
+        <div class="menu-layout">
+          <figure class="menu-photo">
+            <img src="img/shawarma-spit.jpg" alt="Shawarma meat roasting on a vertical spit" width="1400" height="2487">
+            <span>From the spit</span>
+          </figure>
+          <div class="menu-list">
+            <article class="dish"><div class="idx">01</div><div><h3>Shawarmas</h3><p>Seasoned meat, wrapped and served with the sauces that make the plate.</p></div></article>
+            <article class="dish"><div class="idx">02</div><div><h3>Pepitos</h3><p>Barquisimeto-style pepitos, a Venezuelan street-food signature.</p></div></article>
+            <article class="dish"><div class="idx">03</div><div><h3>Pepiwarmas</h3><p>The house crossover of pepito and shawarma.</p></div></article>
+            <article class="dish"><div class="idx">04</div><div><h3>Crispy chicken burgers</h3><p>Crisp chicken, stacked and served hot.</p></div></article>
+            <article class="dish"><div class="idx">05</div><div><h3>Venezuelan pastelitos</h3><p>Golden pastelitos, a classic Venezuelan bite.</p></div></article>
+            <article class="dish"><div class="idx">06</div><div><h3>Spicy sauce</h3><p>The spicy sauce regulars mention alongside the shawarma.</p></div></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="plates">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker">From the kitchen</p>
+            <h2>Plates worth the trip</h2>
+          </div>
+          <p>Call ahead at (561) 788-1490 or message @mingoshawarma on Instagram.</p>
+        </div>
+        <div class="plates">
+          <figure>
+            <img src="img/mezze-platter.jpg" alt="Middle Eastern mezze platter with dips" width="1400" height="1750">
+            <figcaption>Platters &amp; sauces</figcaption>
+          </figure>
+          <figure>
+            <img src="img/crispy-chicken.jpg" alt="Crispy fried chicken burger with fries" width="1400" height="1120">
+            <figcaption>Crispy chicken</figcaption>
+          </figure>
+          <figure>
+            <img src="img/shawarma-wraps.jpg" alt="Shawarma wraps cut open" width="1400" height="933">
+            <figcaption>Shawarma wraps</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit">
+      <div class="wrap split">
+        <div class="panel">
+          <p class="kicker">Hours</p>
+          <h2>When to come</h2>
+          <table class="hours">
+            <tr><td>Monday</td><td>5:00 PM – 10:00 PM</td></tr>
+            <tr><td>Tuesday</td><td>Closed</td></tr>
+            <tr><td>Wednesday – Thursday</td><td>5:00 PM – 10:00 PM</td></tr>
+            <tr><td>Friday</td><td>5:00 PM – 11:00 PM</td></tr>
+            <tr><td>Saturday – Sunday</td><td>9:00 AM – 11:00 AM &amp; 5:00 PM – 11:00 PM</td></tr>
+          </table>
+        </div>
+        <div class="panel contact-stack">
+          <p class="kicker">Find Mingo</p>
+          <h2>Greenacres</h2>
+          <p>3181 South Military Trail<br>Greenacres, FL 33463</p>
+          <p><a class="big" href="tel:+15617881490">(561) 788-1490</a></p>
+          <p><a href="mailto:mingoshawarma@gmail.com">mingoshawarma@gmail.com</a></p>
+          <p><a class="btn btn-pom" href="https://www.google.com/maps/search/?api=1&amp;query=Mingo+Shawarma%2C+3181+South+Military+Trail%2C+Greenacres%2C+FL+33463">Open in Google Maps</a></p>
+          <div class="socials">
+            <a href="https://www.instagram.com/mingoshawarma/">Instagram @mingoshawarma</a>
+            <a href="https://www.facebook.com/Mingoshawarma/">Facebook</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <span>Mingo Shawarma · Greenacres, FL</span>
+      <span>4.9 ★ · 137 reviews</span>
+    </div>
+  </footer>
+</body>
+</html>

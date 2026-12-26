@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2044%2044'%3E%3Crect%20x='2'%20y='2'%20width='40'%20height='40'%20rx='10'%20fill='%233A241C'%20stroke='%23C9A45C'%20stroke-width='2'/%3E%3Ctext%20x='22'%20y='29'%20font-family='Georgia,serif'%20font-size='22'%20font-weight='700'%20text-anchor='middle'%20fill='%23C9A45C'%3ES%3C/text%3E%3C/svg%3E">
+  <title>Las Delicias De Sandra — Custom Cakes in Lake Worth Beach</title>
+  <meta name="description" content="Custom cakes, cupcakes, Dominican guava cake, flans, and birthday cakes by Las Delicias De Sandra in Lake Worth Beach, FL. Rated 5.0 from 58 reviews.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ivory: #FBF6EE;
+      --cream: #F3EADC;
+      --champagne: #B8924A;
+      --gold: #C9A45C;
+      --blush: #E8C9C4;
+      --rose: #C98B86;
+      --espresso: #3A241C;
+      --cocoa: #5C4036;
+      --line: rgba(58, 36, 28, 0.16);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--ivory);
+      color: var(--espresso);
+      font-family: Outfit, system-ui, sans-serif;
+      font-weight: 400;
+      line-height: 1.6;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    h1, h2, h3, .serif { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 600; }
+
+    #pbc-preview-bar {
+      background: #2A1812;
+      color: #FBF6EE;
+      padding: 10px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      font-size: 13px;
+      letter-spacing: 0.02em;
+      border-bottom: 1px solid var(--champagne);
+    }
+    #pbc-preview-bar strong { color: #E8C98A; font-weight: 600; }
+    #pbc-preview-bar a {
+      background: var(--champagne);
+      color: #2A1812;
+      font-weight: 600;
+      padding: 6px 14px;
+      letter-spacing: 0.04em;
+    }
+
+    .wrap { width: min(1180px, calc(100% - 40px)); margin: 0 auto; }
+
+    header.site {
+      border-bottom: 1px solid var(--line);
+      background: rgba(251, 246, 238, 0.94);
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 18px 0;
+    }
+    .brand { display: flex; flex-direction: column; }
+    .brand .mark {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 28px;
+      letter-spacing: 0.01em;
+      line-height: 1;
+    }
+    .brand .mark em { font-style: italic; color: var(--champagne); }
+    .brand small {
+      margin-top: 4px;
+      font-size: 11px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--cocoa);
+    }
+    nav.links { display: flex; gap: 22px; align-items: center; font-size: 14px; }
+    nav.links a { color: var(--cocoa); }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 46px;
+      padding: 0 20px;
+      border: 1px solid var(--espresso);
+      font-size: 13px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      font-weight: 500;
+    }
+    .btn-fill { background: var(--espresso); color: var(--ivory); }
+    .btn-gold { background: var(--champagne); border-color: var(--champagne); color: #2A1812; }
+    .btn-ghost { background: transparent; }
+
+    .hero { padding: 54px 0 28px; }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 12px;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--champagne);
+      font-weight: 500;
+    }
+    .eyebrow::before { content: ""; width: 42px; height: 1px; background: var(--champagne); }
+    h1 {
+      font-size: clamp(46px, 6.4vw, 84px);
+      line-height: 0.92;
+      margin: 16px 0 18px;
+      letter-spacing: -0.02em;
+    }
+    h1 em { font-style: italic; color: var(--rose); font-weight: 500; }
+    .lede { font-size: 18px; color: var(--cocoa); max-width: 46ch; margin: 0 0 26px; }
+    .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+    .rating-line {
+      margin-top: 28px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      display: flex;
+      gap: 28px;
+      flex-wrap: wrap;
+      font-size: 14px;
+      color: var(--cocoa);
+    }
+    .rating-line b {
+      display: block;
+      font-family: "Cormorant Garamond", serif;
+      font-size: 28px;
+      color: var(--espresso);
+      font-weight: 600;
+      line-height: 1;
+    }
+
+    .hero-photo { position: relative; }
+    .hero-photo .frame {
+      position: absolute;
+      inset: 18px -18px -18px 18px;
+      border: 1px solid var(--champagne);
+      pointer-events: none;
+    }
+    .hero-photo img {
+      width: 100%;
+      height: 620px;
+      object-fit: cover;
+      object-position: center 30%;
+      position: relative;
+    }
+    .hero-photo figcaption {
+      position: absolute;
+      left: 18px;
+      bottom: 18px;
+      background: var(--ivory);
+      padding: 10px 14px;
+      font-family: "Cormorant Garamond", serif;
+      font-style: italic;
+      font-size: 18px;
+    }
+
+    .ribbon {
+      margin-top: 36px;
+      background: var(--espresso);
+      color: var(--ivory);
+      overflow: hidden;
+    }
+    .ribbon-inner {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+    }
+    .ribbon-inner div {
+      padding: 18px 16px;
+      border-right: 1px solid rgba(251, 246, 238, 0.16);
+      text-align: center;
+      font-size: 13px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+    .ribbon-inner div:last-child { border-right: 0; }
+
+    section { padding: 84px 0; }
+    .section-kicker {
+      font-size: 12px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--champagne);
+      margin: 0 0 8px;
+    }
+    h2 { font-size: clamp(36px, 4.5vw, 58px); line-height: 0.98; margin: 0 0 14px; }
+    h2 em { font-style: italic; font-weight: 500; color: var(--rose); }
+    .section-intro { max-width: 58ch; color: var(--cocoa); margin: 0 0 36px; }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: 1.3fr 0.85fr 0.85fr;
+      grid-template-rows: 280px 280px;
+      gap: 16px;
+    }
+    .gallery figure { margin: 0; position: relative; overflow: hidden; background: var(--cream); }
+    .gallery img { width: 100%; height: 100%; object-fit: cover; }
+    .gallery .tall { grid-row: span 2; }
+    .gallery figcaption {
+      position: absolute;
+      left: 0; right: 0; bottom: 0;
+      padding: 28px 16px 14px;
+      background: linear-gradient(transparent, rgba(42, 24, 18, 0.72));
+      color: #fff;
+      font-family: "Cormorant Garamond", serif;
+      font-size: 22px;
+    }
+
+    .offerings { background: var(--cream); }
+    .offer-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 48px;
+      align-items: start;
+    }
+    .flavor-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+    .flavor-list li {
+      display: grid;
+      grid-template-columns: 56px 1fr;
+      gap: 16px;
+      padding: 18px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .flavor-list .num {
+      font-family: "Cormorant Garamond", serif;
+      font-style: italic;
+      font-size: 28px;
+      color: var(--champagne);
+    }
+    .flavor-list h3 { margin: 0 0 4px; font-size: 28px; }
+    .flavor-list p { margin: 0; color: var(--cocoa); }
+
+    .order { background: var(--ivory); }
+    .order-grid {
+      display: grid;
+      grid-template-columns: 0.85fr 1.15fr;
+      gap: 36px;
+      align-items: stretch;
+    }
+    .order-aside {
+      background: var(--espresso);
+      color: var(--ivory);
+      padding: 36px 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 100%;
+    }
+    .order-aside h2 { color: var(--ivory); }
+    .order-aside p { color: #E7D8C8; }
+    .order-aside a.phone {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 36px;
+      color: #E8C98A;
+    }
+    form.inquiry {
+      background: #fff;
+      border: 1px solid var(--line);
+      padding: 32px;
+    }
+    .fields { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    label { display: flex; flex-direction: column; gap: 6px; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--cocoa); }
+    label.full { grid-column: 1 / -1; }
+    input, select, textarea {
+      font: inherit;
+      letter-spacing: 0;
+      text-transform: none;
+      color: var(--espresso);
+      border: 1px solid var(--line);
+      background: var(--ivory);
+      padding: 12px 12px;
+      min-height: 46px;
+    }
+    textarea { min-height: 110px; resize: vertical; }
+    .form-status { display: none; margin-top: 14px; color: var(--cocoa); }
+    .form-status.show { display: block; }
+
+    .visit-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 28px;
+    }
+    .visit-card { border-top: 2px solid var(--champagne); padding-top: 18px; }
+    .hours { width: 100%; border-collapse: collapse; }
+    .hours td { padding: 10px 0; border-bottom: 1px solid var(--line); }
+    .hours td:last-child { text-align: right; }
+    .socials { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 16px; }
+    .socials a { border-bottom: 1px solid var(--champagne); padding-bottom: 2px; }
+
+    footer.site {
+      background: var(--espresso);
+      color: #E7D8C8;
+      padding: 28px 0;
+      font-size: 14px;
+    }
+    footer.site .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+
+    @media (max-width: 900px) {
+      nav.links a:not(.btn) { display: none; }
+      .hero-grid, .offer-grid, .order-grid, .visit-grid { grid-template-columns: 1fr; }
+      .hero-photo img { height: 460px; }
+      .hero-photo .frame { inset: 12px -10px -12px 12px; }
+      .gallery { grid-template-columns: 1fr 1fr; grid-template-rows: 320px 220px 220px; }
+      .gallery .tall { grid-column: span 2; grid-row: auto; }
+      .ribbon-inner { grid-template-columns: 1fr 1fr; }
+      .ribbon-inner div:nth-child(2) { border-right: 0; }
+      section { padding: 60px 0; }
+    }
+    @media (max-width: 560px) {
+      .wrap { width: min(1180px, calc(100% - 28px)); }
+      .gallery { grid-template-columns: 1fr; grid-template-rows: none; }
+      .gallery .tall { grid-column: auto; }
+      .gallery figure { height: 280px; }
+      .fields { grid-template-columns: 1fr; }
+      .hero-photo img { height: 380px; }
+      h1 { font-size: 48px; }
+    }
+  </style>
+</head>
+<body>
+  <div id="pbc-preview-bar">
+    <span>Custom preview built for <strong>Las Delicias De Sandra</strong></span>
+    <a href="../claim/las-delicias-de-sandra/">Claim This Website &rarr;</a>
+  </div>
+
+  <header class="site">
+    <div class="wrap nav">
+      <a class="brand" href="#top">
+        <span class="mark">Las Delicias <em>De Sandra</em></span>
+        <small>Custom cakes · Lake Worth Beach</small>
+      </a>
+      <nav class="links" aria-label="Primary">
+        <a href="#gallery">Gallery</a>
+        <a href="#offerings">Offerings</a>
+        <a href="#order">Order Inquiry</a>
+        <a href="#visit">Visit</a>
+        <a class="btn btn-fill" href="tel:+15618563839">Call (561) 856-3839</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Lake Worth Beach · Custom cake bakery</p>
+          <h1>Celebration cakes, <em>made to order</em> with a Dominican touch.</h1>
+          <p class="lede">Las Delicias De Sandra creates custom cakes, cupcakes, Dominican guava cake, flans, and birthday cakes for the moments worth gathering around. Pasteles personalizados, hechos con cariño.</p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="#order">Start a Cake Inquiry</a>
+            <a class="btn btn-ghost" href="#gallery">View the Gallery</a>
+          </div>
+          <div class="rating-line">
+            <div><b>5.0 ★</b>58 local reviews</div>
+            <div><b>Lake Worth Beach</b>722 Lynwood Drive</div>
+          </div>
+        </div>
+        <figure class="hero-photo">
+          <span class="frame" aria-hidden="true"></span>
+          <img src="img/hero-tiered-cake.jpg" alt="Elegant tiered celebration cake with floral decoration" width="1400" height="2100">
+          <figcaption>Custom cakes for birthdays &amp; celebrations</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="ribbon" aria-hidden="true">
+      <div class="wrap ribbon-inner">
+        <div>Custom Cakes</div>
+        <div>Cupcakes</div>
+        <div>Guava Cake</div>
+        <div>Flans</div>
+      </div>
+    </div>
+
+    <section id="gallery">
+      <div class="wrap">
+        <p class="section-kicker">The cake gallery</p>
+        <h2>A portfolio of <em>sweet occasions</em></h2>
+        <p class="section-intro">From tiered celebration cakes to cupcakes and caramel flan, the work is visual. These photographs show the kind of bakery craft customers come looking for — call or message to talk through your own design.</p>
+        <div class="gallery">
+          <figure class="tall">
+            <img src="img/floral-tiered-cake.jpg" alt="Tall tiered cake decorated with flowers" width="1400" height="2100">
+            <figcaption>Tiered celebration cakes</figcaption>
+          </figure>
+          <figure>
+            <img src="img/celebration-cake.jpg" alt="Colorful decorated celebration cake" width="1400" height="2100">
+            <figcaption>Birthday cakes</figcaption>
+          </figure>
+          <figure>
+            <img src="img/cupcakes.jpg" alt="Cupcakes with pink frosting" width="1400" height="933">
+            <figcaption>Cupcakes</figcaption>
+          </figure>
+          <figure>
+            <img src="img/flan.jpg" alt="Caramel flan dessert on a plate" width="1400" height="2100">
+            <figcaption>Flans</figcaption>
+          </figure>
+          <figure>
+            <img src="img/hero-tiered-cake.jpg" alt="White tiered cake with flowers" width="1400" height="2100">
+            <figcaption>Custom designs</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="offerings" class="offerings">
+      <div class="wrap offer-grid">
+        <div>
+          <p class="section-kicker">From the bakery</p>
+          <h2>Signature <em>offerings</em></h2>
+          <p class="section-intro">A Dominican-style custom cake shop in Lake Worth Beach, known for celebration cakes and classic sweets. Ask about flavors, fillings, and timing when you inquire.</p>
+          <a class="btn btn-fill" href="tel:+15618563839">Call to Order · (561) 856-3839</a>
+        </div>
+        <ol class="flavor-list">
+          <li><span class="num">01</span><div><h3>Custom cakes</h3><p>Cakes designed around your celebration, from birthdays to family gatherings.</p></div></li>
+          <li><span class="num">02</span><div><h3>Birthday cakes</h3><p>Festive cakes made for the guest of honor and the table that gathers around them.</p></div></li>
+          <li><span class="num">03</span><div><h3>Cupcakes</h3><p>Individual sweets for parties, gifts, and smaller celebrations.</p></div></li>
+          <li><span class="num">04</span><div><h3>Dominican guava cake</h3><p>A Dominican favorite, alongside the custom cake work.</p></div></li>
+          <li><span class="num">05</span><div><h3>Flans</h3><p>Silky caramel flan for dessert tables and sweet cravings.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="order" class="order">
+      <div class="wrap order-grid">
+        <aside class="order-aside">
+          <div>
+            <p class="section-kicker" style="color:#E8C98A">Custom cake inquiry</p>
+            <h2>Tell Sandra about your cake.</h2>
+            <p>Share the occasion, the date, and what you have in mind. The inquiry opens an email to the bakery so you can send the details directly.</p>
+          </div>
+          <div>
+            <p>Prefer to talk?</p>
+            <a class="phone" href="tel:+15618563839">(561) 856-3839</a>
+            <p><a href="mailto:sandraconsuegra69@gmail.com">sandraconsuegra69@gmail.com</a></p>
+          </div>
+        </aside>
+        <form class="inquiry" id="cakeForm">
+          <div class="fields">
+            <label>Your name <input name="name" required autocomplete="name"></label>
+            <label>Phone or email <input name="contact" required></label>
+            <label>Occasion
+              <select name="occasion">
+                <option>Birthday cake</option>
+                <option>Custom celebration cake</option>
+                <option>Cupcakes</option>
+                <option>Dominican guava cake</option>
+                <option>Flan</option>
+              </select>
+            </label>
+            <label>Date needed <input name="date" type="text" placeholder="Month, day"></label>
+            <label class="full">Cake details <textarea name="details" placeholder="Flavors, size, colors, or inspiration"></textarea></label>
+          </div>
+          <p style="margin:18px 0 0"><button class="btn btn-gold" type="submit">Email This Inquiry</button></p>
+          <p class="form-status" id="cakeStatus">Your email app should open with the inquiry addressed to Sandra. If it does not, email sandraconsuegra69@gmail.com or call (561) 856-3839.</p>
+        </form>
+      </div>
+    </section>
+
+    <section id="visit">
+      <div class="wrap visit-grid">
+        <div class="visit-card">
+          <p class="section-kicker">Visit &amp; contact</p>
+          <h2>Lake Worth Beach</h2>
+          <p>722 Lynwood Drive<br>Lake Worth Beach, FL 33461</p>
+          <p><a href="tel:+15618563839">(561) 856-3839</a><br><a href="mailto:sandraconsuegra69@gmail.com">sandraconsuegra69@gmail.com</a></p>
+          <p><a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Las+Delicias+De+Sandra%2C+722+Lynwood+Drive%2C+Lake+Worth+Beach%2C+FL+33461">Get Directions</a></p>
+          <div class="socials">
+            <a href="https://www.instagram.com/las.delicias.de.sandra/">Instagram @las.delicias.de.sandra</a>
+            <a href="https://www.facebook.com/Sandra.delights">Facebook</a>
+          </div>
+        </div>
+        <div class="visit-card">
+          <p class="section-kicker">Hours</p>
+          <h2>Bakery hours</h2>
+          <table class="hours">
+            <tr><td>Monday</td><td>Closed</td></tr>
+            <tr><td>Tuesday – Saturday</td><td>9:00 AM – 4:00 PM</td></tr>
+            <tr><td>Sunday</td><td>9:00 AM – 11:00 AM</td></tr>
+          </table>
+          <p style="color:var(--cocoa)">Rated 5.0 from 58 reviews.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <span>Las Delicias De Sandra · Lake Worth Beach, FL</span>
+      <span>(561) 856-3839</span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("cakeForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      var f = e.target;
+      var body = [
+        "Name: " + f.name.value,
+        "Contact: " + f.contact.value,
+        "Occasion: " + f.occasion.value,
+        "Date needed: " + f.date.value,
+        "Details: " + f.details.value
+      ].join("\n");
+      window.location.href = "mailto:sandraconsuegra69@gmail.com?subject=" + encodeURIComponent("Custom cake inquiry") + "&body=" + encodeURIComponent(body);
+      document.getElementById("cakeStatus").classList.add("show");
+    });
+  </script>
+</body>
+</html>

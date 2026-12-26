@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2044%2044'%3E%3Crect%20x='2'%20y='2'%20width='40'%20height='40'%20rx='10'%20fill='%231E1712'%20stroke='%23E25A1C'%20stroke-width='2'/%3E%3Ctext%20x='22'%20y='29'%20font-family='Georgia,serif'%20font-size='15'%20font-weight='700'%20text-anchor='middle'%20fill='%23E25A1C'%3EGA%3C/text%3E%3C/svg%3E">
+  <title>GA's Smokin BBQ — Barbecue &amp; Catering in Boynton Beach</title>
+  <meta name="description" content="GA's Smokin BBQ in Boynton Beach, FL: smoked jerk chicken, pulled pork, ribs, brisket, and catering for events. Rated 4.8 from 102 reviews.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --hickory: #1E1712;
+      --bark: #2C221B;
+      --ember: #E25A1C;
+      --ember-2: #F08A3A;
+      --parchment: #F3E6CC;
+      --paper: #F7EEDD;
+      --smoke: #CDBBA0;
+      --ink: #241C16;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: "Source Sans 3", system-ui, sans-serif; line-height: 1.55; }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    h1, h2, h3 { font-family: "Zilla Slab", Georgia, serif; font-weight: 700; margin: 0; line-height: 0.95; }
+
+    #pbc-preview-bar {
+      background: #120E0B; color: var(--parchment);
+      padding: 10px 18px; display: flex; align-items: center; justify-content: center; gap: 14px; flex-wrap: wrap;
+      font-size: 13px; border-bottom: 2px solid var(--ember);
+    }
+    #pbc-preview-bar strong { color: var(--ember-2); }
+    #pbc-preview-bar a { background: var(--ember); color: #fff; font-weight: 700; padding: 6px 14px; }
+
+    .wrap { width: min(1160px, calc(100% - 40px)); margin: 0 auto; }
+    header.site { background: var(--hickory); color: var(--parchment); }
+    .nav { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 16px 0; }
+    .brand strong { display: block; font-family: "Zilla Slab", serif; font-size: 28px; letter-spacing: 0.02em; }
+    .brand span { display: block; color: var(--ember-2); font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; }
+    nav.links { display: flex; gap: 18px; align-items: center; font-weight: 700; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-height: 46px; padding: 0 18px; font-weight: 700; border: 2px solid transparent;
+    }
+    .btn-ember { background: var(--ember); color: white; }
+    .btn-paper { background: var(--parchment); color: var(--ink); }
+    .btn-line { border-color: currentColor; }
+
+    .hero {
+      background:
+        linear-gradient(90deg, rgba(30,23,18,.92) 0%, rgba(30,23,18,.72) 48%, rgba(30,23,18,.35) 100%),
+        url("img/smoker-grill.jpg") center/cover;
+      color: var(--parchment);
+      min-height: 640px;
+      display: flex;
+      align-items: flex-end;
+    }
+    .hero-inner { padding: 72px 0 56px; width: min(1160px, calc(100% - 40px)); margin: 0 auto; }
+    .kicker { margin: 0 0 12px; color: var(--ember-2); letter-spacing: 0.2em; text-transform: uppercase; font-size: 13px; font-weight: 700; }
+    h1 { font-size: clamp(52px, 8vw, 104px); max-width: 12ch; }
+    h1 span { color: var(--ember-2); }
+    .lede { max-width: 48ch; font-size: 18px; color: #E7D7BE; margin: 18px 0 24px; }
+    .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+    .hero-facts { display: flex; gap: 28px; flex-wrap: wrap; margin-top: 28px; }
+    .hero-facts b { display: block; font-family: "Zilla Slab", serif; font-size: 28px; }
+    .hero-facts span { color: var(--smoke); font-size: 14px; }
+
+    .wood {
+      height: 14px;
+      background: repeating-linear-gradient(90deg, #3A2A1E 0 18px, #2A1D15 18px 22px, #4A3424 22px 40px);
+    }
+
+    section { padding: 78px 0; }
+    h2 { font-size: clamp(38px, 5vw, 64px); margin-bottom: 12px; }
+    .intro { max-width: 58ch; color: #5C4A3C; margin: 0 0 28px; }
+
+    .story {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 36px;
+      align-items: center;
+    }
+    .story figure { margin: 0; position: relative; }
+    .story img { width: 100%; height: 520px; object-fit: cover; }
+    .story .stamp {
+      position: absolute; right: -8px; bottom: 24px;
+      background: var(--ember); color: white;
+      font-family: "Zilla Slab", serif; font-size: 22px;
+      padding: 12px 16px;
+    }
+
+    .menu { background: var(--hickory); color: var(--parchment); }
+    .menu .intro { color: var(--smoke); }
+    .menu-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 22px; }
+    .menu-list { border-top: 1px solid rgba(243,230,204,.2); }
+    .menu-list article {
+      display: grid; grid-template-columns: 1fr; gap: 4px;
+      padding: 18px 0; border-bottom: 1px solid rgba(243,230,204,.16);
+    }
+    .menu-list h3 { font-size: 32px; color: var(--ember-2); }
+    .menu-list p { margin: 0; color: var(--smoke); }
+    .menu-photos { display: grid; grid-template-rows: 1fr 1fr; gap: 12px; }
+    .menu-photos img { width: 100%; height: 240px; object-fit: cover; }
+
+    .cater {
+      background: var(--parchment);
+    }
+    .cater-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: start; }
+    form {
+      background: var(--paper);
+      border: 2px solid var(--ink);
+      padding: 24px;
+      display: grid; gap: 12px;
+    }
+    label { display: grid; gap: 6px; font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
+    input, select, textarea {
+      font: inherit; padding: 12px; border: 1px solid #CDBBA0; background: white; min-height: 46px;
+    }
+    textarea { min-height: 100px; }
+    .status { display: none; margin: 0; }
+    .status.show { display: block; }
+
+    .visit { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 22px; }
+    .visit article { border-top: 6px solid var(--ember); padding-top: 16px; }
+    .hours-note {
+      background: var(--hickory); color: var(--parchment); padding: 22px;
+    }
+    .socials { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 12px; }
+    .socials a { border-bottom: 2px solid var(--ember); font-weight: 700; }
+
+    footer.site { background: var(--hickory); color: var(--smoke); padding: 24px 0; }
+    footer.site .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+
+    @media (max-width: 900px) {
+      nav.links a:not(.btn) { display: none; }
+      .story, .menu-grid, .cater-grid, .visit { grid-template-columns: 1fr; }
+      .story img { height: 380px; }
+      .hero { min-height: 560px; }
+    }
+    @media (max-width: 560px) {
+      .wrap, .hero-inner { width: min(1160px, calc(100% - 28px)); }
+      h1 { font-size: 52px; }
+    }
+  </style>
+</head>
+<body>
+  <div id="pbc-preview-bar">
+    <span>Custom preview built for <strong>GA's Smokin BBQ</strong></span>
+    <a href="../claim/gas-smokin-bbq/">Claim This Website &rarr;</a>
+  </div>
+
+  <header class="site">
+    <div class="wrap nav">
+      <a class="brand" href="#top">
+        <strong>GA's Smokin BBQ</strong>
+        <span>Boynton Beach · Smokehouse &amp; Catering</span>
+      </a>
+      <nav class="links" aria-label="Primary">
+        <a href="#story">The Pit</a>
+        <a href="#menu">Menu</a>
+        <a href="#catering">Catering</a>
+        <a href="#visit">Visit</a>
+        <a class="btn btn-ember" href="tel:+15617243753">Call (561) 724-3753</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-inner">
+        <p class="kicker">Boynton Beach · Flavor Pict Road</p>
+        <h1>Low smoke. <span>Heavy bark.</span></h1>
+        <p class="lede">GA's Smokin BBQ smokes jerk chicken, pulled pork, ribs, and brisket, and caters events around the Palm Beaches. Rated 4.8 from 102 reviews.</p>
+        <div class="hero-actions">
+          <a class="btn btn-ember" href="#catering">Catering Inquiry</a>
+          <a class="btn btn-line" href="#menu">See the Smokehouse Menu</a>
+        </div>
+        <div class="hero-facts">
+          <div><b>4.8 ★</b><span>102 reviews</span></div>
+          <div><b>Catering</b><span>Events &amp; gatherings</span></div>
+        </div>
+      </div>
+    </section>
+    <div class="wood" aria-hidden="true"></div>
+
+    <section id="story">
+      <div class="wrap story">
+        <figure>
+          <img src="img/hero-ribs.jpg" alt="Barbecue ribs with smoky sauce" width="1400" height="933">
+          <div class="stamp">From the pit</div>
+        </figure>
+        <div>
+          <p class="kicker">Pitmaster craft</p>
+          <h2>Smoke, time, and a plate worth the wait.</h2>
+          <p class="intro">This is a smokehouse built around the meats people come back for: smoked jerk chicken, pulled pork, ribs, and brisket. GA's Smokin BBQ is a Palm Beaches chamber member and takes catering and event requests.</p>
+          <a class="btn btn-ember" href="tel:+15617243753">Call (561) 724-3753</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="menu">
+      <div class="wrap">
+        <p class="kicker">Smokehouse menu</p>
+        <h2>What comes off the smoker</h2>
+        <p class="intro">Call or DM for today's availability. Hours can vary by day.</p>
+        <div class="menu-grid">
+          <div class="menu-list">
+            <article><h3>Smoked jerk chicken</h3><p>Jerk seasoning, smoked until the skin and spice settle in.</p></article>
+            <article><h3>Pulled pork</h3><p>Slow-smoked pork, pulled and ready for the plate or the sandwich.</p></article>
+            <article><h3>Ribs</h3><p>Smoked ribs with the bark and sauce of a proper barbecue plate.</p></article>
+            <article><h3>Brisket</h3><p>Sliced smoked brisket, the center of a smokehouse spread.</p></article>
+          </div>
+          <div class="menu-photos">
+            <img src="img/jerk-chicken.jpg" alt="Grilled chicken with plantains and rice" width="1400" height="934">
+            <img src="img/brisket.jpg" alt="Sliced barbecue brisket on a cutting board" width="1400" height="933">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="catering" class="cater">
+      <div class="wrap cater-grid">
+        <div>
+          <p class="kicker">Catering &amp; events</p>
+          <h2>Bring the smoke to the gathering.</h2>
+          <p class="intro">GA's Smokin BBQ caters events. Share the date, headcount, and what you want on the table, then call (561) 724-3753 or message @gasmokinbbq to confirm. This form does not send by itself.</p>
+          <img src="img/pulled-pork.jpg" alt="Pulled pork sandwich" width="1400" height="2099" style="width:100%;height:280px;object-fit:cover">
+        </div>
+        <form id="caterForm">
+          <label>Name <input name="name" required></label>
+          <label>Phone or email <input name="contact" required></label>
+          <label>Event date <input name="date" placeholder="Month, day"></label>
+          <label>Guest count <input name="guests" placeholder="Approximate number"></label>
+          <label>What are you planning?
+            <select name="type">
+              <option>Catering</option>
+              <option>Event</option>
+              <option>Pickup order</option>
+            </select>
+          </label>
+          <label>Notes <textarea name="notes" placeholder="Menu ideas, timing, location"></textarea></label>
+          <button class="btn btn-ember" type="submit">Prepare Catering Request</button>
+          <p class="status" id="caterStatus">Please call (561) 724-3753 or DM @gasmokinbbq on Instagram to send your catering request. This form does not submit online.</p>
+        </form>
+      </div>
+    </section>
+
+    <section id="visit">
+      <div class="wrap visit">
+        <article>
+          <p class="kicker">Find the smoke</p>
+          <h2>Boynton Beach</h2>
+          <p>6694-6698 Flavor Pict Rd<br>Boynton Beach, FL 33437</p>
+          <p><a href="tel:+15617243753">(561) 724-3753</a></p>
+          <p><a class="btn btn-ember" href="https://www.google.com/maps/search/?api=1&amp;query=GA%27s+Smokin+BBQ%2C+6694-6698+Flavor+Pict+Rd%2C+Boynton+Beach%2C+FL+33437">Get Directions</a></p>
+          <div class="socials">
+            <a href="https://www.instagram.com/gasmokinbbq/">Instagram @gasmokinbbq</a>
+            <a href="https://www.facebook.com/people/Gasmokin-BBQ/61584613471146/">Facebook</a>
+          </div>
+        </article>
+        <article class="hours-note">
+          <p class="kicker">Hours</p>
+          <h2>Call or DM for today's hours</h2>
+          <p>GA's keeps limited days, and published schedules differ. Call (561) 724-3753 or message @gasmokinbbq before you head over.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <span>GA's Smokin BBQ · Boynton Beach, FL</span>
+      <span>4.8 ★ · 102 reviews</span>
+    </div>
+  </footer>
+  <script>
+    document.getElementById("caterForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      document.getElementById("caterStatus").classList.add("show");
+    });
+  </script>
+</body>
+</html>

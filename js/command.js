@@ -142,6 +142,7 @@ function render(list) {
       <div class="stripe"></div>
       <div class="card-body">
         <h2>${biz.business_name}</h2>
+        <p class="meta">Batch ${biz.batch || 1}</p>
         <p class="meta">${biz.city} · ${biz.niche} · ${biz.rating} ★ · ${biz.review_count} reviews</p>
         <div class="chips">
           ${chip(Boolean(biz.email), "Email on file", "No public email")}
@@ -182,7 +183,7 @@ async function main() {
     <div class="stat"><b>${all.length}</b><span>Finished previews</span></div>
     <div class="stat"><b>${all.filter(b => b.email).length}</b><span>Public emails</span></div>
     <div class="stat"><b>${all.filter(b => b.archetype === "restaurant").length}</b><span>Food businesses</span></div>
-    <div class="stat"><b>${all.filter(b => b.archetype === "beauty").length}</b><span>Barbershops</span></div>
+    <div class="stat"><b>${all.filter(b => b.archetype === "beauty").length}</b><span>Barbers &amp; salons</span></div>
   `;
 
   const apply = () => {

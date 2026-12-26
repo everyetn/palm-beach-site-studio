@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2044%2044'%3E%3Crect%20x='2'%20y='2'%20width='40'%20height='40'%20rx='10'%20fill='%231A2A24'%20stroke='%23C6A46A'%20stroke-width='2'/%3E%3Ctext%20x='22'%20y='29'%20font-family='Georgia,serif'%20font-size='15'%20font-weight='700'%20text-anchor='middle'%20fill='%23C6A46A'%3ESD%3C/text%3E%3C/svg%3E">
+  <title>Steep Dreams Coffee Bar — Coffee, Tea &amp; Kava in Lake Park</title>
+  <meta name="description" content="Steep Dreams Coffee Bar in Lake Park, FL: salted banana latte, banana brulee latte, French toast latte, botanical teas, kava and kratom infusions, matcha lemonade, bagels, and smoothies. Rated 4.9 from 79 reviews.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --sage: #24382F;
+      --forest: #1A2A24;
+      --espresso: #2A211C;
+      --oat: #EFE6D6;
+      --cream: #F7F1E6;
+      --leaf: #8AA58A;
+      --gold: #C6A46A;
+      --muted: #C9BBA6;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--forest); color: var(--oat); font-family: Figtree, system-ui, sans-serif; line-height: 1.6; }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    h1, h2, h3 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 500; margin: 0; line-height: 0.95; }
+
+    #pbc-preview-bar {
+      background: #101814; color: var(--oat);
+      padding: 10px 18px; display: flex; align-items: center; justify-content: center; gap: 14px; flex-wrap: wrap;
+      font-size: 13px; border-bottom: 1px solid var(--gold);
+    }
+    #pbc-preview-bar strong { color: var(--gold); }
+    #pbc-preview-bar a { background: var(--gold); color: #1A2A24; font-weight: 700; padding: 6px 14px; }
+
+    .wrap { width: min(1140px, calc(100% - 40px)); margin: 0 auto; }
+    header.site { border-bottom: 1px solid rgba(239,230,214,.12); }
+    .nav { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 18px 0; }
+    .brand strong { display: block; font-family: "Cormorant Garamond", serif; font-size: 30px; font-style: italic; }
+    .brand span { display: block; color: var(--leaf); font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; }
+    nav.links { display: flex; gap: 18px; align-items: center; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-height: 46px; padding: 0 18px; border: 1px solid var(--gold); font-weight: 600;
+    }
+    .btn-gold { background: var(--gold); color: #1A2A24; }
+    .btn-line { color: var(--oat); }
+
+    .hero { padding: 48px 0 20px; }
+    .hero-grid { display: grid; grid-template-columns: 0.95fr 1.05fr; gap: 28px; align-items: stretch; }
+    .hero-copy { display: flex; flex-direction: column; justify-content: center; padding: 20px 0; }
+    .kicker { margin: 0 0 14px; color: var(--gold); letter-spacing: 0.22em; text-transform: uppercase; font-size: 12px; font-weight: 700; }
+    h1 { font-size: clamp(52px, 7vw, 92px); }
+    h1 em { font-style: italic; color: var(--leaf); }
+    .lede { color: var(--muted); font-size: 18px; max-width: 46ch; margin: 18px 0 24px; }
+    .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+    .facts { display: flex; gap: 26px; flex-wrap: wrap; margin-top: 28px; padding-top: 18px; border-top: 1px solid rgba(239,230,214,.14); }
+    .facts b { display: block; font-family: "Cormorant Garamond", serif; font-size: 30px; }
+
+    .hero-visual { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 12px; min-height: 560px; }
+    .hero-visual img { width: 100%; height: 100%; object-fit: cover; }
+    .hero-visual .stack { display: grid; grid-template-rows: 1fr 1fr; gap: 12px; }
+    .hero-visual figure { margin: 0; position: relative; overflow: hidden; }
+    .hero-visual figcaption {
+      position: absolute; left: 12px; bottom: 12px;
+      background: rgba(26, 42, 36, 0.78);
+      padding: 6px 10px;
+      font-family: "Cormorant Garamond", serif;
+      font-style: italic;
+      font-size: 18px;
+    }
+
+    section { padding: 78px 0; }
+    h2 { font-size: clamp(40px, 5vw, 64px); margin-bottom: 12px; }
+    .intro { color: var(--muted); max-width: 58ch; margin: 0 0 28px; }
+
+    .menu { background: var(--espresso); }
+    .apothecary { border-top: 1px solid rgba(198,164,106,.35); }
+    .apothecary article {
+      display: grid;
+      grid-template-columns: 180px 1fr;
+      gap: 18px;
+      padding: 18px 0;
+      border-bottom: 1px solid rgba(239,230,214,.12);
+    }
+    .apothecary .kind { color: var(--gold); letter-spacing: 0.14em; text-transform: uppercase; font-size: 12px; font-weight: 700; padding-top: 8px; }
+    .apothecary h3 { font-size: 32px; }
+    .apothecary p { margin: 4px 0 0; color: var(--muted); }
+
+    .lounge { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 18px; align-items: stretch; }
+    .lounge img { width: 100%; height: 100%; min-height: 360px; object-fit: cover; }
+    .lounge .note {
+      background: var(--sage);
+      padding: 32px;
+      display: flex; flex-direction: column; justify-content: center;
+    }
+
+    .visit { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .visit article { border: 1px solid rgba(239,230,214,.14); padding: 26px; }
+    .hours-call {
+      font-family: "Cormorant Garamond", serif;
+      font-style: italic;
+      font-size: 36px;
+      color: var(--gold);
+      margin: 8px 0;
+    }
+    .socials { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 12px; }
+    .socials a { border-bottom: 1px solid var(--gold); }
+
+    footer.site { padding: 24px 0 34px; color: var(--muted); border-top: 1px solid rgba(239,230,214,.12); }
+    footer.site .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+
+    @media (max-width: 900px) {
+      nav.links a:not(.btn) { display: none; }
+      .hero-grid, .lounge, .visit { grid-template-columns: 1fr; }
+      .hero-visual { min-height: 420px; }
+      .apothecary article { grid-template-columns: 1fr; gap: 4px; }
+    }
+    @media (max-width: 560px) {
+      .wrap { width: min(1140px, calc(100% - 28px)); }
+      .hero-visual { grid-template-columns: 1fr; }
+      .hero-visual .stack { grid-template-rows: 200px 200px; }
+      h1 { font-size: 52px; }
+    }
+  </style>
+</head>
+<body>
+  <div id="pbc-preview-bar">
+    <span>Custom preview built for <strong>Steep Dreams Coffee Bar</strong></span>
+    <a href="../claim/steep-dreams-coffee/">Claim This Website &rarr;</a>
+  </div>
+
+  <header class="site">
+    <div class="wrap nav">
+      <a class="brand" href="#top">
+        <strong>Steep Dreams</strong>
+        <span>Coffee · Tea · Kava · Lake Park</span>
+      </a>
+      <nav class="links" aria-label="Primary">
+        <a href="#menu">Drinks</a>
+        <a href="#events">Events</a>
+        <a href="#visit">Visit</a>
+        <a class="btn btn-gold" href="tel:+15613247063">Call (561) 324-7063</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="kicker">Lake Park · Federal Highway</p>
+          <h1>A botanical lounge for <em>coffee, tea &amp; kava.</em></h1>
+          <p class="lede">Steep Dreams Coffee Bar pours signature lattes, botanical teas, kava and kratom infusions, matcha lemonade, bagels, and smoothies — and hosts community events in Lake Park.</p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="#menu">See the Drink Menu</a>
+            <a class="btn btn-line" href="#visit">Hours &amp; Visit</a>
+          </div>
+          <div class="facts">
+            <div><b>4.9 ★</b><span>79 reviews</span></div>
+            <div><b>Lake Park</b><span>811 Federal Highway</span></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <figure>
+            <img src="img/hero-latte.jpg" alt="Latte art in a coffee cup" width="1400" height="2100">
+            <figcaption>Signature lattes</figcaption>
+          </figure>
+          <div class="stack">
+            <figure>
+              <img src="img/matcha.jpg" alt="Matcha latte being poured" width="1400" height="2100">
+              <figcaption>Matcha</figcaption>
+            </figure>
+            <figure>
+              <img src="img/botanical-tea.jpg" alt="Glass teacup with herbal tea and leaves" width="1400" height="1867">
+              <figcaption>Botanical tea</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="menu">
+      <div class="wrap">
+        <p class="kicker">Apothecary menu</p>
+        <h2>Coffee, tea, kava</h2>
+        <p class="intro">A drink list with a little ceremony: banana lattes, botanical teas, kava, and the small plates that go with a slow afternoon or a late conversation.</p>
+        <div class="apothecary">
+          <article><div class="kind">Coffee</div><div><h3>Salted banana latte</h3><p>One of the signature lattes on the Steep Dreams menu.</p></div></article>
+          <article><div class="kind">Coffee</div><div><h3>Banana brûlée latte</h3><p>A banana brulee latte, rich and dessert-like.</p></div></article>
+          <article><div class="kind">Coffee</div><div><h3>French toast latte</h3><p>A French toast latte for anyone who wants the drink to taste like breakfast.</p></div></article>
+          <article><div class="kind">Tea</div><div><h3>Botanical teas</h3><p>Botanical teas, steeped for the lounge.</p></div></article>
+          <article><div class="kind">Kava</div><div><h3>Kava &amp; kratom infusions</h3><p>Kava and kratom infusions alongside the coffee and tea list.</p></div></article>
+          <article><div class="kind">Tea</div><div><h3>Matcha lemonade</h3><p>Matcha lemonade, bright and cold.</p></div></article>
+          <article><div class="kind">Kitchen</div><div><h3>Bagels &amp; smoothies</h3><p>Bagels and smoothies to go with the drinks.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="events">
+      <div class="wrap lounge">
+        <img src="img/lounge-evening.jpg" alt="Coffee shop glowing in the evening" width="1400" height="810">
+        <div class="note">
+          <p class="kicker">Community events</p>
+          <h2>Come for the cup. Stay for the room.</h2>
+          <p class="intro">Steep Dreams hosts community events, including socials such as a golf social. Check Instagram @steepdreamscoffeebar or call for what is coming up.</p>
+          <a class="btn btn-gold" href="https://www.instagram.com/steepdreamscoffeebar/">See Events on Instagram</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit">
+      <div class="wrap visit">
+        <article>
+          <p class="kicker">Visit</p>
+          <h2>Lake Park</h2>
+          <p>811 Federal Highway<br>Lake Park, FL 33403</p>
+          <p><a href="tel:+15613247063">(561) 324-7063</a></p>
+          <p><a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Steep+Dreams+Coffee+Bar%2C+811+Federal+Highway%2C+Lake+Park%2C+FL+33403">Get Directions</a></p>
+          <div class="socials">
+            <a href="https://www.instagram.com/steepdreamscoffeebar/">Instagram @steepdreamscoffeebar</a>
+            <a href="https://www.facebook.com/p/Steep-Dreams-61595913872161/">Facebook</a>
+          </div>
+        </article>
+        <article>
+          <p class="kicker">Hours</p>
+          <h2>Today's hours</h2>
+          <p class="hours-call">Call or DM for Today's Hours</p>
+          <p class="intro">Published hours differ from one listing to another, so the surest answer is a call to (561) 324-7063 or a DM to @steepdreamscoffeebar.</p>
+          <img src="img/bagel-coffee.jpg" alt="Bagel and coffee on a cafe table" width="1400" height="786" style="width:100%;height:180px;object-fit:cover">
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <span>Steep Dreams Coffee Bar · Lake Park, FL</span>
+      <span>4.9 ★ · 79 reviews</span>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2044%2044'%3E%3Crect%20x='2'%20y='2'%20width='40'%20height='40'%20rx='10'%20fill='%232C2824'%20stroke='%23CDB892'%20stroke-width='2'/%3E%3Ctext%20x='22'%20y='29'%20font-family='Georgia,serif'%20font-size='22'%20font-weight='700'%20text-anchor='middle'%20fill='%23CDB892'%3EH%3C/text%3E%3C/svg%3E">
+  <title>Hali D Salon &amp; Nail Spa — Palm Beach Gardens</title>
+  <meta name="description" content="Hali D Salon &amp; Nail Spa in Palm Beach Gardens: pedicures with massage, manicures, nail services, and hair salon services. Walk-ins welcome. Rated 4.7 from 194 reviews.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --alabaster: #F6F3EE;
+      --stone: #EBE6DE;
+      --champagne: #CDB892;
+      --eucalyptus: #8A9A8B;
+      --taupe: #6E6258;
+      --ink: #2C2824;
+      --line: rgba(44, 40, 36, 0.14);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--alabaster); color: var(--ink); font-family: Jost, system-ui, sans-serif; font-weight: 400; line-height: 1.65; }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    h1, h2, h3 { font-family: Italiana, "Times New Roman", serif; font-weight: 400; margin: 0; line-height: 0.95; }
+
+    #pbc-preview-bar {
+      background: #2C2824; color: var(--alabaster);
+      padding: 10px 18px; display: flex; align-items: center; justify-content: center; gap: 14px; flex-wrap: wrap;
+      font-size: 13px; border-bottom: 1px solid var(--champagne);
+    }
+    #pbc-preview-bar strong { color: var(--champagne); }
+    #pbc-preview-bar a { background: var(--champagne); color: #2C2824; font-weight: 600; padding: 6px 14px; }
+
+    .wrap { width: min(1120px, calc(100% - 48px)); margin: 0 auto; }
+    header.site { border-bottom: 1px solid var(--line); }
+    .nav { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 22px 0; }
+    .brand strong { display: block; font-family: Italiana, serif; font-size: 30px; letter-spacing: 0.04em; }
+    .brand span { display: block; color: var(--taupe); font-size: 11px; letter-spacing: 0.24em; text-transform: uppercase; }
+    nav.links { display: flex; gap: 22px; align-items: center; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-height: 46px; padding: 0 20px;
+      border: 1px solid var(--ink);
+      letter-spacing: 0.14em; text-transform: uppercase; font-size: 12px;
+    }
+    .btn-ink { background: var(--ink); color: var(--alabaster); }
+    .btn-champ { background: var(--champagne); border-color: var(--champagne); color: var(--ink); }
+
+    .hero { padding: 36px 0 10px; }
+    .hero-top {
+      display: flex; justify-content: space-between; gap: 16px; align-items: end;
+      border-bottom: 1px solid var(--champagne);
+      padding-bottom: 16px; margin-bottom: 28px;
+    }
+    .kicker { margin: 0; color: var(--taupe); letter-spacing: 0.24em; text-transform: uppercase; font-size: 12px; }
+    h1 { font-size: clamp(52px, 8vw, 108px); letter-spacing: 0.01em; }
+    .hero-grid { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 36px; align-items: end; padding-bottom: 36px; }
+    .lede { font-size: 18px; color: var(--taupe); max-width: 38ch; }
+    .hero-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 22px; }
+    .hero-photo img { width: 100%; height: 620px; object-fit: cover; object-position: center 20%; }
+    .meta-row {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+    }
+    .meta-row div { padding: 18px 8px; }
+    .meta-row div + div { border-left: 1px solid var(--line); }
+    .meta-row b { display: block; font-family: Italiana, serif; font-size: 32px; font-weight: 400; }
+    .meta-row span { color: var(--taupe); font-size: 14px; }
+
+    section { padding: 84px 0; }
+    h2 { font-size: clamp(42px, 5.5vw, 72px); margin-bottom: 14px; }
+    .intro { color: var(--taupe); max-width: 54ch; margin: 0 0 32px; }
+
+    .services { display: grid; grid-template-columns: 1fr 1fr; gap: 0 48px; }
+    .services article {
+      display: grid;
+      grid-template-columns: 48px 1fr;
+      gap: 12px;
+      padding: 22px 0;
+      border-top: 1px solid var(--line);
+    }
+    .services .n { font-family: Italiana, serif; font-size: 28px; color: var(--champagne); }
+    .services h3 { font-size: 32px; margin-bottom: 6px; }
+    .services p { margin: 0; color: var(--taupe); }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: 1.3fr 0.7fr;
+      grid-template-rows: 260px 260px;
+      gap: 14px;
+    }
+    .gallery figure { margin: 0; overflow: hidden; background: var(--stone); position: relative; }
+    .gallery img { width: 100%; height: 100%; object-fit: cover; }
+    .gallery .tall { grid-row: span 2; }
+    .gallery figcaption {
+      position: absolute; left: 14px; bottom: 12px;
+      background: rgba(246,243,238,.9);
+      padding: 6px 10px;
+      letter-spacing: 0.12em; text-transform: uppercase; font-size: 11px;
+    }
+
+    .book {
+      background: var(--stone);
+    }
+    .book-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: center; }
+    .book a.phone { font-family: Italiana, serif; font-size: 48px; display: block; margin: 8px 0 16px; }
+    .book img { width: 100%; height: 420px; object-fit: cover; }
+
+    .visit { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+    .hours { width: 100%; border-collapse: collapse; }
+    .hours td { padding: 10px 0; border-bottom: 1px solid var(--line); }
+    .hours td:last-child { text-align: right; }
+    .socials { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 12px; }
+    .socials a { border-bottom: 1px solid var(--champagne); }
+
+    footer.site { border-top: 1px solid var(--line); padding: 26px 0 36px; color: var(--taupe); }
+    footer.site .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+
+    @media (max-width: 900px) {
+      nav.links a:not(.btn) { display: none; }
+      .hero-grid, .services, .book-grid, .visit, .gallery { grid-template-columns: 1fr; }
+      .hero-photo img, .book img { height: 420px; }
+      .gallery { grid-template-rows: none; }
+      .gallery .tall { grid-row: auto; }
+      .gallery figure { height: 280px; }
+      .meta-row { grid-template-columns: 1fr; }
+      .meta-row div + div { border-left: 0; border-top: 1px solid var(--line); }
+      .hero-top { flex-direction: column; align-items: start; }
+    }
+    @media (max-width: 560px) {
+      .wrap { width: min(1120px, calc(100% - 28px)); }
+      h1 { font-size: 56px; }
+    }
+  </style>
+</head>
+<body>
+  <div id="pbc-preview-bar">
+    <span>Custom preview built for <strong>Hali D Salon &amp; Nail Spa</strong></span>
+    <a href="../claim/hali-d-salon/">Claim This Website &rarr;</a>
+  </div>
+
+  <header class="site">
+    <div class="wrap nav">
+      <a class="brand" href="#top">
+        <strong>Hali D</strong>
+        <span>Salon &amp; Nail Spa · Palm Beach Gardens</span>
+      </a>
+      <nav class="links" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#book">Book</a>
+        <a href="#visit">Visit</a>
+        <a class="btn btn-ink" href="tel:+15615577557">Call (561) 557-7557</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-top">
+          <p class="kicker">Palm Beach Gardens · PGA Boulevard</p>
+          <p class="kicker">Walk-ins welcome</p>
+        </div>
+        <h1>Quiet luxury,<br>beautifully finished.</h1>
+        <div class="hero-grid">
+          <div>
+            <p class="lede">Hali D Salon &amp; Nail Spa offers pedicures with massage, manicures, nail services, and hair salon services in Palm Beach Gardens.</p>
+            <div class="hero-actions">
+              <a class="btn btn-ink" href="tel:+15615577557">Call to Book</a>
+              <a class="btn" href="#services">Service Menu</a>
+            </div>
+          </div>
+          <figure class="hero-photo">
+            <img src="img/hero-manicure.jpg" alt="Hands with a professional manicure" width="1400" height="2487">
+          </figure>
+        </div>
+        <div class="meta-row">
+          <div><b>4.7</b><span>194 reviews</span></div>
+          <div><b>Walk-ins</b><span>Welcome</span></div>
+          <div><b>Nails &amp; hair</b><span>Salon and spa services</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="wrap">
+        <p class="kicker">Service menu</p>
+        <h2>Nails, spa, hair</h2>
+        <p class="intro">A calm menu of nail and hair services. Call for current pricing and availability.</p>
+        <div class="services">
+          <article><span class="n">01</span><div><h3>Pedicures with massage</h3><p>Pedicure care with massage, for a slower spa visit.</p></div></article>
+          <article><span class="n">02</span><div><h3>Manicures</h3><p>Manicures finished with care and a polished result.</p></div></article>
+          <article><span class="n">03</span><div><h3>Nail services</h3><p>Nail services for everyday polish and special occasions.</p></div></article>
+          <article><span class="n">04</span><div><h3>Hair salon services</h3><p>Hair salon services alongside the nail spa.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" style="padding-top:0">
+      <div class="wrap">
+        <p class="kicker">The studio</p>
+        <h2>A gallery of calm</h2>
+        <div class="gallery">
+          <figure class="tall">
+            <img src="img/salon-interior.jpg" alt="Nail salon interior with modern decor" width="1400" height="788">
+            <figcaption>Salon interior</figcaption>
+          </figure>
+          <figure>
+            <img src="img/nail-art.jpg" alt="Professional manicure with artistic nail designs" width="1400" height="2100">
+            <figcaption>Nail art</figcaption>
+          </figure>
+          <figure>
+            <img src="img/pedicure.jpg" alt="Relaxing spa pedicure" width="1400" height="933">
+            <figcaption>Pedicure</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="book" class="book">
+      <div class="wrap book-grid">
+        <div>
+          <p class="kicker">Appointments</p>
+          <h2>Call to book</h2>
+          <p class="intro">Walk-ins are welcome. For a reserved time, call the salon.</p>
+          <a class="phone" href="tel:+15615577557">(561) 557-7557</a>
+          <a class="btn btn-champ" href="tel:+15615577557">Call Hali D</a>
+        </div>
+        <img src="img/hair-salon.jpg" alt="Modern hair salon interior" width="1400" height="2489">
+      </div>
+    </section>
+
+    <section id="visit">
+      <div class="wrap visit">
+        <div>
+          <p class="kicker">Visit</p>
+          <h2>Palm Beach Gardens</h2>
+          <p>2401 PGA Boulevard #168<br>Palm Beach Gardens, FL 33410</p>
+          <p><a href="tel:+15615577557">(561) 557-7557</a></p>
+          <p><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Hali+D+Salon+%26+Nail+Spa%2C+2401+PGA+Boulevard+%23168%2C+Palm+Beach+Gardens%2C+FL+33410">Get Directions</a></p>
+          <div class="socials">
+            <a href="https://www.instagram.com/halidsalon/">Instagram @halidsalon</a>
+            <a href="https://www.facebook.com/p/HALI-D-Salon-Nail-Spa-100054433272295/">Facebook</a>
+          </div>
+        </div>
+        <div>
+          <p class="kicker">Hours</p>
+          <h2>Salon hours</h2>
+          <table class="hours">
+            <tr><td>Monday – Saturday</td><td>9:00 AM – 7:00 PM</td></tr>
+            <tr><td>Sunday</td><td>10:00 AM – 5:00 PM</td></tr>
+          </table>
+          <p>Walk-ins welcome.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <span>Hali D Salon &amp; Nail Spa · Palm Beach Gardens</span>
+      <span>4.7 ★ · 194 reviews</span>
+    </div>
+  </footer>
+</body>
+</html>

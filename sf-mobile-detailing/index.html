@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2044%2044'%3E%3Crect%20x='2'%20y='2'%20width='40'%20height='40'%20rx='10'%20fill='%2307090C'%20stroke='%232F6BFF'%20stroke-width='2'/%3E%3Ctext%20x='22'%20y='29'%20font-family='Georgia,serif'%20font-size='15'%20font-weight='700'%20text-anchor='middle'%20fill='%232F6BFF'%3ESF%3C/text%3E%3C/svg%3E">
+  <title>South Florida Mobile Express Detailing — Boynton Beach</title>
+  <meta name="description" content="Mobile detailing, ceramic coating, window tinting, paint correction, and deep cleaning from South Florida Mobile Express Detailing in Boynton Beach. Rated 5.0 from 208 reviews. Operating since 2007.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --obsidian: #07090C;
+      --panel: #10141A;
+      --chrome: #C9D1D8;
+      --silver: #8E99A4;
+      --cobalt: #2F6BFF;
+      --cobalt-2: #7EA2FF;
+      --line: rgba(201, 209, 216, 0.18);
+      --text: #E7EDF2;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--obsidian);
+      color: var(--text);
+      font-family: Manrope, system-ui, sans-serif;
+      line-height: 1.55;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    h1, h2, h3 { font-family: "Saira Condensed", sans-serif; font-weight: 600; letter-spacing: 0.01em; text-transform: uppercase; margin: 0; line-height: 0.9; }
+
+    #pbc-preview-bar {
+      background: #050608;
+      color: var(--chrome);
+      padding: 10px 18px;
+      display: flex; align-items: center; justify-content: center; gap: 14px; flex-wrap: wrap;
+      font-size: 13px;
+      border-bottom: 1px solid rgba(47, 107, 255, 0.55);
+    }
+    #pbc-preview-bar strong { color: #fff; }
+    #pbc-preview-bar a { background: var(--cobalt); color: white; font-weight: 700; padding: 6px 14px; }
+
+    .wrap { width: min(1200px, calc(100% - 40px)); margin: 0 auto; }
+    header.site {
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(7, 9, 12, 0.92);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(10px);
+    }
+    .nav { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 14px 0; }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand .slash {
+      width: 10px; height: 36px;
+      background: linear-gradient(180deg, #F4F7FA, #8E99A4 45%, #2F6BFF);
+      transform: skewX(-18deg);
+    }
+    .brand strong { display: block; font-family: "Saira Condensed", sans-serif; font-size: 22px; letter-spacing: 0.08em; text-transform: uppercase; }
+    .brand span { display: block; color: var(--silver); font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; }
+    nav.links { display: flex; gap: 18px; align-items: center; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--chrome); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-height: 46px; padding: 0 18px;
+      font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; font-size: 13px;
+      border: 1px solid var(--chrome);
+    }
+    .btn-cobalt { background: var(--cobalt); border-color: var(--cobalt); color: #fff; box-shadow: 0 0 0 1px rgba(126,162,255,.25), 0 10px 30px rgba(47,107,255,.25); }
+    .btn-chrome { background: linear-gradient(180deg, #F7F9FB, #C5CED6); color: #0B0E12; border-color: #E6ECF1; }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(800px 400px at 80% 10%, rgba(47,107,255,.18), transparent 60%),
+        linear-gradient(180deg, #0B0F14, #07090C);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      min-height: 680px;
+      align-items: stretch;
+    }
+    .hero-copy { padding: 72px 40px 64px 0; display: flex; flex-direction: column; justify-content: center; }
+    .kicker { margin: 0 0 16px; color: var(--cobalt-2); letter-spacing: 0.22em; text-transform: uppercase; font-size: 12px; font-weight: 700; }
+    h1 { font-size: clamp(56px, 7vw, 98px); }
+    h1 .chrome {
+      display: block;
+      background: linear-gradient(180deg, #FFFFFF 0%, #C9D1D8 42%, #8E99A4 70%, #E8EEF3 100%);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    h1 .blue { color: var(--cobalt-2); display: block; }
+    .lede { color: var(--chrome); font-size: 18px; max-width: 46ch; margin: 20px 0 28px; }
+    .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0;
+      margin-top: 36px;
+      border-top: 1px solid var(--line);
+    }
+    .metrics div { padding: 16px 14px 0 0; }
+    .metrics b { display: block; font-family: "Saira Condensed", sans-serif; font-size: 32px; letter-spacing: 0.04em; }
+    .metrics span { color: var(--silver); font-size: 13px; }
+
+    .hero-visual { position: relative; }
+    .hero-visual img {
+      width: 100%; height: 100%; object-fit: cover; object-position: center;
+      filter: saturate(0.85) contrast(1.08);
+    }
+    .hero-visual::after {
+      content: "";
+      position: absolute; inset: 0;
+      background: linear-gradient(90deg, rgba(7,9,12,.55), transparent 28%);
+      pointer-events: none;
+    }
+    .sheen {
+      position: absolute; right: 22px; bottom: 22px; z-index: 2;
+      border: 1px solid rgba(255,255,255,.28);
+      background: rgba(7,9,12,.72);
+      padding: 12px 14px;
+      font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase;
+    }
+
+    .strip {
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      background: linear-gradient(90deg, #12171E, #0C1015);
+    }
+    .strip-inner {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+    }
+    .strip-inner div {
+      padding: 18px 12px;
+      text-align: center;
+      border-right: 1px solid var(--line);
+      font-family: "Saira Condensed", sans-serif;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--chrome);
+      font-size: 18px;
+    }
+    .strip-inner div:last-child { border-right: 0; }
+
+    section { padding: 84px 0; }
+    h2 { font-size: clamp(42px, 5vw, 70px); margin-bottom: 12px; }
+    .intro { color: var(--silver); max-width: 60ch; margin: 0 0 32px; }
+
+    .packages { display: flex; flex-direction: column; gap: 14px; }
+    .pkg {
+      display: grid;
+      grid-template-columns: 110px 1.1fr 1.4fr auto;
+      gap: 18px;
+      align-items: center;
+      background: linear-gradient(90deg, #121820, #0E1218);
+      border: 1px solid var(--line);
+      padding: 22px 22px;
+      position: relative;
+      overflow: hidden;
+    }
+    .pkg::before {
+      content: "";
+      position: absolute; left: 0; top: 0; bottom: 0; width: 3px;
+      background: linear-gradient(180deg, #F4F7FA, var(--cobalt));
+    }
+    .pkg .num { font-family: "Saira Condensed", sans-serif; font-size: 42px; color: var(--chrome); }
+    .pkg h3 { font-size: 34px; }
+    .pkg p { margin: 0; color: var(--silver); }
+    .pkg a { color: var(--cobalt-2); font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; font-size: 13px; white-space: nowrap; }
+
+    .craft {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 16px;
+    }
+    .craft figure { margin: 0; position: relative; overflow: hidden; background: #0C1015; }
+    .craft img { width: 100%; height: 100%; object-fit: cover; min-height: 280px; }
+    .craft .wide { grid-row: span 2; }
+    .craft .wide img { min-height: 580px; }
+    .craft figcaption {
+      position: absolute; left: 14px; bottom: 14px;
+      background: rgba(7,9,12,.78);
+      border: 1px solid var(--line);
+      padding: 8px 10px;
+      font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase;
+    }
+
+    .book {
+      background:
+        linear-gradient(120deg, rgba(47,107,255,.16), transparent 40%),
+        #0C1016;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .book-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 28px; align-items: center; }
+    .book-card {
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,.02);
+      padding: 28px;
+    }
+    .book-card a.phone {
+      display: block;
+      font-family: "Saira Condensed", sans-serif;
+      font-size: 48px;
+      letter-spacing: 0.04em;
+      margin: 8px 0 16px;
+    }
+    form { display: grid; gap: 12px; }
+    label { display: grid; gap: 6px; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--silver); }
+    input, select, textarea {
+      font: inherit; color: var(--text);
+      background: #090C10;
+      border: 1px solid var(--line);
+      padding: 12px;
+      min-height: 46px;
+    }
+    textarea { min-height: 90px; }
+    .status { display: none; color: var(--chrome); margin: 0; }
+    .status.show { display: block; }
+
+    .visit { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    .visit article { border-top: 1px solid var(--chrome); padding-top: 16px; }
+    .hours { width: 100%; border-collapse: collapse; }
+    .hours td { padding: 10px 0; border-bottom: 1px solid var(--line); }
+    .hours td:last-child { text-align: right; color: var(--chrome); }
+    .socials { display: flex; gap: 14px; flex-wrap: wrap; }
+    .socials a { border-bottom: 1px solid var(--cobalt); }
+
+    footer.site { padding: 26px 0 36px; color: var(--silver); }
+    footer.site .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+
+    @media (max-width: 940px) {
+      nav.links a:not(.btn) { display: none; }
+      .hero-grid, .book-grid, .visit, .craft { grid-template-columns: 1fr; }
+      .hero-copy { padding: 48px 0 28px; }
+      .hero-visual { min-height: 420px; }
+      .hero-visual img { min-height: 420px; }
+      .pkg { grid-template-columns: 64px 1fr; }
+      .pkg p, .pkg a { grid-column: 2; }
+      .strip-inner { grid-template-columns: 1fr 1fr; }
+      .craft .wide img { min-height: 360px; }
+    }
+    @media (max-width: 560px) {
+      .wrap { width: min(1200px, calc(100% - 28px)); }
+      .metrics { grid-template-columns: 1fr; }
+      h1 { font-size: 54px; }
+    }
+  </style>
+</head>
+<body>
+  <div id="pbc-preview-bar">
+    <span>Custom preview built for <strong>South Florida Mobile Express Detailing</strong></span>
+    <a href="../claim/sf-mobile-detailing/">Claim This Website &rarr;</a>
+  </div>
+
+  <header class="site">
+    <div class="wrap nav">
+      <a class="brand" href="#top">
+        <span class="slash" aria-hidden="true"></span>
+        <span>
+          <strong>SF Mobile Express</strong>
+          <span>Detailing · Ceramic · Tint</span>
+        </span>
+      </a>
+      <nav class="links" aria-label="Primary">
+        <a href="#packages">Packages</a>
+        <a href="#craft">The Finish</a>
+        <a href="#book">Book Mobile</a>
+        <a href="#visit">Visit</a>
+        <a class="btn btn-cobalt" href="tel:+17726211139">Call (772) 621-1139</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="kicker">Boynton Beach · Mobile detailing since 2007</p>
+          <h1>Obsidian gloss.<span class="chrome">Liquid chrome.</span><span class="blue">Brought to you.</span></h1>
+          <p class="lede">South Florida Mobile Express Detailing handles mobile detailing, ceramic coating, window tinting, paint correction, dent and paint, upholstery, and deep cleaning — with a 5.0 rating from 208 reviews.</p>
+          <div class="hero-actions">
+            <a class="btn btn-cobalt" href="#book">Request a Mobile Visit</a>
+            <a class="btn" href="#packages">View Services</a>
+          </div>
+          <div class="metrics">
+            <div><b>5.0 ★</b><span>208 reviews</span></div>
+            <div><b>2007</b><span>Operating since</span></div>
+            <div><b>Mobile</b><span>We come to the vehicle</span></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="img/hero-black-car.jpg" alt="Black luxury car with a reflective finish" width="1400" height="2099">
+          <div class="sheen">Ceramic · Tint · Correction</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="strip">
+      <div class="wrap strip-inner">
+        <div>Mobile Detailing</div>
+        <div>Ceramic Coating</div>
+        <div>Window Tint</div>
+        <div>Paint Correction</div>
+      </div>
+    </div>
+
+    <section id="packages">
+      <div class="wrap">
+        <p class="kicker">Service packages</p>
+        <h2>Built around the finish</h2>
+        <p class="intro">Choose the level of care, then call to confirm timing and what your vehicle needs. No prices are listed here — quotes are handled directly.</p>
+        <div class="packages">
+          <article class="pkg">
+            <div class="num">01</div>
+            <h3>Mobile detailing</h3>
+            <p>Detailing brought to you, including deep cleaning and upholstery care.</p>
+            <a href="tel:+17726211139">Call to book →</a>
+          </article>
+          <article class="pkg">
+            <div class="num">02</div>
+            <h3>Ceramic coating</h3>
+            <p>A protective ceramic finish for paint that is meant to stay sharp.</p>
+            <a href="tel:+17726211139">Ask about ceramic →</a>
+          </article>
+          <article class="pkg">
+            <div class="num">03</div>
+            <h3>Window tinting</h3>
+            <p>Window tint for a cleaner look and a more comfortable cabin.</p>
+            <a href="tel:+17726211139">Ask about tint →</a>
+          </article>
+          <article class="pkg">
+            <div class="num">04</div>
+            <h3>Paint correction</h3>
+            <p>Paint correction, plus dent and paint work, for a restored finish.</p>
+            <a href="tel:+17726211139">Discuss correction →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="craft">
+      <div class="wrap">
+        <p class="kicker">The finish</p>
+        <h2>Polish, tint, interior</h2>
+        <p class="intro">From machine polishing to window film and interior deep cleaning, the work is about a clean, reflective result.</p>
+        <div class="craft">
+          <figure class="wide">
+            <img src="img/paint-polish.jpg" alt="Automotive detailing professional polishing a car" width="1400" height="2100">
+            <figcaption>Paint polishing</figcaption>
+          </figure>
+          <figure>
+            <img src="img/window-tint.jpg" alt="Technician installing tinted window film on a car" width="1400" height="2489">
+            <figcaption>Window tint</figcaption>
+          </figure>
+          <figure>
+            <img src="img/interior-detail.jpg" alt="Deep cleaning a car seat" width="1400" height="927">
+            <figcaption>Interior deep clean</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="book" class="book">
+      <div class="wrap book-grid">
+        <div>
+          <p class="kicker">Mobile booking</p>
+          <h2>Tell us about the vehicle</h2>
+          <p class="intro">This preview form does not send online. Use it to gather your details, then call (772) 621-1139 or message @sfmobiledetailing to book.</p>
+          <p><a class="btn btn-chrome" href="tel:+17726211139">Call (772) 621-1139</a></p>
+        </div>
+        <form class="book-card" id="bookForm">
+          <label>Name <input name="name" required></label>
+          <label>Phone <input name="phone" required></label>
+          <label>Service
+            <select name="service">
+              <option>Mobile detailing</option>
+              <option>Ceramic coating</option>
+              <option>Window tinting</option>
+              <option>Paint correction</option>
+              <option>Dent and paint</option>
+              <option>Upholstery / deep cleaning</option>
+            </select>
+          </label>
+          <label>Vehicle notes <textarea name="notes" placeholder="Vehicle, location, preferred day"></textarea></label>
+          <button class="btn btn-cobalt" type="submit">Prepare My Request</button>
+          <p class="status" id="bookStatus">Thanks — please call (772) 621-1139 or DM @sfmobiledetailing to confirm your mobile appointment. This form does not send a message by itself.</p>
+        </form>
+      </div>
+    </section>
+
+    <section id="visit">
+      <div class="wrap visit">
+        <article>
+          <p class="kicker">Boynton Beach</p>
+          <h2>Where to reach us</h2>
+          <p>410 Northwest 24th Avenue<br>Boynton Beach, FL 33426</p>
+          <p><a href="tel:+17726211139">(772) 621-1139</a></p>
+          <p><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=South+Florida+Mobile+Express+Detailing%2C+410+Northwest+24th+Avenue%2C+Boynton+Beach%2C+FL+33426">Get Directions</a></p>
+          <div class="socials">
+            <a href="https://www.instagram.com/sfmobiledetailing/">Instagram @sfmobiledetailing</a>
+            <a href="https://www.facebook.com/sfmobiledetailing/">Facebook</a>
+          </div>
+        </article>
+        <article>
+          <p class="kicker">Hours</p>
+          <h2>Shop hours</h2>
+          <table class="hours">
+            <tr><td>Monday – Saturday</td><td>8:00 AM – 6:00 PM</td></tr>
+            <tr><td>Sunday</td><td>Closed</td></tr>
+          </table>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <span>South Florida Mobile Express Detailing · Boynton Beach</span>
+      <span>5.0 ★ · 208 reviews · Since 2007</span>
+    </div>
+  </footer>
+  <script>
+    document.getElementById("bookForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      document.getElementById("bookStatus").classList.add("show");
+    });
+  </script>
+</body>
+</html>

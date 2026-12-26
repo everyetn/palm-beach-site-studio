@@ -23,7 +23,8 @@
     "rating": "4.8",
     "review_count": "410",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=561CEVICHE%2C+1155+Royal+Palm+Beach+Blvd%2C+Royal+Palm+Beach%2C+FL+33411",
-    "archetype": "restaurant"
+    "archetype": "restaurant",
+    "batch": 1
   },
   {
     "id": "PBC-002",
@@ -49,7 +50,8 @@
     "rating": "4.5",
     "review_count": "415",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mom%27s+Kitchen%2C+7478+Lake+Worth+Road%2C+Greenacres%2C+FL+33467",
-    "archetype": "restaurant"
+    "archetype": "restaurant",
+    "batch": 1
   },
   {
     "id": "PBC-003",
@@ -75,7 +77,8 @@
     "rating": "4.7",
     "review_count": "128",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bling+Bling+Barber+Shop%2C+1937+N+Military+Trl+H%2C+West+Palm+Beach%2C+FL+33409",
-    "archetype": "beauty"
+    "archetype": "beauty",
+    "batch": 1
   },
   {
     "id": "PBC-004",
@@ -97,7 +100,8 @@
     "rating": "4.3",
     "review_count": "52",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=RNJ+Landscaping+%26+Lawn+Care%2C+LLC%2C+10336+Trianon+Pl%2C+Wellington%2C+FL+33449",
-    "archetype": "home_services"
+    "archetype": "home_services",
+    "batch": 1
   },
   {
     "id": "PBC-005",
@@ -127,7 +131,8 @@
     "rating": "4.4",
     "review_count": "139",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Lou%27s+Spot+Barber+Shop%2C+11490+Okeechobee+Blvd+Suite+6%2C+Royal+Palm+Beach%2C+FL+33411",
-    "archetype": "beauty"
+    "archetype": "beauty",
+    "batch": 1
   },
   {
     "id": "PBC-006",
@@ -157,7 +162,8 @@
     "rating": "4.9",
     "review_count": "199",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Keino%27s+Underated+Barber+Studio%2C+454+N+Federal+Highway%2C+Boynton+Beach%2C+FL+33435",
-    "archetype": "beauty"
+    "archetype": "beauty",
+    "batch": 1
   },
   {
     "id": "PBC-007",
@@ -187,7 +193,8 @@
     "rating": "4.9",
     "review_count": "116",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Andres+Barber+Shop%2C+2000+N+Dixie+Hwy+Ste+1%2C+Lake+Worth+Beach%2C+FL+33460",
-    "archetype": "beauty"
+    "archetype": "beauty",
+    "batch": 1
   },
   {
     "id": "PBC-008",
@@ -209,7 +216,8 @@
     "rating": "4.5",
     "review_count": "236",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pete%27s+Crazy+Grill%2C+2601+President+Barack+Obama+Hwy%2C+Riviera+Beach%2C+FL+33404",
-    "archetype": "restaurant"
+    "archetype": "restaurant",
+    "batch": 1
   },
   {
     "id": "PBC-009",
@@ -235,7 +243,8 @@
     "rating": "4.3",
     "review_count": "188",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Dragon+Hot+Pot+%26+BBQ%2C+4611+Okeechobee+Blvd+Ste+108%2C+West+Palm+Beach%2C+FL+33417",
-    "archetype": "restaurant"
+    "archetype": "restaurant",
+    "batch": 1
   },
   {
     "id": "PBC-010",
@@ -261,6 +270,289 @@
     "rating": "4.9",
     "review_count": "73",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Lox+Box+Ricos+Tacos+Latin+Food%2C+6900+Barbour+Road%2C+Riviera+Beach%2C+FL+33404",
-    "archetype": "restaurant"
+    "archetype": "restaurant",
+    "batch": 1
+  },
+  {
+    "id": "PBC-011",
+    "slug": "las-delicias-de-sandra",
+    "business_name": "Las Delicias De Sandra",
+    "category": "Bakery / custom cake shop (Dominican-style)",
+    "niche": "Custom cakes / bakery",
+    "city": "Lake Worth Beach",
+    "address": "722 Lynwood Drive, Lake Worth Beach, FL 33461",
+    "phone": "(561) 856-3839",
+    "tel": "+15618563839",
+    "email": "sandraconsuegra69@gmail.com",
+    "socials": [
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/Sandra.delights"
+      },
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/lasdelicias.desandra.50"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/las.delicias.de.sandra/"
+      }
+    ],
+    "rating": "5.0",
+    "review_count": "58",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Las+Delicias+De+Sandra%2C+722+Lynwood+Drive%2C+Lake+Worth+Beach%2C+FL+33461",
+    "archetype": "bakery",
+    "batch": 2
+  },
+  {
+    "id": "PBC-012",
+    "slug": "mingo-shawarma",
+    "business_name": "Mingo Shawarma",
+    "category": "Restaurant (Venezuelan / Arabic shawarma)",
+    "niche": "Venezuelan & Arabic shawarma",
+    "city": "Greenacres",
+    "address": "3181 South Military Trail, Greenacres, FL 33463",
+    "phone": "(561) 788-1490",
+    "tel": "+15617881490",
+    "email": "mingoshawarma@gmail.com",
+    "socials": [
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/Mingoshawarma/"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/mingoshawarma/"
+      }
+    ],
+    "rating": "4.9",
+    "review_count": "137",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mingo+Shawarma%2C+3181+South+Military+Trail%2C+Greenacres%2C+FL+33463",
+    "archetype": "restaurant",
+    "batch": 2
+  },
+  {
+    "id": "PBC-013",
+    "slug": "sf-mobile-detailing",
+    "business_name": "South Florida Mobile Express Detailing",
+    "category": "Mobile auto detailing / ceramic coating / window tinting",
+    "niche": "Mobile detailing / ceramic / tint",
+    "city": "Boynton Beach",
+    "address": "410 Northwest 24th Avenue, Boynton Beach, FL 33426",
+    "phone": "(772) 621-1139",
+    "tel": "+17726211139",
+    "email": "",
+    "socials": [
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/sfmobiledetailing/"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/sfmobiledetailing/"
+      }
+    ],
+    "rating": "5.0",
+    "review_count": "208",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=South+Florida+Mobile+Express+Detailing%2C+410+Northwest+24th+Avenue%2C+Boynton+Beach%2C+FL+33426",
+    "archetype": "auto",
+    "batch": 2
+  },
+  {
+    "id": "PBC-014",
+    "slug": "chuchos-tacos",
+    "business_name": "Chuchos Tacos",
+    "category": "Restaurant (authentic Mexican / tacos)",
+    "niche": "Mexican / tacos",
+    "city": "Greenacres",
+    "address": "5371 10th Avenue North Suite 6, Greenacres, FL 33463",
+    "phone": "(561) 965-0625",
+    "tel": "+15619650625",
+    "email": "",
+    "socials": [
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/chuchostacosss/"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/chuchos.tacos/"
+      },
+      {
+        "label": "TikTok",
+        "url": "https://www.tiktok.com/@chuchostaco"
+      }
+    ],
+    "rating": "4.5",
+    "review_count": "197",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Chuchos+Tacos%2C+5371+10th+Avenue+North+Suite+6%2C+Greenacres%2C+FL+33463",
+    "archetype": "restaurant",
+    "batch": 2
+  },
+  {
+    "id": "PBC-015",
+    "slug": "gas-smokin-bbq",
+    "business_name": "GA's Smokin BBQ",
+    "category": "Restaurant (BBQ / catering)",
+    "niche": "BBQ / catering",
+    "city": "Boynton Beach",
+    "address": "6694-6698 Flavor Pict Rd, Boynton Beach, FL 33437",
+    "phone": "(561) 724-3753",
+    "tel": "+15617243753",
+    "email": "",
+    "socials": [
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/people/Gasmokin-BBQ/61584613471146/"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/gasmokinbbq/"
+      }
+    ],
+    "rating": "4.8",
+    "review_count": "102",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=GA%27s+Smokin+BBQ%2C+6694-6698+Flavor+Pict+Rd%2C+Boynton+Beach%2C+FL+33437",
+    "archetype": "restaurant",
+    "batch": 2
+  },
+  {
+    "id": "PBC-016",
+    "slug": "asun-nigerian-kitchen",
+    "business_name": "Àsùn Nigerian Kitchen",
+    "category": "Restaurant (Nigerian / West African + African market)",
+    "niche": "Nigerian kitchen & grocery",
+    "city": "Greenacres",
+    "address": "6661 Lake Worth Road, Greenacres, FL 33467",
+    "phone": "(561) 201-5661",
+    "tel": "+15612015661",
+    "email": "",
+    "socials": [
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/61578202994024/"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/asun_nigerian_kitchen/"
+      },
+      {
+        "label": "TikTok",
+        "url": "https://www.tiktok.com/@asunnigerianfood"
+      }
+    ],
+    "rating": "4.5",
+    "review_count": "66",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%C3%80s%C3%B9n+Nigerian+Kitchen%2C+6661+Lake+Worth+Road%2C+Greenacres%2C+FL+33467",
+    "archetype": "restaurant",
+    "batch": 2
+  },
+  {
+    "id": "PBC-017",
+    "slug": "super-churros",
+    "business_name": "Super Churros",
+    "category": "Dessert shop / churros (family owned)",
+    "niche": "Churros / desserts",
+    "city": "Lake Worth Beach",
+    "address": "3613 South Military Trail Suite CD, Lake Worth Beach, FL 33463",
+    "phone": "(561) 653-1438",
+    "tel": "+15616531438",
+    "email": "",
+    "socials": [
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/superchurros01/"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/superchurros01/"
+      }
+    ],
+    "rating": "4.4",
+    "review_count": "131",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Super+Churros%2C+3613+South+Military+Trail+Suite+CD%2C+Lake+Worth+Beach%2C+FL+33463",
+    "archetype": "bakery",
+    "batch": 2
+  },
+  {
+    "id": "PBC-018",
+    "slug": "steep-dreams-coffee",
+    "business_name": "Steep Dreams Coffee Bar",
+    "category": "Coffee, tea & kava bar",
+    "niche": "Coffee, tea & kava",
+    "city": "Lake Park",
+    "address": "811 Federal Highway, Lake Park, FL 33403",
+    "phone": "(561) 324-7063",
+    "tel": "+15613247063",
+    "email": "",
+    "socials": [
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/p/Steep-Dreams-61595913872161/"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/steepdreamscoffeebar/"
+      }
+    ],
+    "rating": "4.9",
+    "review_count": "79",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Steep+Dreams+Coffee+Bar%2C+811+Federal+Highway%2C+Lake+Park%2C+FL+33403",
+    "archetype": "cafe",
+    "batch": 2
+  },
+  {
+    "id": "PBC-019",
+    "slug": "hali-d-salon",
+    "business_name": "Hali D Salon & Nail Spa",
+    "category": "Nail spa / hair salon",
+    "niche": "Nail spa / hair salon",
+    "city": "Palm Beach Gardens",
+    "address": "2401 PGA Boulevard #168, Palm Beach Gardens, FL 33410",
+    "phone": "(561) 557-7557",
+    "tel": "+15615577557",
+    "email": "",
+    "socials": [
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/p/HALI-D-Salon-Nail-Spa-100054433272295/"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/halidsalon/"
+      }
+    ],
+    "rating": "4.7",
+    "review_count": "194",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Hali+D+Salon+%26+Nail+Spa%2C+2401+PGA+Boulevard+%23168%2C+Palm+Beach+Gardens%2C+FL+33410",
+    "archetype": "beauty",
+    "batch": 2
+  },
+  {
+    "id": "PBC-020",
+    "slug": "encs-beauty-salon",
+    "business_name": "E&C's Beauty Salon Experience",
+    "category": "Hair salon (curly hair, color)",
+    "niche": "Curly hair & color salon",
+    "city": "Boynton Beach",
+    "address": "510 East Ocean Avenue Unit 102, Boynton Beach, FL 33435",
+    "phone": "(561) 292-3677",
+    "tel": "+15612923677",
+    "email": "",
+    "socials": [
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/p/ECs-Beauty-Salon-Experience-100063695702840/"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/encsbeautysalonexperience/"
+      }
+    ],
+    "rating": "5.0",
+    "review_count": "48",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=E%26C%27s+Beauty+Salon+Experience%2C+510+East+Ocean+Avenue+Unit+102%2C+Boynton+Beach%2C+FL+33435",
+    "archetype": "beauty",
+    "batch": 2
   }
 ]

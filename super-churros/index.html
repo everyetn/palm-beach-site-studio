@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2044%2044'%3E%3Crect%20x='2'%20y='2'%20width='40'%20height='40'%20rx='10'%20fill='%238E5224'%20stroke='%23FFF6E8'%20stroke-width='2'/%3E%3Ctext%20x='22'%20y='29'%20font-family='Georgia,serif'%20font-size='15'%20font-weight='700'%20text-anchor='middle'%20fill='%23FFF6E8'%3ESC%3C/text%3E%3C/svg%3E">
+  <title>Super Churros — Churros, Desserts &amp; Event Catering</title>
+  <meta name="description" content="Super Churros, a family-owned dessert shop in Lake Worth Beach with a West Palm Beach location: made-to-order filled churros, churro splits, sundaes, milkshakes, mini pancakes, mangonadas, and event catering. Rated 4.4 from 131 reviews.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --caramel: #C47A3A;
+      --caramel-deep: #8E5224;
+      --ganache: #3E2418;
+      --cocoa: #5A3828;
+      --vanilla: #FFF6E8;
+      --cream: #F8EBD6;
+      --sugar: #F3D7B0;
+      --line: rgba(62, 36, 24, 0.14);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--vanilla); color: var(--ganache); font-family: Nunito, system-ui, sans-serif; line-height: 1.55; }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    h1, h2, h3 { font-family: Fredoka, "Trebuchet MS", sans-serif; font-weight: 600; margin: 0; line-height: 1; }
+
+    #pbc-preview-bar {
+      background: #2A1810; color: var(--vanilla);
+      padding: 10px 18px; display: flex; align-items: center; justify-content: center; gap: 14px; flex-wrap: wrap;
+      font-size: 13px; border-bottom: 2px solid var(--caramel);
+    }
+    #pbc-preview-bar strong { color: #F0C48A; }
+    #pbc-preview-bar a { background: var(--caramel); color: #fff; font-weight: 800; padding: 6px 14px; border-radius: 999px; }
+
+    .wrap { width: min(1140px, calc(100% - 40px)); margin: 0 auto; }
+    header.site { background: var(--vanilla); border-bottom: 1px solid var(--line); }
+    .nav { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 14px 0; }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .seal {
+      width: 54px; height: 54px;
+      border: 2px dashed var(--caramel);
+      border-radius: 50%;
+      display: grid; place-items: center;
+      font-family: Fredoka, sans-serif;
+      color: var(--caramel-deep);
+      background: var(--cream);
+      font-size: 13px;
+      text-align: center;
+      line-height: 1;
+    }
+    .brand strong { display: block; font-family: Fredoka, sans-serif; font-size: 26px; }
+    .brand span { display: block; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--cocoa); }
+    nav.links { display: flex; gap: 16px; align-items: center; font-weight: 800; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-height: 46px; padding: 0 18px; font-weight: 800; border-radius: 999px; border: 2px solid transparent;
+    }
+    .btn-caramel { background: var(--caramel); color: white; }
+    .btn-cocoa { background: var(--ganache); color: var(--vanilla); }
+    .btn-line { border-color: var(--ganache); }
+
+    .hero { padding: 42px 0 20px; }
+    .hero-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 32px; align-items: center; }
+    .kicker { margin: 0 0 10px; color: var(--caramel-deep); font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; font-size: 13px; }
+    h1 { font-size: clamp(46px, 6.4vw, 78px); }
+    h1 span { color: var(--caramel); }
+    .lede { font-size: 18px; color: var(--cocoa); max-width: 48ch; margin: 16px 0 22px; }
+    .hero-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+    .hero-photo { position: relative; }
+    .hero-photo img {
+      width: 100%; height: 560px; object-fit: cover;
+      border-radius: 180px 180px 28px 28px;
+      border: 10px solid white;
+      box-shadow: 0 18px 0 var(--sugar);
+    }
+    .hero-photo .badge {
+      position: absolute; left: -8px; top: 28px;
+      width: 118px; height: 118px;
+      border-radius: 50%;
+      background: var(--ganache); color: var(--vanilla);
+      display: grid; place-items: center; text-align: center;
+      font-family: Fredoka, sans-serif; font-size: 18px; line-height: 1.05;
+      border: 4px solid var(--sugar);
+      padding: 10px;
+    }
+    .facts { display: flex; gap: 22px; flex-wrap: wrap; margin-top: 24px; }
+    .facts b { display: block; font-family: Fredoka, sans-serif; font-size: 26px; }
+
+    section { padding: 72px 0; }
+    h2 { font-size: clamp(34px, 4.5vw, 54px); margin-bottom: 12px; }
+    .intro { max-width: 58ch; color: var(--cocoa); margin: 0 0 26px; }
+
+    .menu-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .menu-grid article {
+      background: white;
+      border: 1px solid var(--line);
+      padding: 20px;
+      border-radius: 22px 22px 8px 8px;
+    }
+    .menu-grid h3 { font-size: 26px; margin-bottom: 6px; }
+    .menu-grid p { margin: 0; color: var(--cocoa); }
+
+    .treats { display: grid; grid-template-columns: 1.2fr 0.8fr 0.8fr; gap: 14px; }
+    .treats figure { margin: 0; background: white; padding: 8px; border-radius: 18px; }
+    .treats img { width: 100%; height: 280px; object-fit: cover; border-radius: 12px; }
+    .treats figcaption { padding: 10px 6px 4px; font-weight: 800; }
+
+    .locations { background: var(--cream); }
+    .loc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .loc {
+      background: var(--vanilla);
+      border: 2px solid var(--ganache);
+      padding: 26px;
+      border-radius: 8px 28px 8px 28px;
+    }
+    .loc h3 { font-size: 32px; margin-bottom: 8px; }
+
+    .cater {
+      background: var(--ganache);
+      color: var(--vanilla);
+    }
+    .cater .intro { color: #E7D3BE; }
+    .cater-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: center; }
+    .cater img { width: 100%; height: 380px; object-fit: cover; border-radius: 24px; }
+
+    .hours { width: 100%; border-collapse: collapse; }
+    .hours td { padding: 9px 0; border-bottom: 1px solid var(--line); }
+    .hours td:last-child { text-align: right; }
+    .socials { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 10px; }
+    .socials a { border-bottom: 2px solid var(--caramel); font-weight: 800; }
+
+    footer.site { background: var(--ganache); color: #E7D3BE; padding: 24px 0; }
+    footer.site .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+
+    @media (max-width: 900px) {
+      nav.links a:not(.btn) { display: none; }
+      .hero-grid, .menu-grid, .treats, .loc-grid, .cater-grid { grid-template-columns: 1fr; }
+      .hero-photo img { height: 420px; }
+    }
+    @media (max-width: 560px) {
+      .wrap { width: min(1140px, calc(100% - 28px)); }
+      h1 { font-size: 44px; }
+      .hero-photo .badge { left: 8px; width: 96px; height: 96px; font-size: 15px; }
+    }
+  </style>
+</head>
+<body>
+  <div id="pbc-preview-bar">
+    <span>Custom preview built for <strong>Super Churros</strong></span>
+    <a href="../claim/super-churros/">Claim This Website &rarr;</a>
+  </div>
+
+  <header class="site">
+    <div class="wrap nav">
+      <a class="brand" href="#top">
+        <span class="seal">Family<br>owned</span>
+        <span>
+          <strong>Super Churros</strong>
+          <span>Lake Worth Beach · Dessert shop</span>
+        </span>
+      </a>
+      <nav class="links" aria-label="Primary">
+        <a href="#menu">Menu</a>
+        <a href="#locations">Locations</a>
+        <a href="#catering">Catering</a>
+        <a class="btn btn-caramel" href="tel:+15616531438">Call (561) 653-1438</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="kicker">Family owned · Made to order</p>
+          <h1>Cinnamon sugar, <span>chocolate, and a churro cart.</span></h1>
+          <p class="lede">Super Churros makes filled churros to order, plus churro splits, churro sundaes, birthday-cake milkshakes with churros, mini pancakes, and mangonadas. Two locations: Lake Worth Beach and West Palm Beach.</p>
+          <div class="hero-actions">
+            <a class="btn btn-caramel" href="#menu">See the Sweets</a>
+            <a class="btn btn-line" href="#catering">Event Catering</a>
+          </div>
+          <div class="facts">
+            <div><b>4.4 ★</b><span>131 reviews</span></div>
+            <div><b>2 locations</b><span>Lake Worth &amp; West Palm Beach</span></div>
+          </div>
+        </div>
+        <figure class="hero-photo">
+          <img src="img/hero-churros-chocolate.jpg" alt="Churros with chocolate dipping sauce" width="1400" height="2100">
+          <figcaption class="badge">Made to order</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="menu">
+      <div class="wrap">
+        <p class="kicker">The churrería menu</p>
+        <h2>Build the sweet you came for</h2>
+        <p class="intro">Filled churros are made to order. Ask the shop about fillings and toppings when you call.</p>
+        <div class="menu-grid">
+          <article><h3>Filled churros</h3><p>Made-to-order churros, filled the way you like them.</p></article>
+          <article><h3>Churro split</h3><p>A churro split for sharing, or not.</p></article>
+          <article><h3>Churro sundae</h3><p>A sundae built around churros.</p></article>
+          <article><h3>Birthday-cake milkshake</h3><p>Birthday-cake milkshake served with churros.</p></article>
+          <article><h3>Mini pancakes</h3><p>Mini pancakes alongside the churro desserts.</p></article>
+          <article><h3>Mangonadas</h3><p>Mangonadas for a bright, fruity finish.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap treats">
+        <figure>
+          <img src="img/churros-tray.jpg" alt="Crispy churros with chocolate dipping sauce" width="1400" height="1050">
+          <figcaption>Churros &amp; chocolate</figcaption>
+        </figure>
+        <figure>
+          <img src="img/milkshake.jpg" alt="Chocolate milkshake with whipped cream" width="1400" height="2100">
+          <figcaption>Milkshakes</figcaption>
+        </figure>
+        <figure>
+          <img src="img/mini-pancakes.jpg" alt="Mini pancakes with berries" width="1400" height="2099">
+          <figcaption>Mini pancakes</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="locations" class="locations">
+      <div class="wrap">
+        <p class="kicker">Two locations</p>
+        <h2>Lake Worth Beach &amp; West Palm Beach</h2>
+        <p class="intro">The Lake Worth Beach shop is at 3613 South Military Trail Suite CD. Super Churros also has a West Palm Beach location — call to confirm which shop is closest and what is available today.</p>
+        <div class="loc-grid">
+          <article class="loc">
+            <h3>Lake Worth Beach</h3>
+            <p>3613 South Military Trail Suite CD<br>Lake Worth Beach, FL 33463</p>
+            <p><a href="tel:+15616531438">(561) 653-1438</a></p>
+            <p><a class="btn btn-cocoa" href="https://www.google.com/maps/search/?api=1&amp;query=Super+Churros%2C+3613+South+Military+Trail+Suite+CD%2C+Lake+Worth+Beach%2C+FL+33463">Directions</a></p>
+          </article>
+          <article class="loc">
+            <h3>West Palm Beach</h3>
+            <p>Second Super Churros location in West Palm Beach. Call (561) 653-1438 for the address and today's details.</p>
+            <table class="hours">
+              <tr><td>Monday</td><td>12:00 PM – 10:00 PM</td></tr>
+              <tr><td>Tuesday</td><td>Closed</td></tr>
+              <tr><td>Wednesday – Sunday</td><td>12:00 PM – 10:00 PM</td></tr>
+            </table>
+            <p style="font-size:14px;color:var(--cocoa)">Hours as publicly listed; call to confirm.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="catering" class="cater">
+      <div class="wrap cater-grid">
+        <div>
+          <p class="kicker" style="color:#F0C48A">Churro cart &amp; events</p>
+          <h2>Bring Super Churros to the party.</h2>
+          <p class="intro">Super Churros caters events. Call (561) 653-1438 or message @superchurros01 to ask about a churro cart or dessert catering for your gathering.</p>
+          <a class="btn btn-caramel" href="tel:+15616531438">Call About Event Catering</a>
+          <div class="socials">
+            <a href="https://www.instagram.com/superchurros01/">Instagram @superchurros01</a>
+            <a href="https://www.facebook.com/superchurros01/">Facebook</a>
+          </div>
+        </div>
+        <img src="img/churros-sugar.jpg" alt="Churros dusted with powdered sugar" width="1400" height="933">
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <span>Super Churros · Lake Worth Beach &amp; West Palm Beach</span>
+      <span>4.4 ★ · 131 reviews</span>
+    </div>
+  </footer>
+</body>
+</html>

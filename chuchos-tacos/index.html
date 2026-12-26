@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2044%2044'%3E%3Crect%20x='2'%20y='2'%20width='40'%20height='40'%20rx='10'%20fill='%232C6A4A'%20stroke='%23F6E7CC'%20stroke-width='2'/%3E%3Ctext%20x='22'%20y='29'%20font-family='Georgia,serif'%20font-size='22'%20font-weight='700'%20text-anchor='middle'%20fill='%23F6E7CC'%3EC%3C/text%3E%3C/svg%3E">
+  <title>Chuchos Tacos — Authentic Mexican Tacos in Greenacres</title>
+  <meta name="description" content="Chuchos Tacos in Greenacres, FL: tacos de suadero, campechanos, birria tacos, shrimp and fish tacos, gorditas, volcanes, homemade tortillas, horchata, and pineapple water. Rated 4.5 from 197 reviews.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --clay: #C4512C;
+      --clay-deep: #8E341C;
+      --agave: #2C6A4A;
+      --agave-deep: #1C4632;
+      --tortilla: #F6E7CC;
+      --masa: #FBF3E4;
+      --ink: #2A1C14;
+      --muted: #6A5144;
+      --line: rgba(42, 28, 20, 0.16);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--masa); color: var(--ink); font-family: "Nunito Sans", system-ui, sans-serif; line-height: 1.55; }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    h1, h2, h3 { font-family: "Alfa Slab One", Georgia, serif; font-weight: 400; margin: 0; line-height: 0.95; }
+
+    #pbc-preview-bar {
+      background: #241610; color: var(--tortilla);
+      padding: 10px 18px; display: flex; align-items: center; justify-content: center; gap: 14px; flex-wrap: wrap;
+      font-size: 13px; border-bottom: 3px solid var(--clay);
+    }
+    #pbc-preview-bar strong { color: #F0B089; }
+    #pbc-preview-bar a { background: var(--clay); color: #fff; font-weight: 800; padding: 6px 14px; }
+
+    .papel {
+      height: 28px;
+      background:
+        linear-gradient(135deg, var(--clay) 25%, transparent 25%) 0 0 / 28px 28px,
+        linear-gradient(225deg, var(--agave) 25%, transparent 25%) 0 0 / 28px 28px,
+        linear-gradient(315deg, #E2B15A 25%, transparent 25%) 0 0 / 28px 28px,
+        linear-gradient(45deg, var(--clay-deep) 25%, var(--tortilla) 25%) 0 0 / 28px 28px;
+    }
+
+    .wrap { width: min(1160px, calc(100% - 40px)); margin: 0 auto; }
+    header.site { background: var(--agave-deep); color: var(--tortilla); }
+    .nav { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 16px 0; }
+    .brand strong { display: block; font-family: "Alfa Slab One", serif; font-size: 26px; letter-spacing: 0.02em; }
+    .brand span { display: block; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: #D7E6D8; }
+    nav.links { display: flex; gap: 18px; align-items: center; font-weight: 700; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-height: 46px; padding: 0 18px; font-weight: 800; border: 2px solid transparent;
+    }
+    .btn-clay { background: var(--clay); color: #fff; }
+    .btn-cream { background: var(--tortilla); color: var(--ink); }
+    .btn-line { border-color: currentColor; }
+
+    .hero { background: var(--tortilla); padding: 48px 0 36px; }
+    .hero-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 36px; align-items: center; }
+    .kicker { margin: 0 0 12px; color: var(--clay-deep); font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; font-size: 13px; }
+    h1 { font-size: clamp(46px, 6.2vw, 78px); }
+    h1 span { color: var(--clay); }
+    .lede { font-size: 18px; color: var(--muted); max-width: 48ch; margin: 18px 0 24px; }
+    .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+    .stars { margin-top: 26px; display: flex; gap: 22px; flex-wrap: wrap; }
+    .stars b { display: block; font-family: "Alfa Slab One", serif; font-size: 26px; }
+    .stars span { color: var(--muted); font-size: 14px; }
+
+    .collage { display: grid; grid-template-columns: 1.15fr 0.85fr; grid-template-rows: 230px 210px; gap: 12px; }
+    .collage figure { margin: 0; position: relative; overflow: hidden; border: 6px solid #fff; box-shadow: 8px 8px 0 var(--agave); }
+    .collage img { width: 100%; height: 100%; object-fit: cover; }
+    .collage .big { grid-row: span 2; }
+    .collage figcaption {
+      position: absolute; left: 10px; bottom: 10px;
+      background: var(--clay); color: white; font-weight: 800; font-size: 12px;
+      letter-spacing: 0.08em; text-transform: uppercase; padding: 5px 8px;
+    }
+
+    section { padding: 76px 0; }
+    h2 { font-size: clamp(36px, 4.6vw, 58px); margin-bottom: 12px; }
+    .section-top { display: flex; justify-content: space-between; gap: 20px; align-items: end; margin-bottom: 28px; }
+    .section-top p { margin: 0; max-width: 46ch; color: var(--muted); }
+
+    .menu-board {
+      background: var(--agave-deep);
+      color: var(--tortilla);
+      padding: 28px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px 36px;
+    }
+    .menu-board article {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 12px;
+      padding: 16px 0;
+      border-bottom: 1px dashed rgba(246, 231, 204, 0.28);
+    }
+    .menu-board h3 { font-size: 26px; }
+    .menu-board p { margin: 4px 0 0; color: #D9CBB4; }
+    .menu-board .tag { align-self: start; color: #F0B089; font-weight: 800; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; }
+
+    .order-band {
+      background: var(--clay);
+      color: white;
+    }
+    .order-band .wrap {
+      display: flex; justify-content: space-between; align-items: center; gap: 18px; flex-wrap: wrap;
+      padding-top: 28px; padding-bottom: 28px;
+    }
+    .order-band h2 { font-size: clamp(30px, 4vw, 46px); }
+    .order-band p { margin: 6px 0 0; }
+
+    .tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .tiles figure { margin: 0; background: white; border: 1px solid var(--line); }
+    .tiles img { width: 100%; height: 260px; object-fit: cover; }
+    .tiles figcaption { padding: 12px 14px 16px; font-weight: 800; }
+
+    .visit { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+    .visit article { background: white; border-top: 8px solid var(--agave); padding: 24px; }
+    .hours { width: 100%; border-collapse: collapse; }
+    .hours td { padding: 10px 0; border-bottom: 1px solid var(--line); }
+    .hours td:last-child { text-align: right; }
+    .socials { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 12px; }
+    .socials a { border-bottom: 2px solid var(--clay); font-weight: 700; }
+
+    footer.site { background: var(--ink); color: var(--tortilla); padding: 24px 0; }
+    footer.site .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+
+    @media (max-width: 900px) {
+      nav.links a:not(.btn) { display: none; }
+      .hero-grid, .menu-board, .visit, .tiles { grid-template-columns: 1fr; }
+      .section-top { flex-direction: column; align-items: start; }
+      .collage { grid-template-rows: 200px 180px; }
+    }
+    @media (max-width: 560px) {
+      .wrap { width: min(1160px, calc(100% - 28px)); }
+      h1 { font-size: 44px; }
+      .collage { grid-template-columns: 1fr; grid-template-rows: none; }
+      .collage .big { grid-row: auto; }
+      .collage figure { height: 240px; }
+    }
+  </style>
+</head>
+<body>
+  <div id="pbc-preview-bar">
+    <span>Custom preview built for <strong>Chuchos Tacos</strong></span>
+    <a href="../claim/chuchos-tacos/">Claim This Website &rarr;</a>
+  </div>
+
+  <header class="site">
+    <div class="wrap nav">
+      <a class="brand" href="#top">
+        <strong>Chuchos Tacos</strong>
+        <span>Greenacres · Authentic Mexican</span>
+      </a>
+      <nav class="links" aria-label="Primary">
+        <a href="#menu">Menu</a>
+        <a href="#plates">Plates</a>
+        <a href="#visit">Visit</a>
+        <a class="btn btn-clay" href="tel:+15619650625">Call (561) 965-0625</a>
+      </nav>
+    </div>
+  </header>
+  <div class="papel" aria-hidden="true"></div>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="kicker">Greenacres · 10th Avenue North</p>
+          <h1>Suadero, birria, <span>&amp; tortillas made here.</span></h1>
+          <p class="lede">Chuchos Tacos serves authentic Mexican street food: tacos de suadero, campechanos, birria tacos, shrimp and fish tacos, gorditas, volcanes, homemade tortillas, horchata, and pineapple water.</p>
+          <div class="hero-actions">
+            <a class="btn btn-clay" href="tel:+15619650625">Call to Order</a>
+            <a class="btn btn-line" href="https://www.instagram.com/chuchos.tacos/">Instagram @chuchos.tacos</a>
+            <a class="btn btn-cream" href="#menu">See the Menu</a>
+          </div>
+          <div class="stars">
+            <div><b>4.5 ★</b><span>197 reviews</span></div>
+            <div><b>Daily</b><span>10:00 AM – 10:00 PM</span></div>
+          </div>
+        </div>
+        <div class="collage">
+          <figure class="big">
+            <img src="img/hero-birria.jpg" alt="Birria tacos served with consommé" width="1400" height="1860">
+            <figcaption>Birria tacos</figcaption>
+          </figure>
+          <figure>
+            <img src="img/street-tacos.jpg" alt="Mexican street tacos with lime" width="1400" height="1102">
+            <figcaption>Street tacos</figcaption>
+          </figure>
+          <figure>
+            <img src="img/horchata.jpg" alt="Horchata drink with cinnamon" width="1400" height="2100">
+            <figcaption>Horchata</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+    <div class="papel" aria-hidden="true"></div>
+
+    <section id="menu">
+      <div class="wrap">
+        <div class="section-top">
+          <div>
+            <p class="kicker">Taquería menu</p>
+            <h2>From the plancha</h2>
+          </div>
+          <p>Order by phone, or find Chuchos on DoorDash and Instagram. Ask the counter what is coming off the plancha today.</p>
+        </div>
+        <div class="menu-board">
+          <article><div><h3>Tacos de suadero</h3><p>A street-taco classic, served with homemade tortillas.</p></div><span class="tag">Tacos</span></article>
+          <article><div><h3>Campechanos</h3><p>The mixed taco, built for a full, savory bite.</p></div><span class="tag">Tacos</span></article>
+          <article><div><h3>Birria tacos</h3><p>Birria tacos, rich and ready for dipping.</p></div><span class="tag">Birria</span></article>
+          <article><div><h3>Shrimp &amp; fish tacos</h3><p>Seafood tacos alongside the meat classics.</p></div><span class="tag">Mariscos</span></article>
+          <article><div><h3>Gorditas</h3><p>Thick masa pockets, filled and served hot.</p></div><span class="tag">Masa</span></article>
+          <article><div><h3>Volcanes</h3><p>Crisp tortilla bases piled with toppings.</p></div><span class="tag">Antojitos</span></article>
+          <article><div><h3>Homemade tortillas</h3><p>Tortillas made in house for the tacos.</p></div><span class="tag">Hechas aquí</span></article>
+          <article><div><h3>Horchata &amp; pineapple water</h3><p>Aguas frescas to go with the meal.</p></div><span class="tag">Drinks</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="order-band">
+      <div class="wrap">
+        <div>
+          <h2>Call ahead or order on DoorDash</h2>
+          <p>Chuchos is on DoorDash. For the fastest answer, call (561) 965-0625.</p>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-cream" href="tel:+15619650625">Call (561) 965-0625</a>
+          <a class="btn btn-line" href="https://www.instagram.com/chuchos.tacos/">Message on Instagram</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="plates">
+      <div class="wrap">
+        <div class="section-top">
+          <div>
+            <p class="kicker">On the table</p>
+            <h2>Color, masa, and salsa</h2>
+          </div>
+        </div>
+        <div class="tiles">
+          <figure>
+            <img src="img/tacos-color.jpg" alt="Mexican tacos on a colorful table" width="1400" height="931">
+            <figcaption>Tacos for the table</figcaption>
+          </figure>
+          <figure>
+            <img src="img/gorditas.jpg" alt="Traditional Mexican quesadillas or gorditas" width="1400" height="1867">
+            <figcaption>Gorditas &amp; antojitos</figcaption>
+          </figure>
+          <figure>
+            <img src="img/street-tacos.jpg" alt="Street tacos" width="1400" height="1102">
+            <figcaption>Street tacos</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit">
+      <div class="wrap visit">
+        <article>
+          <p class="kicker">Visit</p>
+          <h2>Greenacres</h2>
+          <p>5371 10th Avenue North Suite 6<br>Greenacres, FL 33463</p>
+          <p><a href="tel:+15619650625">(561) 965-0625</a></p>
+          <p><a class="btn btn-clay" href="https://www.google.com/maps/search/?api=1&amp;query=Chuchos+Tacos%2C+5371+10th+Avenue+North+Suite+6%2C+Greenacres%2C+FL+33463">Get Directions</a></p>
+          <div class="socials">
+            <a href="https://www.instagram.com/chuchos.tacos/">Instagram</a>
+            <a href="https://www.facebook.com/chuchostacosss/">Facebook</a>
+            <a href="https://www.tiktok.com/@chuchostaco">TikTok</a>
+          </div>
+        </article>
+        <article>
+          <p class="kicker">Hours</p>
+          <h2>Open daily</h2>
+          <table class="hours">
+            <tr><td>Monday – Sunday</td><td>10:00 AM – 10:00 PM</td></tr>
+          </table>
+          <p>Rated 4.5 from 197 reviews.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <span>Chuchos Tacos · Greenacres, FL</span>
+      <span>(561) 965-0625</span>
+    </div>
+  </footer>
+</body>
+</html>
