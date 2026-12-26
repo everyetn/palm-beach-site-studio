@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mom's Kitchen — Homemade From the Heart in Greenacres Since 1980</title>
+  <meta name="description" content="Greenacres' neighborhood family diner on Lake Worth Road since 1980. Golden pancakes, biscuits and gravy, scratch-made comfort plates, and homemade pies. Walk in today!" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Shrikhand&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --crimson: #9e1b24;
+      --crimson-dark: #741219;
+      --cream: #fdf6e3;
+      --cream-soft: #fffbf0;
+      --mustard: #d97706;
+      --gold: #f59e0b;
+      --espresso: #2c1810;
+      --muted: #654e43;
+      --rule: #dfc8a2;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--cream);
+      color: var(--espresso);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+
+    /* Preview Bar */
+    #pbc-preview-bar {
+      background: #1f110c;
+      color: #fdf6e3;
+      font-size: 13px;
+      padding: 9px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      border-bottom: 1px solid rgba(255,255,255,0.14);
+    }
+    #pbc-preview-bar a {
+      color: #fbbf24;
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    /* Classic Red & White Diner Awning Trim */
+    .awning {
+      height: 18px;
+      background: repeating-linear-gradient(
+        90deg,
+        var(--crimson) 0px,
+        var(--crimson) 26px,
+        #fffdf7 26px,
+        #fffdf7 52px
+      );
+      border-bottom: 3px solid var(--crimson-dark);
+      box-shadow: 0 3px 0 rgba(116, 18, 25, 0.14);
+    }
+
+    /* Centered Vintage Diner-Sign Header */
+    .diner-header {
+      background: var(--cream-soft);
+      border-bottom: 2px solid var(--rule);
+      text-align: center;
+      padding: 26px 20px 22px;
+    }
+    .est-ribbon {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--crimson);
+      border-top: 1.5px solid var(--crimson);
+      border-bottom: 1.5px solid var(--crimson);
+      padding: 4px 14px;
+      margin-bottom: 10px;
+    }
+    .diner-logo {
+      font-family: "Shrikhand", Georgia, serif;
+      font-size: clamp(36px, 5vw, 56px);
+      color: var(--crimson);
+      line-height: 1.05;
+      text-shadow: 2px 2px 0 rgba(217, 119, 6, 0.22);
+    }
+    .diner-tagline {
+      font-family: "Playfair Display", Georgia, serif;
+      font-style: italic;
+      font-size: 19px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+    .diner-nav {
+      margin-top: 18px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 22px;
+      font-size: 14px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--espresso);
+    }
+    .diner-nav a:hover { color: var(--crimson); }
+    .diner-nav .call-pill {
+      background: var(--crimson);
+      color: #fff;
+      padding: 8px 18px;
+      border-radius: 999px;
+      letter-spacing: 0.04em;
+    }
+    .diner-nav .call-pill:hover { background: var(--crimson-dark); color: #fff; }
+
+    /* Wide Warm Breakfast Hero */
+    .hero-wrap {
+      max-width: 1180px;
+      margin: 28px auto 0;
+      padding: 0 20px;
+    }
+    .hero-frame {
+      position: relative;
+      border-radius: 20px;
+      overflow: hidden;
+      border: 4px solid #fffdf7;
+      box-shadow: 0 18px 48px rgba(44, 24, 16, 0.16);
+      min-height: 490px;
+      display: flex;
+      align-items: flex-end;
+    }
+    .hero-frame img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .hero-scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(44, 24, 16, 0.18) 0%, rgba(44, 24, 16, 0.84) 100%);
+    }
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      padding: 44px 40px;
+      width: 100%;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 28px;
+      flex-wrap: wrap;
+      color: #fffdf7;
+    }
+    .hero-copy { max-width: 620px; }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--gold);
+      color: var(--espresso);
+      font-weight: 700;
+      font-size: 13px;
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    .hero-copy h1 {
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: clamp(32px, 4.2vw, 48px);
+      line-height: 1.1;
+      margin-bottom: 12px;
+    }
+    .hero-copy p { font-size: 16.5px; color: rgba(255, 251, 240, 0.92); }
+    .hero-cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .btn-red {
+      background: var(--crimson);
+      color: #fff;
+      font-weight: 700;
+      padding: 14px 26px;
+      border-radius: 999px;
+      font-size: 15px;
+      border: 2px solid var(--crimson);
+    }
+    .btn-red:hover { background: var(--crimson-dark); }
+    .btn-cream {
+      background: var(--cream-soft);
+      color: var(--espresso);
+      font-weight: 700;
+      padding: 14px 24px;
+      border-radius: 999px;
+      font-size: 15px;
+    }
+
+    /* Printed Diner Menu Board */
+    .section {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 72px 20px;
+    }
+    .menu-board {
+      background: var(--cream-soft);
+      border: 3px double var(--crimson);
+      border-radius: 16px;
+      padding: 44px 40px;
+      box-shadow: 0 12px 34px rgba(44, 24, 16, 0.08);
+    }
+    .menu-board-head {
+      text-align: center;
+      border-bottom: 2px solid var(--rule);
+      padding-bottom: 22px;
+      margin-bottom: 36px;
+    }
+    .menu-board-head .kicker {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--mustard);
+      margin-bottom: 6px;
+    }
+    .menu-board-head h2 {
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: clamp(30px, 3.8vw, 44px);
+      color: var(--crimson);
+    }
+    .menu-board-head p {
+      color: var(--muted);
+      margin-top: 6px;
+      font-size: 15.5px;
+    }
+
+    .menu-columns {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 44px;
+    }
+    .menu-col h3 {
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 24px;
+      color: var(--crimson);
+      border-bottom: 2px solid var(--crimson);
+      padding-bottom: 8px;
+      margin-bottom: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+    .menu-col h3 span {
+      font-family: "DM Sans", sans-serif;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--mustard);
+    }
+    .menu-row {
+      padding: 12px 0;
+      border-bottom: 1px dashed var(--rule);
+    }
+    .menu-row:last-child { border-bottom: none; }
+    .menu-row-title {
+      font-weight: 700;
+      font-size: 17px;
+      color: var(--espresso);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .fav-dot {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      background: #fef3c7;
+      color: #92400e;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-weight: 700;
+    }
+    .menu-row p { font-size: 14.5px; color: var(--muted); margin-top: 3px; }
+
+    /* Photo Trio Strip */
+    .photo-trio {
+      margin-top: 40px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+    .photo-card {
+      border-radius: 14px;
+      overflow: hidden;
+      background: #fff;
+      border: 1.5px solid var(--rule);
+    }
+    .photo-card img {
+      width: 100%;
+      height: 210px;
+      object-fit: cover;
+    }
+    .photo-card figcaption {
+      padding: 12px 16px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--espresso);
+    }
+
+    /* Heritage Story Strip */
+    .heritage-band {
+      background: var(--crimson);
+      color: #fffdf7;
+      padding: 68px 20px;
+    }
+    .heritage-inner {
+      max-width: 1060px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 36px;
+      align-items: center;
+    }
+    .heritage-inner h2 {
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: clamp(30px, 3.8vw, 44px);
+      line-height: 1.12;
+      margin-bottom: 16px;
+    }
+    .heritage-inner p {
+      font-size: 16px;
+      color: rgba(255, 251, 240, 0.92);
+      margin-bottom: 14px;
+    }
+    .heritage-callout {
+      background: rgba(255, 251, 240, 0.12);
+      border: 1.5px solid rgba(255, 251, 240, 0.35);
+      border-radius: 16px;
+      padding: 28px;
+      text-align: center;
+    }
+    .heritage-year {
+      font-family: "Shrikhand", Georgia, serif;
+      font-size: 54px;
+      color: #fde68a;
+      line-height: 1;
+    }
+    .heritage-callout p {
+      margin: 10px 0 0;
+      font-size: 15px;
+      color: #fffdf7;
+    }
+
+    /* Regulars Reviews */
+    .reviews-head {
+      text-align: center;
+      margin-bottom: 34px;
+    }
+    .reviews-head h2 {
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: clamp(28px, 3.5vw, 40px);
+      color: var(--crimson);
+    }
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .review-card {
+      background: var(--cream-soft);
+      border: 1.5px solid var(--rule);
+      border-radius: 16px;
+      padding: 26px;
+    }
+    .review-stars { color: var(--mustard); font-size: 17px; margin-bottom: 10px; }
+    .review-card p {
+      font-family: "Playfair Display", Georgia, serif;
+      font-style: italic;
+      font-size: 17.5px;
+      color: var(--espresso);
+      margin-bottom: 14px;
+    }
+    .review-by { font-size: 13px; font-weight: 700; color: var(--muted); }
+
+    /* Hours & Directions */
+    .visit-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+    }
+    .visit-box {
+      background: var(--cream-soft);
+      border: 1.5px solid var(--rule);
+      border-radius: 16px;
+      padding: 32px;
+    }
+    .visit-box h3 {
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 26px;
+      color: var(--crimson);
+      margin-bottom: 16px;
+    }
+    .hours-list {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+      font-size: 15.5px;
+    }
+    .hours-list li {
+      display: flex;
+      justify-content: space-between;
+      border-bottom: 1px dashed var(--rule);
+      padding-bottom: 8px;
+    }
+    .hours-list li:last-child { border-bottom: none; }
+    .phone-link {
+      display: inline-block;
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 28px;
+      font-weight: 900;
+      color: var(--crimson);
+      margin: 12px 0 18px;
+    }
+    .social-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+    .social-links a {
+      background: var(--cream);
+      border: 1.5px solid var(--rule);
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--espresso);
+    }
+    .social-links a:hover { border-color: var(--crimson); color: var(--crimson); }
+
+    footer {
+      background: var(--espresso);
+      color: rgba(253, 246, 227, 0.8);
+      text-align: center;
+      padding: 26px 20px;
+      font-size: 13.5px;
+    }
+
+    @media (max-width: 860px) {
+      .menu-columns, .photo-trio, .heritage-inner, .reviews-grid, .visit-grid { grid-template-columns: 1fr; }
+      .menu-board { padding: 28px 20px; }
+      .hero-inner { padding: 28px 22px; }
+    }
+  </style>
+</head>
+<body>
+  <div id="pbc-preview-bar">
+    <span>Custom preview built for <strong>Mom's Kitchen</strong></span>
+    <a href="/palm-beach-site-studio/claim/moms-kitchen/">Claim This Website &rarr;</a>
+  </div>
+
+  <div class="awning" aria-hidden="true"></div>
+
+  <header class="diner-header">
+    <div class="est-ribbon">Greenacres, Florida &middot; Serving Lake Worth Road Since 1980</div>
+    <div class="diner-logo">Mom's Kitchen</div>
+    <div class="diner-tagline">Homemade from the Heart &middot; Walk Right In</div>
+    <nav class="diner-nav">
+      <a href="#menu">Diner Menu</a>
+      <a href="#heritage">Our Story</a>
+      <a href="#regulars">Regulars Say</a>
+      <a href="#visit">Hours &amp; Directions</a>
+      <a href="tel:+15619644931" class="call-pill">(561) 964-4931</a>
+    </nav>
+  </header>
+
+  <div class="hero-wrap">
+    <section class="hero-frame">
+      <img src="./img/hero-pancakes.jpg" alt="Warm golden pancakes with syrup at Mom's Kitchen diner in Greenacres" />
+      <div class="hero-scrim"></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <div class="hero-badge">&#9733; 4.5 Stars &middot; 415 Local Reviews &middot; No Reservations Needed</div>
+          <h1>Hot Coffee, Golden Pancakes &amp; Scratch-Made Comfort Plates.</h1>
+          <p>Pull up a booth on Lake Worth Road for breakfast all day, hearty homestyle dinners, and slices of fresh pie — served with the warmth of a grandma’s kitchen.</p>
+        </div>
+        <div class="hero-cta-group">
+          <a href="#menu" class="btn-red">See the Menu</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Mom%27s+Kitchen%2C+7478+Lake+Worth+Road%2C+Greenacres%2C+FL+33467" target="_blank" rel="noopener" class="btn-cream">Directions</a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <section id="menu" class="section">
+    <div class="menu-board">
+      <div class="menu-board-head">
+        <div class="kicker">Open 7 Days &middot; Breakfast Starting at 7:00 AM</div>
+        <h2>Mom's Classic Diner Menu</h2>
+        <p>Everything cooked hot off the griddle and sauces made from scratch — just the way Greenacres likes it.</p>
+      </div>
+
+      <div class="menu-columns">
+        <div class="menu-col">
+          <h3>Breakfast All Day <span>Off the Griddle</span></h3>
+          <div class="menu-row">
+            <div class="menu-row-title">Golden Pancakes &amp; French Toast <span class="fav-dot">Local Legend</span></div>
+            <p>Fluffy, hot off the griddle and served with one farm-fresh egg plus your choice of crispy bacon or sausage.</p>
+          </div>
+          <div class="menu-row">
+            <div class="menu-row-title">Mom's Mouse Pancake <span class="fav-dot">Kids' Favorite</span></div>
+            <p>Our famous kids' pancake plate topped with a cheerful whipped-cream face.</p>
+          </div>
+          <div class="menu-row">
+            <div class="menu-row-title">Southern Eggs Benedict &amp; Biscuits and Gravy</div>
+            <p>Fluffy buttermilk biscuits smothered in savory country sausage gravy, or our hearty Southern Benedict.</p>
+          </div>
+          <div class="menu-row">
+            <div class="menu-row-title">Omelette of the Day &amp; Italian Sausage &amp; Eggs</div>
+            <p>Fluffy three-egg omelettes — including our bacon-and-cheese classic — or savory Italian sausage and eggs.</p>
+          </div>
+        </div>
+
+        <div class="menu-col">
+          <h3>Classics, Dinners &amp; Pies <span>Scratch Kitchen</span></h3>
+          <div class="menu-row">
+            <div class="menu-row-title">Country Fried Steak &amp; Homestyle Meatloaf <span class="fav-dot">Comfort Classic</span></div>
+            <p>Crispy country fried steak topped with rich sausage gravy, or thick-sliced homestyle meatloaf.</p>
+          </div>
+          <div class="menu-row">
+            <div class="menu-row-title">Open-Faced Roast Beef &amp; Famous Tuna Melt</div>
+            <p>Tender hot roast beef over bread with gravy, or the grilled tuna melt our regulars come back for every week.</p>
+          </div>
+          <div class="menu-row">
+            <div class="menu-row-title">Spaghetti &amp; Meatballs, Crab Cakes &amp; Duck à l'Orange</div>
+            <p>Old-school diner range with scratch-made sauces — from hearty pasta and crab cakes to classic evening specials.</p>
+          </div>
+          <div class="menu-row">
+            <div class="menu-row-title">Homemade Soup of the Day &amp; Fresh Pies</div>
+            <p>Simmered daily in-house, plus classic slices of apple pie and coconut cream pie.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="photo-trio">
+        <figure class="photo-card">
+          <img src="./img/eggs-bacon.jpg" alt="Scrambled eggs and crispy bacon breakfast plate" />
+          <figcaption>Farm-Fresh Eggs &amp; Crispy Bacon</figcaption>
+        </figure>
+        <figure class="photo-card">
+          <img src="./img/diner-breakfast.jpg" alt="Griddle pancakes and eggs breakfast combo" />
+          <figcaption>Griddle Classics Served Hot All Day</figcaption>
+        </figure>
+        <figure class="photo-card">
+          <img src="./img/diner-coffee.jpg" alt="Classic eggs and toast breakfast" />
+          <figcaption>Simple, Honest Morning Plates</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="heritage" class="heritage-band">
+    <div class="heritage-inner">
+      <div>
+        <h2>Serving Greenacres Since 1980</h2>
+        <p>Now in our fifth decade on the same corner of Lake Worth Road, Mom’s Kitchen is the kind of neighborhood diner where the staff remembers your coffee order and every sauce is still made from scratch.</p>
+        <p>Whether you're stopping in at 7:00 AM for biscuits and gravy, bringing the grandkids for a Mom’s Mouse pancake, or sitting down for meatloaf and apple pie on a Friday night — no reservations are ever needed. Just walk in and grab a booth.</p>
+      </div>
+      <div class="heritage-callout">
+        <div class="heritage-year">1980</div>
+        <p><strong>45+ Years on Lake Worth Road</strong><br />Family-run hospitality &middot; Walk-ins always welcome</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="regulars" class="section">
+    <div class="reviews-head">
+      <h2>Straight From Our Regulars</h2>
+      <p style="color: var(--muted); margin-top: 6px;">4.5 stars across 415 Greenacres and Lake Worth neighbors</p>
+    </div>
+    <div class="reviews-grid">
+      <article class="review-card">
+        <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>“The menu features a variety of dishes, including breakfast options like pancakes, which are considered some of the best around.”</p>
+        <div class="review-by">Local Breakfast Regular</div>
+      </article>
+      <article class="review-card">
+        <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>“The atmosphere is welcoming and clean, with attentive staff providing fast, friendly, and accurate service.”</p>
+        <div class="review-by">Greenacres Neighbor</div>
+      </article>
+      <article class="review-card">
+        <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>“Mom's Kitchen continues to impress with its delicious dishes, friendly staff, and inviting setting — feeling just like eating in a grandma's kitchen.”</p>
+        <div class="review-by">Longtime Diner Guest</div>
+      </article>
+    </div>
+  </section>
+
+  <section id="visit" class="section" style="padding-top: 0;">
+    <div class="visit-grid">
+      <div class="visit-box">
+        <h3>Diner Hours</h3>
+        <ul class="hours-list">
+          <li><span>Monday – Saturday</span><strong>7:00 AM – 9:00 PM</strong></li>
+          <li><span>Sunday</span><strong>7:00 AM – 3:00 PM</strong></li>
+          <li><span>Seating</span><strong>Walk-Ins Welcome &middot; No Reservations</strong></li>
+        </ul>
+      </div>
+      <div class="visit-box">
+        <h3>Find Us on Lake Worth Road</h3>
+        <div style="font-size: 18px; font-weight: 700;">7478 Lake Worth Road</div>
+        <div style="color: var(--muted);">Greenacres, FL 33467</div>
+        <a href="tel:+15619644931" class="phone-link">(561) 964-4931</a>
+        <div class="social-links">
+          <a href="https://www.google.com/maps/search/?api=1&query=Mom%27s+Kitchen%2C+7478+Lake+Worth+Road%2C+Greenacres%2C+FL+33467" target="_blank" rel="noopener">Get Directions</a>
+          <a href="https://www.facebook.com/momskitchenlakeworth33467" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://www.instagram.com/momskitchen_33467/" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="awning" aria-hidden="true"></div>
+  <footer>
+    &copy; Mom's Kitchen &middot; 7478 Lake Worth Road, Greenacres, FL 33467 &middot; (561) 964-4931
+  </footer>
+</body>
+</html>

@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bling Bling Barber Shop — Precision Fades &amp; Luxury Cuts in West Palm Beach</title>
+  <meta name="description" content="Bling Bling Barber Shop on N Military Trail in West Palm Beach. Precision skin fades, scissor cuts, straight-razor shaves, beard detailing, and custom designs. Open 7 days." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --obsidian: #08080A;
+      --obsidian-soft: #111115;
+      --obsidian-card: #15151B;
+      --gold: #D4AF37;
+      --gold-bright: #F7E27B;
+      --gold-pale: #FFF5C8;
+      --gold-deep: #9B781C;
+      --ink: #F5F2EA;
+      --muted: #A9A49A;
+      --line: rgba(212, 175, 55, 0.24);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--obsidian);
+      color: var(--ink);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    h1, h2, h3, .display { font-family: 'Cinzel', Georgia, serif; }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+
+    /* Sparkle & Foil Keyframes */
+    @keyframes sparkleTwinkle {
+      0%, 100% { opacity: 0.22; transform: scale(0.65) rotate(0deg); }
+      50% { opacity: 1; transform: scale(1.18) rotate(18deg); }
+    }
+    @keyframes goldShimmer {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    @keyframes sheenSweep {
+      0% { transform: translateX(-140%) skewX(-22deg); }
+      35%, 100% { transform: translateX(260%) skewX(-22deg); }
+    }
+    @keyframes diamondPulse {
+      0%, 100% { filter: drop-shadow(0 0 6px rgba(247, 226, 123, 0.45)); }
+      50% { filter: drop-shadow(0 0 16px rgba(255, 245, 200, 0.85)); }
+    }
+
+    .sparkle {
+      position: absolute;
+      pointer-events: none;
+      animation: sparkleTwinkle 3.2s ease-in-out infinite;
+      filter: drop-shadow(0 0 8px rgba(247, 226, 123, 0.75));
+      z-index: 4;
+    }
+    .sparkle.s1 { animation-duration: 2.8s; animation-delay: 0s; }
+    .sparkle.s2 { animation-duration: 3.6s; animation-delay: 0.9s; }
+    .sparkle.s3 { animation-duration: 3.1s; animation-delay: 1.6s; }
+    .sparkle.s4 { animation-duration: 2.5s; animation-delay: 0.4s; }
+
+    .gold-foil-text {
+      background: linear-gradient(110deg, #B98E24 0%, #F7E27B 28%, #FFF9DF 48%, #D4AF37 68%, #F7E27B 100%);
+      background-size: 240% 240%;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      animation: goldShimmer 6s ease-in-out infinite;
+    }
+
+    /* Preview Bar */
+    #pbc-preview-bar {
+      background: #040405;
+      color: #EFE8D4;
+      font-size: 13px;
+      padding: 9px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      border-bottom: 1px solid rgba(212, 175, 55, 0.35);
+      position: relative;
+      z-index: 60;
+    }
+    #pbc-preview-bar a {
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+      color: #08080A;
+      font-weight: 800;
+      padding: 5px 13px;
+      border-radius: 4px;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(8, 8, 10, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-inner {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand-diamond {
+      width: 36px;
+      height: 36px;
+      animation: diamondPulse 3.5s ease-in-out infinite;
+      flex-shrink: 0;
+    }
+    .brand-name strong {
+      display: block;
+      font-family: 'Cinzel', serif;
+      font-size: 18px;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      color: var(--gold-bright);
+      line-height: 1.1;
+    }
+    .brand-name span {
+      font-size: 10.5px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+    }
+    nav a {
+      font-size: 13.5px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: rgba(245, 242, 234, 0.82);
+      transition: color .15s ease;
+    }
+    nav a:hover { color: var(--gold-bright); }
+    .nav-cta {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, var(--gold-bright) 0%, var(--gold) 55%, #B88B1E 100%);
+      color: #08080A !important;
+      padding: 10px 18px;
+      border-radius: 4px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      white-space: nowrap;
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      padding: 66px 24px 82px;
+      background:
+        radial-gradient(circle at 22% 20%, rgba(212, 175, 55, 0.14) 0%, transparent 45%),
+        radial-gradient(circle at 82% 72%, rgba(247, 226, 123, 0.1) 0%, transparent 42%),
+        var(--obsidian);
+      overflow: hidden;
+    }
+    .hero-grid {
+      position: relative;
+      z-index: 2;
+      max-width: 1220px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .hero-copy { position: relative; }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold-bright);
+      margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-size: clamp(2.65rem, 4.9vw, 4.25rem);
+      line-height: 1.04;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      margin-bottom: 20px;
+      text-transform: uppercase;
+    }
+    .hero-lead {
+      font-size: 16.5px;
+      color: #CCC7BC;
+      max-width: 530px;
+      margin-bottom: 30px;
+      line-height: 1.7;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 34px;
+    }
+    .btn-bling {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, #FFF3B0 0%, #E7C34E 42%, #B98C1F 100%);
+      color: #08080A;
+      font-weight: 800;
+      font-size: 14.5px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 15px 28px;
+      border-radius: 4px;
+      box-shadow: 0 12px 32px rgba(212, 175, 55, 0.3);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: transform .15s ease;
+    }
+    .btn-bling::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      width: 45%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.72), transparent);
+      animation: sheenSweep 4.2s ease-in-out infinite;
+    }
+    .btn-bling:hover { transform: translateY(-2px); }
+    .btn-ghost {
+      border: 1px solid var(--gold);
+      color: var(--gold-bright);
+      font-weight: 700;
+      font-size: 14.5px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 15px 24px;
+      border-radius: 4px;
+      transition: background .15s ease;
+    }
+    .btn-ghost:hover { background: rgba(212, 175, 55, 0.14); }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      border-top: 1px solid var(--line);
+      padding-top: 22px;
+    }
+    .stat strong {
+      display: block;
+      font-family: 'Cinzel', serif;
+      font-size: 22px;
+      color: var(--gold-bright);
+    }
+    .stat span {
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    /* Diamond-Cut Framed Hero Photo */
+    .diamond-stage {
+      position: relative;
+      padding: 18px;
+    }
+    .diamond-frame {
+      position: relative;
+      border: 1.5px solid rgba(247, 226, 123, 0.55);
+      padding: 10px;
+      background: linear-gradient(145deg, rgba(212, 175, 55, 0.15), rgba(8, 8, 10, 0.9));
+      box-shadow: 0 28px 65px rgba(0, 0, 0, 0.65), inset 0 0 26px rgba(212, 175, 55, 0.12);
+    }
+    .diamond-frame::before,
+    .diamond-frame::after {
+      content: "";
+      position: absolute;
+      width: 24px;
+      height: 24px;
+      border-color: var(--gold-bright);
+      border-style: solid;
+      pointer-events: none;
+    }
+    .diamond-frame::before { top: -5px; left: -5px; border-width: 3px 0 0 3px; }
+    .diamond-frame::after { bottom: -5px; right: -5px; border-width: 0 3px 3px 0; }
+    .diamond-photo-wrap {
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      position: relative;
+    }
+    .diamond-photo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .vip-tag {
+      position: absolute;
+      bottom: 18px;
+      left: 18px;
+      right: 18px;
+      background: rgba(8, 8, 10, 0.88);
+      border: 1px solid rgba(247, 226, 123, 0.45);
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      backdrop-filter: blur(8px);
+    }
+    .vip-tag strong {
+      font-family: 'Cinzel', serif;
+      font-size: 12.5px;
+      color: var(--gold-bright);
+      letter-spacing: 0.06em;
+      white-space: nowrap;
+    }
+    .vip-tag span {
+      font-size: 12px;
+      color: #DDD6C5;
+    }
+
+    /* Diamond Section Divider */
+    .bling-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 6px 24px;
+      position: relative;
+    }
+    .bling-divider::before,
+    .bling-divider::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.55), transparent);
+    }
+
+    /* Sections */
+    .section {
+      padding: 78px 24px;
+      position: relative;
+    }
+    .container {
+      max-width: 1220px;
+      margin: 0 auto;
+    }
+    .section-head {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 48px;
+      position: relative;
+    }
+    .kicker {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 10px;
+    }
+    .section-head h2 {
+      font-size: clamp(1.95rem, 3.4vw, 2.9rem);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--ink);
+      margin-bottom: 12px;
+    }
+    .section-head p {
+      color: var(--muted);
+      font-size: 15.5px;
+    }
+
+    /* Gallery */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .gallery-card {
+      position: relative;
+      background: var(--obsidian-card);
+      border: 1px solid var(--line);
+      padding: 10px;
+      transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
+    }
+    .gallery-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--gold-bright);
+      box-shadow: 0 18px 40px rgba(212, 175, 55, 0.16);
+    }
+    .gallery-img {
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      margin-bottom: 14px;
+    }
+    .gallery-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .35s ease; }
+    .gallery-card:hover .gallery-img img { transform: scale(1.04); }
+    .gallery-meta {
+      padding: 4px 8px 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .gallery-meta h3 {
+      font-size: 16px;
+      color: var(--gold-bright);
+      letter-spacing: 0.05em;
+    }
+    .gallery-meta span {
+      font-size: 11px;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    /* Services */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+    .service-card {
+      position: relative;
+      background: linear-gradient(155deg, #17171E 0%, #0E0E12 100%);
+      border: 1px solid var(--line);
+      padding: 30px;
+      overflow: hidden;
+      transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease;
+    }
+    .service-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at top right, rgba(247, 226, 123, 0.16), transparent 55%);
+      opacity: 0;
+      transition: opacity .25s ease;
+      pointer-events: none;
+    }
+    .service-card:hover {
+      border-color: var(--gold-bright);
+      transform: translateY(-3px);
+      box-shadow: 0 18px 38px rgba(212, 175, 55, 0.14);
+    }
+    .service-card:hover::before { opacity: 1; }
+    .svc-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+    .svc-num {
+      font-family: 'Cinzel', serif;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.18em;
+      color: var(--gold-bright);
+      border: 1px solid rgba(247, 226, 123, 0.45);
+      padding: 4px 10px;
+    }
+    .service-card h3 {
+      font-size: 20px;
+      color: var(--ink);
+      margin-bottom: 10px;
+      letter-spacing: 0.03em;
+    }
+    .service-card p {
+      font-size: 14.5px;
+      color: #B8B2A6;
+      line-height: 1.65;
+    }
+
+    /* About / Respect Band */
+    .shop-band {
+      background: var(--obsidian-soft);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .shop-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 44px;
+      align-items: center;
+    }
+    .shop-copy h2 {
+      font-size: clamp(1.9rem, 3vw, 2.55rem);
+      color: var(--gold-bright);
+      margin-bottom: 18px;
+      line-height: 1.16;
+    }
+    .shop-copy p {
+      color: #C7C2B6;
+      font-size: 15.5px;
+      margin-bottom: 16px;
+      line-height: 1.72;
+    }
+    .shop-badges {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    .shop-badge {
+      background: #0B0B0F;
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--gold);
+      padding: 18px;
+    }
+    .shop-badge strong {
+      display: block;
+      font-family: 'Cinzel', serif;
+      font-size: 14.5px;
+      color: var(--gold-bright);
+      margin-bottom: 5px;
+    }
+    .shop-badge span {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    /* Reviews */
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+    .review-card {
+      background: var(--obsidian-card);
+      border: 1px solid var(--line);
+      border-top: 2px solid var(--gold-bright);
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+    .stars { color: var(--gold-bright); letter-spacing: 0.1em; font-size: 15px; }
+    .review-card p { font-size: 15.5px; color: #EAE4D5; line-height: 1.65; }
+    .review-author {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    /* Visit */
+    .visit-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 26px;
+    }
+    .visit-box {
+      background: var(--obsidian-card);
+      border: 1px solid var(--line);
+      padding: 34px;
+    }
+    .visit-box h3 {
+      font-size: 24px;
+      color: var(--gold-bright);
+      margin-bottom: 18px;
+      letter-spacing: 0.04em;
+    }
+    .hours-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 13px 0;
+      border-bottom: 1px solid rgba(212, 175, 55, 0.14);
+      font-size: 15px;
+    }
+    .hours-row:last-of-type { border-bottom: none; }
+    .hours-row strong { color: var(--gold-pale); }
+    .phone-big {
+      font-family: 'Cinzel', serif;
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--gold-bright);
+      display: inline-block;
+      margin: 10px 0 14px;
+    }
+    .link-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 22px;
+    }
+    .link-btn {
+      border: 1px solid var(--gold);
+      color: var(--gold-bright);
+      padding: 10px 18px;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      transition: all .15s ease;
+    }
+    .link-btn:hover { background: var(--gold); color: #08080A; }
+
+    footer {
+      border-top: 1px solid var(--line);
+      text-align: center;
+      padding: 26px 24px;
+      color: var(--muted);
+      font-size: 13px;
+      background: #050507;
+    }
+
+    @media (max-width: 960px) {
+      .hero-grid, .gallery-grid, .services-grid, .shop-grid, .reviews-grid, .visit-grid {
+        grid-template-columns: 1fr;
+      }
+      nav a:not(.nav-cta) { display: none; }
+    }
+    @media (max-width: 600px) {
+      .hero { padding: 44px 18px 60px; }
+      .section { padding: 56px 18px; }
+      .hero-stats, .shop-badges { grid-template-columns: 1fr; }
+      .diamond-stage { padding: 8px 0; }
+      .vip-tag { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <div id="pbc-preview-bar">
+    <span>Custom preview built for <strong>Bling Bling Barber Shop</strong></span>
+    <a href="/palm-beach-site-studio/claim/bling-bling-barber/">Claim This Website &rarr;</a>
+  </div>
+
+  <header>
+    <div class="nav-inner">
+      <a href="#top" class="brand">
+        <svg class="brand-diamond" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+          <polygon points="11,8 33,8 41,18 22,39 3,18" fill="rgba(212,175,55,0.14)" stroke="#F7E27B" stroke-width="2"/>
+          <polyline points="3,18 41,18" stroke="#D4AF37" stroke-width="1.5"/>
+          <polyline points="11,8 16,18 22,39 28,18 33,8" stroke="#F7E27B" stroke-width="1.4"/>
+          <polyline points="16,18 22,8 28,18" stroke="#FFF5C8" stroke-width="1.2"/>
+        </svg>
+        <div class="brand-name">
+          <strong>BLING BLING</strong>
+          <span>Barber Shop &middot; WPB</span>
+        </div>
+      </a>
+      <nav>
+        <a href="#work">The Work</a>
+        <a href="#services">Services</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#visit">Hours &amp; Visit</a>
+        <a href="tel:5615574194" class="nav-cta">Call (561) 557-4194</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="top" class="hero">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <!-- Twinkling Diamond Star Sparkles around Brand Lockup -->
+        <svg class="sparkle s1" style="top:-18px; left:-14px; width:24px; height:24px;" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 0L14.6 9.4L24 12L14.6 14.6L12 24L9.4 14.6L0 12L9.4 9.4Z" fill="#FFF5C8"/>
+        </svg>
+        <svg class="sparkle s2" style="top:14px; right:12px; width:18px; height:18px;" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 0L14.6 9.4L24 12L14.6 14.6L12 24L9.4 14.6L0 12L9.4 9.4Z" fill="#F7E27B"/>
+        </svg>
+        <svg class="sparkle s3" style="bottom:110px; right:28px; width:14px; height:14px;" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 0L14.6 9.4L24 12L14.6 14.6L12 24L9.4 14.6L0 12L9.4 9.4Z" fill="#FFF5C8"/>
+        </svg>
+
+        <div class="eyebrow">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <polygon points="6,3 18,3 22,9 12,21 2,9" stroke="#F7E27B" stroke-width="1.8" fill="rgba(247,226,123,0.2)"/>
+          </svg>
+          West Palm Beach &middot; N Military Trail Suite H
+        </div>
+        <h1>
+          Sharp Fades.<br />
+          <span class="gold-foil-text">Diamond Finish.</span>
+        </h1>
+        <p class="hero-lead">
+          Precision skin fades, scissor cuts, hot straight-razor shaves, razor-sharp beard detailing, and custom old-school &amp; new-school designs. Open 7 days a week on Military Trail. Walk-ins welcome. Hablamos Español.
+        </p>
+        <div class="hero-actions">
+          <a href="tel:5615574194" class="btn-bling">Book or Walk In Today &rarr;</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Bling+Bling+Barber+Shop%2C+1937+N+Military+Trl+H%2C+West+Palm+Beach%2C+FL+33409" target="_blank" rel="noopener" class="btn-ghost">Get Directions</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <strong>4.7 &#9733;</strong>
+            <span>128 Local Reviews</span>
+          </div>
+          <div class="stat">
+            <strong>7 Days</strong>
+            <span>Open Every Day</span>
+          </div>
+          <div class="stat">
+            <strong>All Ages</strong>
+            <span>Men, Women &amp; Kids</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="diamond-stage">
+        <svg class="sparkle s4" style="top:2px; right:6px; width:28px; height:28px;" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 0L14.6 9.4L24 12L14.6 14.6L12 24L9.4 14.6L0 12L9.4 9.4Z" fill="#FFF5C8"/>
+        </svg>
+        <svg class="sparkle s2" style="bottom:6px; left:6px; width:20px; height:20px;" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 0L14.6 9.4L24 12L14.6 14.6L12 24L9.4 14.6L0 12L9.4 9.4Z" fill="#F7E27B"/>
+        </svg>
+
+        <div class="diamond-frame">
+          <div class="diamond-photo-wrap">
+            <img src="./img/hero-fade.jpg" alt="Precision fade haircut at Bling Bling Barber Shop in West Palm Beach" />
+            <div class="vip-tag">
+              <strong>1937 N Military Trl, Suite H</strong>
+              <span>Spacious Floor &middot; Full Team &middot; Short Waits</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Faceted Diamond Divider -->
+  <div class="bling-divider" aria-hidden="true">
+    <svg width="26" height="26" viewBox="0 0 44 44" fill="none">
+      <polygon points="11,8 33,8 41,18 22,39 3,18" fill="rgba(212,175,55,0.18)" stroke="#F7E27B" stroke-width="2"/>
+      <polyline points="3,18 41,18" stroke="#D4AF37" stroke-width="1.5"/>
+      <polyline points="11,8 16,18 22,39 28,18 33,8" stroke="#F7E27B" stroke-width="1.3"/>
+    </svg>
+  </div>
+
+  <section id="work" class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Craft in the Chair</span>
+        <h2>Precision From Every Angle</h2>
+        <p>Every blend, lineup, and straight-razor finish is cut to shine from the moment you step out of the chair.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-card">
+          <div class="gallery-img">
+            <img src="./img/precision-cut.jpg" alt="Skin fades and tapers at Bling Bling Barber Shop" />
+          </div>
+          <div class="gallery-meta">
+            <h3>Skin Fades &amp; Tapers</h3>
+            <span>VIP Blend</span>
+          </div>
+        </div>
+        <div class="gallery-card">
+          <div class="gallery-img">
+            <img src="./img/clipper-work.jpg" alt="Classic scissor cuts and clean lineups" />
+          </div>
+          <div class="gallery-meta">
+            <h3>Classic Scissor Cuts</h3>
+            <span>Tailored Fit</span>
+          </div>
+        </div>
+        <div class="gallery-card">
+          <div class="gallery-img">
+            <img src="./img/beard-shave.jpg" alt="Beard sculpting and straight-razor shaves" />
+          </div>
+          <div class="gallery-meta">
+            <h3>Beards &amp; Razor Shaves</h3>
+            <span>Crisp Lines</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="section" style="padding-top: 20px;">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">In the Chair</span>
+        <h2>Services &amp; Specialties</h2>
+        <p>Explain what you want once — our experienced barbers handle every hair texture, beard shape, and custom style with zero compromise.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="svc-top">
+            <span class="svc-num">01</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0L14.6 9.4L24 12L14.6 14.6L12 24L9.4 14.6L0 12L9.4 9.4Z" fill="#D4AF37"/></svg>
+          </div>
+          <h3>Fades &amp; Classic Haircuts</h3>
+          <p>Skin fades, mid fades, tapers, and crisp scissor work tailored cleanly to your head shape and everyday style.</p>
+        </div>
+        <div class="service-card">
+          <div class="svc-top">
+            <span class="svc-num">02</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0L14.6 9.4L24 12L14.6 14.6L12 24L9.4 14.6L0 12L9.4 9.4Z" fill="#D4AF37"/></svg>
+          </div>
+          <h3>Beard Detailing &amp; Straight Shaves</h3>
+          <p>Razor-sharp cheek and neck lineups, beard sculpting, full straight-razor shaves, and clean head shaves.</p>
+        </div>
+        <div class="service-card">
+          <div class="svc-top">
+            <span class="svc-num">03</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0L14.6 9.4L24 12L14.6 14.6L12 24L9.4 14.6L0 12L9.4 9.4Z" fill="#D4AF37"/></svg>
+          </div>
+          <h3>Old-School &amp; New-School Designs</h3>
+          <p>Custom freestyle and geometric linework cut cleanly by barbers who specialize in creative razor designs.</p>
+        </div>
+        <div class="service-card">
+          <div class="svc-top">
+            <span class="svc-num">04</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0L14.6 9.4L24 12L14.6 14.6L12 24L9.4 14.6L0 12L9.4 9.4Z" fill="#D4AF37"/></svg>
+          </div>
+          <h3>Men’s, Women’s &amp; Children’s Cuts</h3>
+          <p>A welcoming, full-service shop for the whole family — known locally for patient, attentive cuts for kids too.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section shop-band">
+    <div class="container shop-grid">
+      <div class="shop-copy">
+        <span class="kicker">The Shop on Military Trail</span>
+        <h2>Spacious, Organized &amp; Built Around Respect</h2>
+        <p>
+          With a spacious floor and a full lineup of skilled barbers on staff, Bling Bling Barber Shop keeps wait times moving without ever rushing a cut. Clients come back because you only have to explain your style once — even with difficult or thick hair.
+        </p>
+        <p>
+          Families across West Palm Beach also trust our owner and team for genuinely patient, kind service with children, including kids on the autism spectrum.
+        </p>
+      </div>
+
+      <div class="shop-badges">
+        <div class="shop-badge">
+          <strong>Walk-Ins Welcome</strong>
+          <span>Call ahead to reserve or walk right in 7 days a week</span>
+        </div>
+        <div class="shop-badge">
+          <strong>Hablamos Español</strong>
+          <span>Friendly bilingual barbers on staff every day</span>
+        </div>
+        <div class="shop-badge">
+          <strong>Easy Payments</strong>
+          <span>Cash, debit/credit cards &amp; mobile wallets accepted</span>
+        </div>
+        <div class="shop-badge">
+          <strong>Accessible &amp; Convenient</strong>
+          <span>Wheelchair accessible with easy Military Trail parking</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">4.7 Stars &middot; 128 Reviews</span>
+        <h2>What West Palm Beach Clients Say</h2>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div>
+            <div class="stars" style="margin-bottom: 12px;">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>“Incredible skill with scissors and fades — especially for beards. Walked out looking sharp every single time.”</p>
+          </div>
+          <span class="review-author">West Palm Beach Client</span>
+        </div>
+        <div class="review-card">
+          <div>
+            <div class="stars" style="margin-bottom: 12px;">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>“Did a great haircut even with difficult, messy hair — I only needed to explain what I wanted once.”</p>
+          </div>
+          <span class="review-author">Verified Local Regular</span>
+        </div>
+        <div class="review-card">
+          <div>
+            <div class="stars" style="margin-bottom: 12px;">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>“Spacious, organized shop with plenty of skilled barbers on staff, so service is always timely and professional.”</p>
+          </div>
+          <span class="review-author">Military Trail Regular</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="bling-divider" aria-hidden="true">
+    <svg width="24" height="24" viewBox="0 0 24 24"><path d="M12 0L14.6 9.4L24 12L14.6 14.6L12 24L9.4 14.6L0 12L9.4 9.4Z" fill="#F7E27B"/></svg>
+  </div>
+
+  <section id="visit" class="section">
+    <div class="container visit-grid">
+      <div class="visit-box">
+        <span class="kicker">Visit the Shop</span>
+        <h3>Bling Bling Barber Shop</h3>
+        <p style="font-size: 16px; color: #E5DFD2;"><strong>1937 N Military Trl, Suite H</strong><br />West Palm Beach, FL 33409</p>
+        <a href="tel:5615574194" class="phone-big">(561) 557-4194</a>
+        <p style="color: var(--muted); font-size: 14.5px;">Email: <a href="mailto:blingblingbarbershop1@gmail.com" style="color: var(--gold-bright);">blingblingbarbershop1@gmail.com</a></p>
+        <div class="link-row">
+          <a href="https://www.google.com/maps/search/?api=1&query=Bling+Bling+Barber+Shop%2C+1937+N+Military+Trl+H%2C+West+Palm+Beach%2C+FL+33409" target="_blank" rel="noopener" class="link-btn">Directions</a>
+          <a href="https://www.instagram.com/blingblingbarbershop1/" target="_blank" rel="noopener" class="link-btn">Instagram</a>
+          <a href="https://www.facebook.com/blingblingbarbershop1" target="_blank" rel="noopener" class="link-btn">Facebook</a>
+        </div>
+      </div>
+
+      <div class="visit-box">
+        <span class="kicker">Open 7 Days</span>
+        <h3>Shop Hours</h3>
+        <div class="hours-row">
+          <span>Monday – Saturday</span>
+          <strong>9:00 AM – 7:00 PM</strong>
+        </div>
+        <div class="hours-row">
+          <span>Sunday</span>
+          <strong>9:00 AM – 4:00 PM</strong>
+        </div>
+        <div class="hours-row">
+          <span>Appointments</span>
+          <strong>Call Ahead or Walk In</strong>
+        </div>
+        <p style="margin-top: 20px; font-size: 13.5px; color: var(--muted);">
+          Walk-ins welcome daily. Reservations encouraged for weekend fades and custom designs.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    &copy; Bling Bling Barber Shop &middot; 1937 N Military Trl Suite H, West Palm Beach, FL 33409 &middot; (561) 557-4194
+  </footer>
+</body>
+</html>

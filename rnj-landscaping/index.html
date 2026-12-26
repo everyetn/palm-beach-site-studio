@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RNJ Landscaping &amp; Lawn Care, LLC — Wellington Estate Landscaping</title>
+  <meta name="description" content="Family-owned Wellington estate landscaping and lawn care by brothers Rick, Nick, and Joe. Weekly lawn maintenance, palm and tree trimming, hedge sculpting, mulch, irrigation, and pressure washing." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --emerald: #0F3D2E;
+      --emerald-deep: #08251C;
+      --emerald-mid: #17523E;
+      --limestone: #F6F7F4;
+      --limestone-warm: #ECEEE7;
+      --sandstone: #C6A15B;
+      --sandstone-soft: #DFC694;
+      --ink: #13211C;
+      --muted: #4D5E57;
+      --line: rgba(15, 61, 46, 0.14);
+      --white: #FFFFFF;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--limestone);
+      color: var(--ink);
+      line-height: 1.62;
+      overflow-x: hidden;
+    }
+    h1, h2, h3, .serif { font-family: 'Fraunces', Georgia, serif; }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+
+    /* Preview Bar */
+    #pbc-preview-bar {
+      background: #071913;
+      color: #E7EFEA;
+      font-size: 13px;
+      padding: 9px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      border-bottom: 1px solid rgba(198, 161, 91, 0.35);
+      position: relative;
+      z-index: 60;
+    }
+    #pbc-preview-bar a {
+      background: var(--sandstone);
+      color: #08251C;
+      font-weight: 700;
+      padding: 5px 13px;
+      border-radius: 2px;
+    }
+
+    /* Architectural Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(246, 247, 244, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 15px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+    }
+    .brand-monogram {
+      width: 42px;
+      height: 42px;
+      background: var(--emerald);
+      color: var(--sandstone);
+      border: 1px solid var(--sandstone);
+      border-radius: 2px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Fraunces', serif;
+      font-weight: 700;
+      font-size: 15px;
+      letter-spacing: 0.08em;
+      flex-shrink: 0;
+    }
+    .brand-text strong {
+      display: block;
+      font-family: 'Fraunces', serif;
+      font-size: 18px;
+      color: var(--emerald);
+      line-height: 1.1;
+    }
+    .brand-text span {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+    nav a {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--emerald);
+      letter-spacing: 0.03em;
+      transition: color .15s ease;
+    }
+    nav a:hover { color: #8A6B32; }
+    .nav-cta {
+      background: var(--emerald);
+      color: var(--limestone) !important;
+      padding: 10px 18px;
+      border-radius: 2px;
+      border: 1px solid var(--emerald);
+      font-weight: 600;
+      white-space: nowrap;
+      transition: background .15s ease;
+    }
+    .nav-cta:hover { background: var(--emerald-mid); }
+
+    /* Architectural Full-Bleed Estate Hero */
+    .hero {
+      position: relative;
+      background:
+        linear-gradient(102deg, rgba(8, 37, 28, 0.92) 0%, rgba(15, 61, 46, 0.78) 54%, rgba(8, 37, 28, 0.86) 100%),
+        url('./img/hero-palm-lawn.jpg') center / cover no-repeat;
+      color: var(--limestone);
+      padding: 68px 24px 76px;
+      border-bottom: 3px solid var(--sandstone);
+    }
+    .hero-grid {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.12fr 0.88fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--sandstone-soft);
+      margin-bottom: 20px;
+    }
+    .hero-eyebrow::before {
+      content: "";
+      width: 32px;
+      height: 1px;
+      background: var(--sandstone);
+    }
+    .hero h1 {
+      font-size: clamp(2.5rem, 4.4vw, 3.85rem);
+      line-height: 1.07;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+      margin-bottom: 20px;
+    }
+    .hero-lead {
+      font-size: 16.5px;
+      line-height: 1.7;
+      color: rgba(246, 247, 244, 0.86);
+      max-width: 560px;
+      margin-bottom: 18px;
+    }
+    .hero-motto {
+      font-family: 'Fraunces', serif;
+      font-style: italic;
+      font-size: 19px;
+      color: var(--sandstone-soft);
+      margin-bottom: 30px;
+    }
+    .hero-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-top: 1px solid rgba(246, 247, 244, 0.2);
+      border-bottom: 1px solid rgba(246, 247, 244, 0.2);
+    }
+    .metric {
+      padding: 16px 14px 16px 0;
+      border-right: 1px solid rgba(246, 247, 244, 0.16);
+    }
+    .metric:not(:first-child) { padding-left: 16px; }
+    .metric:last-child { border-right: none; }
+    .metric strong {
+      display: block;
+      font-family: 'Fraunces', serif;
+      font-size: 20px;
+      color: var(--white);
+      margin-bottom: 2px;
+    }
+    .metric span {
+      font-size: 12px;
+      color: rgba(246, 247, 244, 0.75);
+      letter-spacing: 0.04em;
+    }
+
+    /* Sharp Architectural Estimate Card */
+    .estimate-card {
+      background: var(--limestone);
+      color: var(--ink);
+      border: 1px solid rgba(198, 161, 91, 0.55);
+      border-top: 4px solid var(--sandstone);
+      border-radius: 3px;
+      padding: 32px 30px;
+      box-shadow: 0 26px 58px rgba(0, 0, 0, 0.35);
+    }
+    .estimate-card h2 {
+      font-size: 24px;
+      color: var(--emerald);
+      margin-bottom: 6px;
+      line-height: 1.2;
+    }
+    .estimate-card .sub {
+      font-size: 13.5px;
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+    .form-field {
+      margin-bottom: 12px;
+    }
+    .form-field label {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--emerald);
+      margin-bottom: 5px;
+    }
+    .form-field input,
+    .form-field select {
+      width: 100%;
+      padding: 11px 13px;
+      border: 1px solid rgba(15, 61, 46, 0.24);
+      border-radius: 2px;
+      background: var(--white);
+      font-family: inherit;
+      font-size: 14px;
+      color: var(--ink);
+    }
+    .form-field input:focus,
+    .form-field select:focus {
+      outline: 2px solid var(--sandstone);
+      border-color: var(--emerald);
+    }
+    .btn-submit {
+      width: 100%;
+      background: var(--emerald);
+      color: var(--white);
+      border: none;
+      border-radius: 2px;
+      padding: 14px 18px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      cursor: pointer;
+      margin-top: 6px;
+      transition: background .15s ease;
+    }
+    .btn-submit:hover { background: var(--emerald-mid); }
+    .form-foot {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid var(--line);
+      font-size: 13px;
+      color: var(--muted);
+      text-align: center;
+    }
+    .form-foot a { color: var(--emerald); font-weight: 700; }
+    .form-status {
+      display: none;
+      margin-top: 12px;
+      padding: 12px 14px;
+      background: #E4F0EA;
+      border-left: 3px solid var(--emerald);
+      font-size: 13.5px;
+      color: var(--emerald-deep);
+      font-weight: 600;
+    }
+
+    /* Sections */
+    .section { padding: 84px 24px; }
+    .container { max-width: 1240px; margin: 0 auto; }
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 24px;
+      margin-bottom: 46px;
+      padding-bottom: 22px;
+      border-bottom: 1px solid var(--line);
+      flex-wrap: wrap;
+    }
+    .kicker {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: #8A6B32;
+      margin-bottom: 8px;
+    }
+    .section-head h2 {
+      font-size: clamp(2rem, 3.3vw, 2.85rem);
+      color: var(--emerald);
+      line-height: 1.12;
+      font-weight: 600;
+    }
+    .section-sub {
+      max-width: 460px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    /* Architectural Service Cards */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 26px;
+    }
+    .service-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 3px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+    .service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 18px 38px rgba(15, 61, 46, 0.1);
+    }
+    .service-photo {
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      border-bottom: 2px solid var(--sandstone);
+    }
+    .service-photo img { width: 100%; height: 100%; object-fit: cover; }
+    .service-body {
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      justify-content: space-between;
+      gap: 18px;
+    }
+    .arch-index {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      color: var(--emerald);
+      border: 1px solid var(--sandstone);
+      background: #FBF8F1;
+      padding: 4px 10px;
+      border-radius: 2px;
+      margin-bottom: 14px;
+    }
+    .service-body h3 {
+      font-size: 21px;
+      color: var(--emerald);
+      margin-bottom: 10px;
+      line-height: 1.25;
+    }
+    .service-body p {
+      font-size: 14.5px;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+    .spec-list {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-top: 1px solid var(--line);
+      padding-top: 14px;
+      gap: 8px;
+    }
+    .spec-item {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--emerald);
+      border-left: 2px solid var(--sandstone);
+      padding-left: 8px;
+      line-height: 1.3;
+    }
+
+    /* Heritage Band: Rick, Nick & Joe */
+    .heritage-section {
+      background: var(--emerald);
+      color: var(--limestone);
+      border-top: 3px solid var(--sandstone);
+      border-bottom: 3px solid var(--sandstone);
+    }
+    .heritage-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 52px;
+      align-items: center;
+    }
+    .heritage-copy .kicker { color: var(--sandstone-soft); }
+    .heritage-copy h2 {
+      font-size: clamp(2rem, 3.2vw, 2.75rem);
+      color: var(--white);
+      margin-bottom: 18px;
+      line-height: 1.15;
+    }
+    .heritage-copy p {
+      color: rgba(246, 247, 244, 0.85);
+      font-size: 15.5px;
+      margin-bottom: 16px;
+      line-height: 1.72;
+    }
+    .area-strip {
+      display: flex;
+      flex-wrap: wrap;
+      margin-top: 26px;
+      border-top: 1px solid rgba(246, 247, 244, 0.2);
+      border-bottom: 1px solid rgba(246, 247, 244, 0.2);
+    }
+    .area-strip span {
+      padding: 11px 16px 11px 0;
+      margin-right: 16px;
+      border-right: 1px solid rgba(198, 161, 91, 0.4);
+      font-size: 12.5px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--sandstone-soft);
+    }
+    .area-strip span:last-child { border-right: none; }
+
+    /* Sharp Square Architectural Plaques for Rick, Nick & Joe (NO CIRCLES) */
+    .brothers-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    .brother-plaque {
+      background: var(--emerald-deep);
+      border: 1px solid rgba(198, 161, 91, 0.45);
+      border-top: 3px solid var(--sandstone);
+      border-radius: 2px;
+      padding: 24px 18px;
+      text-align: left;
+    }
+    .brother-initial {
+      width: 44px;
+      height: 44px;
+      border: 1px solid var(--sandstone);
+      background: rgba(198, 161, 91, 0.12);
+      color: var(--sandstone-soft);
+      font-family: 'Fraunces', serif;
+      font-size: 22px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 2px;
+      margin-bottom: 16px;
+    }
+    .brother-plaque h3 {
+      font-size: 20px;
+      color: var(--white);
+      margin-bottom: 4px;
+    }
+    .brother-plaque p {
+      font-size: 12.5px;
+      color: rgba(246, 247, 244, 0.76);
+      line-height: 1.45;
+      margin: 0;
+    }
+
+    /* Testimonials */
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .review-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-top: 3px solid var(--emerald);
+      border-radius: 2px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .stars { color: var(--sandstone); letter-spacing: 0.08em; font-size: 15px; }
+    .review-card p {
+      font-family: 'Fraunces', serif;
+      font-size: 18px;
+      color: var(--ink);
+      line-height: 1.5;
+    }
+    .review-author {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--emerald);
+    }
+
+    /* Contact & Hours */
+    .contact-section {
+      background: var(--limestone-warm);
+      border-top: 1px solid var(--line);
+    }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 32px;
+    }
+    .contact-panel {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 2px;
+      padding: 36px;
+    }
+    .contact-panel.dark {
+      background: var(--emerald-deep);
+      color: var(--limestone);
+      border-color: rgba(198, 161, 91, 0.35);
+    }
+    .contact-panel h3 {
+      font-size: 26px;
+      color: var(--emerald);
+      margin-bottom: 14px;
+    }
+    .contact-panel.dark h3 { color: var(--sandstone-soft); }
+    .phone-link {
+      font-family: 'Fraunces', serif;
+      font-size: 30px;
+      font-weight: 700;
+      color: var(--emerald);
+      display: inline-block;
+      margin: 10px 0 12px;
+    }
+    .hours-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 13px 0;
+      border-bottom: 1px solid rgba(246, 247, 244, 0.14);
+      font-size: 15px;
+    }
+    .hours-row:last-of-type { border-bottom: none; }
+    .ig-link {
+      display: inline-block;
+      margin-top: 22px;
+      border: 1px solid var(--sandstone);
+      color: var(--sandstone-soft);
+      padding: 10px 18px;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      border-radius: 2px;
+      transition: background .15s ease, color .15s ease;
+    }
+    .ig-link:hover { background: var(--sandstone); color: var(--emerald-deep); }
+
+    footer {
+      background: var(--emerald-deep);
+      color: rgba(246, 247, 244, 0.7);
+      text-align: center;
+      padding: 24px;
+      font-size: 13px;
+      border-top: 1px solid rgba(198, 161, 91, 0.25);
+    }
+
+    @media (max-width: 980px) {
+      .hero-grid, .services-grid, .heritage-grid, .reviews-grid, .contact-grid {
+        grid-template-columns: 1fr;
+      }
+      nav a:not(.nav-cta) { display: none; }
+    }
+    @media (max-width: 640px) {
+      .hero { padding: 44px 18px 56px; }
+      .section { padding: 56px 18px; }
+      .hero-metrics, .brothers-grid, .spec-list { grid-template-columns: 1fr; }
+      .metric { border-right: none; border-bottom: 1px solid rgba(246, 247, 244, 0.16); padding: 12px 0 !important; }
+      .metric:last-child { border-bottom: none; }
+      .estimate-card { padding: 24px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div id="pbc-preview-bar">
+    <span>Custom preview built for <strong>RNJ Landscaping &amp; Lawn Care, LLC</strong></span>
+    <a href="/palm-beach-site-studio/claim/rnj-landscaping/">Claim This Website &rarr;</a>
+  </div>
+
+  <header>
+    <div class="nav-inner">
+      <a href="#top" class="brand">
+        <div class="brand-monogram">RNJ</div>
+        <div class="brand-text">
+          <strong>RNJ Landscaping &amp; Lawn Care</strong>
+          <span>Wellington, FL &middot; Estate Grounds</span>
+        </div>
+      </a>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#brothers">The Brothers</a>
+        <a href="#reviews">Client Reviews</a>
+        <a href="#contact">Hours &amp; Contact</a>
+        <a href="tel:5613987750" class="nav-cta">Call (561) 398-7750</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="top" class="hero">
+    <div class="hero-grid">
+      <div>
+        <div class="hero-eyebrow">Wellington, FL &middot; Three Brothers, One-Stop Property Care</div>
+        <h1>Architectural Lawn Care &amp; Estate Grounds Done Right.</h1>
+        <p class="hero-lead">
+          Rick, Nick, and Joe deliver dependable residential and commercial lawn maintenance, palm &amp; tree trimming, sculpted hedges, mulch, irrigation, and exterior pressure washing across Wellington.
+        </p>
+        <p class="hero-motto">“Your dream is our reality.”</p>
+        <div class="hero-metrics">
+          <div class="metric">
+            <strong>4.3 &#9733; Rating</strong>
+            <span>52 Local Reviews</span>
+          </div>
+          <div class="metric">
+            <strong>Family Owned</strong>
+            <span>Rick, Nick &amp; Joe</span>
+          </div>
+          <div class="metric">
+            <strong>Licensed &amp; Insured</strong>
+            <span>Residential &amp; Commercial</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="estimate-card">
+        <h2>Request a Wellington Property Estimate</h2>
+        <p class="sub">Tell Nick about your property — we’ll follow up fast with a straight, honest quote.</p>
+        <form id="quoteForm">
+          <div class="form-field">
+            <label for="q-name">Your Name</label>
+            <input id="q-name" type="text" placeholder="Full name" required />
+          </div>
+          <div class="form-field">
+            <label for="q-phone">Phone or Email</label>
+            <input id="q-phone" type="text" placeholder="(561) 555-0192" required />
+          </div>
+          <div class="form-field">
+            <label for="q-service">Primary Service Needed</label>
+            <select id="q-service">
+              <option>Weekly Lawn Maintenance</option>
+              <option>Palm &amp; Tree Trimming / Stump Grinding</option>
+              <option>Hedge Trimming &amp; Estate Cleanup</option>
+              <option>Mulch, Rock &amp; Landscape Design</option>
+              <option>Irrigation Service</option>
+              <option>Pressure Washing</option>
+            </select>
+          </div>
+          <button type="submit" class="btn-submit">Request My Free Quote &rarr;</button>
+          <div id="formStatus" class="form-status">
+            Thanks! For the fastest response, call or text Nick directly at (561) 398-7750 or email rnjlandscapingfl@gmail.com.
+          </div>
+        </form>
+        <div class="form-foot">
+          Prefer to speak directly? Call/text <a href="tel:5613987750">(561) 398-7750</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="kicker">Everything From A to Z</span>
+          <h2>Full-Service South Florida Property Care</h2>
+        </div>
+        <p class="section-sub">
+          From weekly mowing schedules to seasonal palm cleanups and fresh mulch installations, our crew arrives on time and leaves every driveway spotless.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card">
+          <div class="service-photo">
+            <img src="./img/estate-lawn.jpg" alt="Manicured Wellington estate lawn cared for by RNJ Landscaping" />
+          </div>
+          <div class="service-body">
+            <div>
+              <span class="arch-index">01</span>
+              <h3>Lawn &amp; Property Maintenance</h3>
+              <p>Precision mowing, crisp sidewalk and driveway edging, string trimming, and reliable scheduled care for Wellington homes and commercial grounds.</p>
+            </div>
+            <div class="spec-list">
+              <div class="spec-item">Weekly Mowing</div>
+              <div class="spec-item">Crisp Edging</div>
+              <div class="spec-item">Commercial &amp; HOA</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div class="service-photo">
+            <img src="./img/trimmed-hedges.jpg" alt="Sculpted privacy hedges and trimmed palms in South Florida" />
+          </div>
+          <div class="service-body">
+            <div>
+              <span class="arch-index">02</span>
+              <h3>Hedge, Palm &amp; Tree Trimming</h3>
+              <p>Clean palm frond trimming, architectural privacy hedge sculpting, canopy lifting, and thorough stump grinding with complete debris haul-away.</p>
+            </div>
+            <div class="spec-list">
+              <div class="spec-item">Palm Trimming</div>
+              <div class="spec-item">Hedge Sculpting</div>
+              <div class="spec-item">Stump Grinding</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div class="service-photo">
+            <img src="./img/garden-curb.jpg" alt="Fresh mulch beds, decorative rock, and clean curb appeal" />
+          </div>
+          <div class="service-body">
+            <div>
+              <span class="arch-index">03</span>
+              <h3>Cleanups, Mulch, Irrigation &amp; Wash</h3>
+              <p>Fresh mulch and decorative rock installs, landscape design, irrigation maintenance, and exterior pressure washing for elevated curb appeal.</p>
+            </div>
+            <div class="spec-list">
+              <div class="spec-item">Mulch &amp; Rock</div>
+              <div class="spec-item">Irrigation</div>
+              <div class="spec-item">Pressure Washing</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="brothers" class="section heritage-section">
+    <div class="container heritage-grid">
+      <div class="heritage-copy">
+        <span class="kicker">Family Owned &amp; Operated in Wellington</span>
+        <h2>Rick, Nick &amp; Joe — Direct Accountability on Every Yard.</h2>
+        <p>
+          RNJ stands for <strong>Rick, Nick, and Joe</strong> — three brothers who built a trusted reputation across Wellington by doing what too many lawn crews skip: answering the phone, showing up when promised, and leaving every estate cleaner than we found it.
+        </p>
+        <p>
+          When you request an estimate, you speak directly with family — never a call center.
+        </p>
+        <div class="area-strip">
+          <span>Wellington</span>
+          <span>Royal Palm Beach</span>
+          <span>Loxahatchee</span>
+          <span>Westlake</span>
+          <span>Palm Beach County</span>
+        </div>
+      </div>
+
+      <div class="brothers-grid">
+        <div class="brother-plaque">
+          <div class="brother-initial">R</div>
+          <h3>Rick</h3>
+          <p>Co-Founder &amp; Crew Lead</p>
+        </div>
+        <div class="brother-plaque">
+          <div class="brother-initial">N</div>
+          <h3>Nick</h3>
+          <p>Estimates &amp; Scheduling</p>
+        </div>
+        <div class="brother-plaque">
+          <div class="brother-initial">J</div>
+          <h3>Joe</h3>
+          <p>Co-Founder &amp; Field Ops</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="kicker">4.3 Stars &middot; 52 Local Reviews</span>
+          <h2>What Our Wellington Neighbors Say</h2>
+        </div>
+        <p class="section-sub">
+          A reputation earned on punctual crews, crisp finishes, and genuine care for every homeowner’s property.
+        </p>
+      </div>
+
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div>
+            <div class="stars" style="margin-bottom: 12px;">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>“Very professional, very friendly, and really cares about his customers.”</p>
+          </div>
+          <span class="review-author">Wellington Homeowner</span>
+        </div>
+        <div class="review-card">
+          <div>
+            <div class="stars" style="margin-bottom: 12px;">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>“The crew did a beautiful job, efficiently and professionally.”</p>
+          </div>
+          <span class="review-author">Local Property Owner</span>
+        </div>
+        <div class="review-card">
+          <div>
+            <div class="stars" style="margin-bottom: 12px;">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>“They show up! Leave the property clean.”</p>
+          </div>
+          <span class="review-author">Repeat Lawn Care Client</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section contact-section">
+    <div class="container contact-grid">
+      <div class="contact-panel">
+        <span class="kicker">Ready for a Sharper Yard?</span>
+        <h3>RNJ Landscaping &amp; Lawn Care, LLC</h3>
+        <p style="color: var(--muted); font-size: 15px; margin-bottom: 16px;">
+          Call or email today for a fast, honest estimate on your Wellington or western Palm Beach County property.
+        </p>
+        <p style="font-weight: 600; color: var(--ink);">10336 Trianon Pl, Wellington, FL 33449</p>
+        <a href="tel:5613987750" class="phone-link">(561) 398-7750</a>
+        <p style="font-size: 14.5px; color: var(--muted);">
+          Email: <a href="mailto:rnjlandscapingfl@gmail.com" style="color: var(--emerald); font-weight: 600;">rnjlandscapingfl@gmail.com</a>
+        </p>
+      </div>
+
+      <div class="contact-panel dark">
+        <span class="kicker" style="color: var(--sandstone-soft);">Crew Schedule</span>
+        <h3>Crew Hours</h3>
+        <div class="hours-row">
+          <span>Monday – Friday</span>
+          <strong>7:30 AM – 5:00 PM</strong>
+        </div>
+        <div class="hours-row">
+          <span>Saturday</span>
+          <strong>8:30 AM – 4:00 PM</strong>
+        </div>
+        <div class="hours-row">
+          <span>Sunday</span>
+          <strong>Closed</strong>
+        </div>
+        <a href="https://www.instagram.com/rnjlandscaping/" target="_blank" rel="noopener" class="ig-link">Follow @rnjlandscaping on Instagram &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    &copy; RNJ Landscaping &amp; Lawn Care, LLC &middot; 10336 Trianon Pl, Wellington, FL 33449 &middot; (561) 398-7750
+  </footer>
+
+  <script>
+    document.getElementById('quoteForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      document.getElementById('formStatus').style.display = 'block';
+    });
+  </script>
+</body>
+</html>

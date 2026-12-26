@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lou's Spot Barber Shop — Classic Heritage Cuts in Royal Palm Beach</title>
+  <meta name="description" content="Classic neighborhood barbershop on Okeechobee Blvd Suite 6 in Royal Palm Beach. Book on Booksy (4.9 stars, 448 reviews) or walk in for classic cuts, fades, beard trims, and Military &amp; Senior discounts." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --walnut: #1c120c;
+      --espresso: #2c1c13;
+      --leather: #5c3317;
+      --cream: #f8f2e7;
+      --cream-card: #fffcf7;
+      --crimson: #9b2226;
+      --navy: #1d3557;
+      --ink: #1e1510;
+      --muted: #5e4b3f;
+      --rule: #d9cbb8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--cream);
+      color: var(--ink);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+
+    #pbc-preview-bar {
+      background: #140d09;
+      color: #f8f2e7;
+      font-size: 13px;
+      padding: 9px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      border-bottom: 1px solid rgba(255,255,255,0.14);
+    }
+    #pbc-preview-bar a {
+      color: #f5c378;
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    /* Classic Barber Pole Stripe Trim */
+    .barber-stripe {
+      height: 8px;
+      background: repeating-linear-gradient(
+        -45deg,
+        var(--crimson) 0px,
+        var(--crimson) 12px,
+        #ffffff 12px,
+        #ffffff 20px,
+        var(--navy) 20px,
+        var(--navy) 32px,
+        #ffffff 32px,
+        #ffffff 40px
+      );
+    }
+
+    /* Classic Heritage Masthead */
+    .masthead {
+      background: var(--walnut);
+      color: var(--cream);
+      border-bottom: 2px solid var(--leather);
+    }
+    .mast-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+    .mast-brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .mast-title {
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 28px;
+      font-weight: 900;
+      line-height: 1;
+      letter-spacing: 0.02em;
+    }
+    .mast-sub {
+      font-family: "Barlow Condensed", sans-serif;
+      font-size: 13px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #d7be9e;
+      margin-top: 3px;
+    }
+    .mast-nav {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-family: "Barlow Condensed", sans-serif;
+      font-size: 16px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #e8dccb;
+    }
+    .mast-nav a:hover { color: #f5c378; }
+    .btn-booksy {
+      background: var(--crimson);
+      color: #fff;
+      font-family: "Barlow Condensed", sans-serif;
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 11px 22px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+    .btn-booksy:hover { background: #7d191c; }
+
+    /* Full-Width Warm Barbershop Interior Hero */
+    .hero {
+      position: relative;
+      min-height: 540px;
+      display: flex;
+      align-items: flex-end;
+      background: var(--walnut);
+      overflow: hidden;
+    }
+    .hero img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+    .hero-scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(28, 18, 12, 0.30) 0%, rgba(28, 18, 12, 0.88) 100%);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 1200px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 56px 24px 48px;
+      color: var(--cream);
+    }
+    .hero-kicker {
+      font-family: "Barlow Condensed", sans-serif;
+      font-size: 15px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #f5c378;
+      margin-bottom: 10px;
+    }
+    .hero h1 {
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: clamp(36px, 5vw, 58px);
+      line-height: 1.06;
+      max-width: 740px;
+      margin-bottom: 16px;
+    }
+    .hero p {
+      font-size: 17px;
+      color: rgba(248, 242, 231, 0.90);
+      max-width: 600px;
+    }
+
+    /* Prominent Booksy + Walk-In Action Bar */
+    .action-bar {
+      background: var(--navy);
+      color: #fff;
+      border-bottom: 3px solid var(--walnut);
+    }
+    .action-bar-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .action-stats {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      font-size: 15px;
+    }
+    .action-stats strong { color: #fde68a; }
+    .action-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .btn-cream {
+      background: var(--cream);
+      color: var(--walnut);
+      font-family: "Barlow Condensed", sans-serif;
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 11px 22px;
+      border-radius: 6px;
+    }
+
+    /* Sections */
+    .section {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 72px 24px;
+    }
+    .kicker {
+      font-family: "Barlow Condensed", sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--crimson);
+      margin-bottom: 6px;
+    }
+    .section h2 {
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: clamp(30px, 3.8vw, 44px);
+      color: var(--walnut);
+      margin-bottom: 12px;
+    }
+    .section-lead { color: var(--muted); max-width: 600px; font-size: 15.5px; margin-bottom: 34px; }
+
+    /* Classic 2-Column Barber-Chair Price Board */
+    .price-board {
+      background: var(--cream-card);
+      border: 2px solid var(--walnut);
+      border-radius: 12px;
+      padding: 36px;
+      box-shadow: 0 12px 32px rgba(28, 18, 12, 0.08);
+    }
+    .discount-banner {
+      background: #fdf2f2;
+      border: 1.5px solid #e6b8b8;
+      color: var(--crimson);
+      border-radius: 8px;
+      padding: 14px 18px;
+      font-weight: 600;
+      font-size: 14.5px;
+      margin-bottom: 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .price-cols {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 36px;
+    }
+    .price-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 14px;
+      padding: 14px 0;
+      border-bottom: 1px dashed var(--rule);
+    }
+    .price-item:last-child { border-bottom: none; }
+    .price-name {
+      font-weight: 700;
+      font-size: 16.5px;
+      color: var(--walnut);
+    }
+    .price-meta {
+      display: block;
+      font-size: 13px;
+      color: var(--muted);
+      font-weight: 400;
+    }
+    .price-val {
+      font-family: "Barlow Condensed", sans-serif;
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--crimson);
+      white-space: nowrap;
+    }
+
+    /* Interior Photo Trio */
+    .shop-gallery {
+      margin-top: 36px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+    .shop-gallery figure {
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1.5px solid var(--rule);
+      background: var(--cream-card);
+    }
+    .shop-gallery img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+    .shop-gallery figcaption {
+      padding: 12px 16px;
+      font-family: "Barlow Condensed", sans-serif;
+      font-size: 16px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--walnut);
+    }
+
+    /* Barbers & Heritage Band */
+    .barbers-band {
+      background: var(--espresso);
+      color: var(--cream);
+      padding: 68px 24px;
+    }
+    .barbers-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 40px;
+      align-items: center;
+    }
+    .barbers-inner h2 {
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: clamp(28px, 3.6vw, 40px);
+      margin-bottom: 14px;
+    }
+    .barbers-inner p { color: rgba(248, 242, 231, 0.88); margin-bottom: 14px; font-size: 15.5px; }
+    .crew-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 16px;
+    }
+    .crew-pill {
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(245, 195, 120, 0.35);
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-family: "Barlow Condensed", sans-serif;
+      font-size: 18px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #f5c378;
+    }
+
+    /* Reviews */
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .review-card {
+      background: var(--cream-card);
+      border: 1.5px solid var(--rule);
+      border-radius: 12px;
+      padding: 26px;
+    }
+    .review-stars { color: var(--crimson); font-size: 16px; margin-bottom: 10px; }
+    .review-card p {
+      font-family: "Playfair Display", Georgia, serif;
+      font-style: italic;
+      font-size: 17px;
+      color: var(--walnut);
+      margin-bottom: 14px;
+    }
+    .review-by { font-size: 13px; font-weight: 700; color: var(--muted); }
+
+    /* Visit Suite 6 */
+    .visit-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+    }
+    .visit-card {
+      background: var(--cream-card);
+      border: 1.5px solid var(--rule);
+      border-radius: 12px;
+      padding: 32px;
+    }
+    .visit-card h3 {
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 26px;
+      color: var(--walnut);
+      margin-bottom: 16px;
+    }
+    .hours-line {
+      display: flex;
+      justify-content: space-between;
+      padding: 9px 0;
+      border-bottom: 1px dashed var(--rule);
+      font-size: 15px;
+    }
+    .hours-line:last-child { border-bottom: none; }
+    .phone-big {
+      display: inline-block;
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 28px;
+      font-weight: 900;
+      color: var(--crimson);
+      margin: 12px 0 16px;
+    }
+    .social-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+    .social-link {
+      border: 1.5px solid var(--rule);
+      padding: 9px 16px;
+      border-radius: 6px;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--walnut);
+    }
+    .social-link:hover { border-color: var(--crimson); color: var(--crimson); }
+
+    footer {
+      background: var(--walnut);
+      color: rgba(248, 242, 231, 0.75);
+      text-align: center;
+      padding: 26px 24px;
+      font-size: 13.5px;
+    }
+
+    @media (max-width: 900px) {
+      .price-cols, .shop-gallery, .barbers-inner, .reviews-grid, .visit-grid { grid-template-columns: 1fr; }
+      .mast-nav { display: none; }
+      .price-board { padding: 24px 18px; }
+    }
+  </style>
+</head>
+<body>
+  <div id="pbc-preview-bar">
+    <span>Custom preview built for <strong>Lou's Spot Barber Shop</strong></span>
+    <a href="/palm-beach-site-studio/claim/lous-spot-barber/">Claim This Website &rarr;</a>
+  </div>
+
+  <div class="barber-stripe" aria-hidden="true"></div>
+
+  <header class="masthead">
+    <div class="mast-inner">
+      <a href="#" class="mast-brand">
+        <!-- Crisp Heritage SVG Barber Pole Emblem -->
+        <svg width="34" height="50" viewBox="0 0 34 50" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="8" y="4" width="18" height="4" rx="2" fill="#d7be9e"/>
+          <rect x="10" y="8" width="14" height="34" rx="3" fill="#fffcf7" stroke="#d7be9e" stroke-width="1.5"/>
+          <clipPath id="poleClip"><rect x="11" y="9" width="12" height="32" rx="2"/></clipPath>
+          <g clip-path="url(#poleClip)">
+            <path d="M8 14L26 6V12L8 20V14Z" fill="#9b2226"/>
+            <path d="M8 24L26 16V22L8 30V24Z" fill="#1d3557"/>
+            <path d="M8 34L26 26V32L8 40V34Z" fill="#9b2226"/>
+            <path d="M8 44L26 36V42L8 50V44Z" fill="#1d3557"/>
+          </g>
+          <rect x="8" y="42" width="18" height="4" rx="2" fill="#d7be9e"/>
+        </svg>
+        <div>
+          <div class="mast-title">Lou's Spot</div>
+          <div class="mast-sub">Classic Barber Shop &middot; Royal Palm Beach</div>
+        </div>
+      </a>
+      <nav class="mast-nav">
+        <a href="#services">Services &amp; Rates</a>
+        <a href="#barbers">Our Barbers</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#visit">Suite 6</a>
+      </nav>
+      <a href="https://booksy.com/en-us/673183_lous-spot-barbershop_barber-shop_15961_west-palm-beach" target="_blank" rel="noopener" class="btn-booksy">Book on Booksy</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <img src="./img/hero-shop.jpg" alt="Classic leather barber chair and brick interior at Lou's Spot Barber Shop" />
+    <div class="hero-scrim"></div>
+    <div class="hero-content">
+      <div class="hero-kicker">Okeechobee Blvd Suite 6 &middot; Royal Palm Beach</div>
+      <h1>Classic Cuts, Sharp Fades &amp; Honest Neighborhood Craft.</h1>
+      <p>From crisp flat tops, skin fades, and classic gentleman’s cuts to kid-friendly trims and straight-edge beard finishes — Lou’s Spot is where Royal Palm Beach sits down for a real barbershop experience.</p>
+    </div>
+  </section>
+
+  <div class="action-bar">
+    <div class="action-bar-inner">
+      <div class="action-stats">
+        <span><strong>4.9 &#9733;</strong> on Booksy (448 Reviews)</span>
+        <span>&middot; <strong>4.4 &#9733;</strong> Google (139 Reviews)</span>
+        <span>&middot; Walk-Ins Welcome &middot; Free Parking</span>
+      </div>
+      <div class="action-btns">
+        <a href="https://booksy.com/en-us/673183_lous-spot-barbershop_barber-shop_15961_west-palm-beach" target="_blank" rel="noopener" class="btn-booksy">Book Your Chair on Booksy</a>
+        <a href="tel:+15616606216" class="btn-cream">Call (561) 660-6216</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="services" class="section">
+    <div class="kicker">In the Chair</div>
+    <h2>Classic Barber-Chair Services &amp; Rates</h2>
+    <p class="section-lead">Straightforward pricing, zero gimmicks, and proud Military, First Responder, and Senior discounts every day of the week.</p>
+
+    <div class="price-board">
+      <div class="discount-banner">
+        <span>Honoring Military, Law Enforcement, Firefighters &amp; Seniors — Special Everyday Rates</span>
+        <a href="https://booksy.com/en-us/673183_lous-spot-barbershop_barber-shop_15961_west-palm-beach" target="_blank" rel="noopener" style="text-decoration: underline; font-weight: 700;">Reserve on Booksy &rarr;</a>
+      </div>
+
+      <div class="price-cols">
+        <div>
+          <div class="price-item">
+            <div>
+              <span class="price-name">Adult Haircut</span>
+              <span class="price-meta">40 min &middot; Classic cuts, fades, tapers &amp; flat tops</span>
+            </div>
+            <span class="price-val">$35+</span>
+          </div>
+          <div class="price-item">
+            <div>
+              <span class="price-name">Haircut &amp; Beard Trim</span>
+              <span class="price-meta">1 hr &middot; Full cut with crisp beard sculpt &amp; line</span>
+            </div>
+            <span class="price-val">$50+</span>
+          </div>
+          <div class="price-item">
+            <div>
+              <span class="price-name">Kids Haircut (12 &amp; Under)</span>
+              <span class="price-meta">30 min &middot; Patient, child-friendly chair</span>
+            </div>
+            <span class="price-val">$30+</span>
+          </div>
+          <div class="price-item">
+            <div>
+              <span class="price-name">Kids Skin Fade / Mohawk / Taper</span>
+              <span class="price-meta">30 min &middot; Crisp custom youth styles</span>
+            </div>
+            <span class="price-val">$35+</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="price-item">
+            <div>
+              <span class="price-name">Military, Law Enforcement &amp; Firefighters</span>
+              <span class="price-meta">Haircut &middot; Thank you for your service</span>
+            </div>
+            <span class="price-val">$30+</span>
+          </div>
+          <div class="price-item">
+            <div>
+              <span class="price-name">Military / First Responder Cut &amp; Beard</span>
+              <span class="price-meta">Complete cut and beard trim combo</span>
+            </div>
+            <span class="price-val">$45+</span>
+          </div>
+          <div class="price-item">
+            <div>
+              <span class="price-name">Senior Haircut</span>
+              <span class="price-meta">30 min &middot; Classic gentlemen's cut</span>
+            </div>
+            <span class="price-val">$30+</span>
+          </div>
+          <div class="price-item">
+            <div>
+              <span class="price-name">Beard Trim &amp; Straight-Edge Finish</span>
+              <span class="price-meta">20 min &middot; Clean lines &amp; shaping</span>
+            </div>
+            <span class="price-val">$25+</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="shop-gallery">
+      <figure>
+        <img src="./img/vintage-chair.jpg" alt="Vintage red and white leather barber chair" />
+        <figcaption>Classic Leather Chairs</figcaption>
+      </figure>
+      <figure>
+        <img src="./img/shop-row.jpg" alt="Row of traditional barbershop stations and mirrors" />
+        <figcaption>Welcoming Family-Friendly Room</figcaption>
+      </figure>
+      <figure>
+        <img src="./img/classic-cut.jpg" alt="Precision barbershop haircut in progress" />
+        <figcaption>Precision Fades &amp; Scissor Craft</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="barbers" class="barbers-band">
+    <div class="barbers-inner">
+      <div>
+        <div class="kicker" style="color: #f5c378;">Your Neighborhood Crew</div>
+        <h2>Decades of Trust in Royal Palm Beach</h2>
+        <p>Clients don’t just visit Lou’s Spot once — fathers bring their sons, longtime locals stay loyal for ten years and counting, and military families count on honest hospitality every visit.</p>
+        <p>Book directly with <strong>Lou, Ivan, or Luis Castillo</strong> on Booksy to lock in your chair, or stop by Suite 6 on Okeechobee Blvd.</p>
+        <div class="crew-pills">
+          <span class="crew-pill">Lou</span>
+          <span class="crew-pill">Ivan</span>
+          <span class="crew-pill">Luis Castillo</span>
+        </div>
+      </div>
+      <div style="background: rgba(255,255,255,0.08); border: 1px solid rgba(245, 195, 120, 0.25); border-radius: 12px; padding: 28px;">
+        <div style="font-family: 'Barlow Condensed', sans-serif; font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase; color: #f5c378; margin-bottom: 8px;">Shop Highlights</div>
+        <ul style="list-style: none; display: grid; gap: 10px; font-size: 15px;">
+          <li>&bull; Easy online booking via Booksy</li>
+          <li>&bull; Walk-ins welcome when chairs open</li>
+          <li>&bull; Child-friendly atmosphere &amp; convenient parking</li>
+          <li>&bull; Proud Military, First Responder &amp; Senior discounts</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" class="section">
+    <div class="kicker">4.9 Stars on Booksy &middot; 448 Reviews</div>
+    <h2>What Royal Palm Beach Regulars Say</h2>
+    <div class="reviews-grid" style="margin-top: 28px;">
+      <article class="review-card">
+        <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>“Thank you Lou for taking care of my bald head.”</p>
+        <div class="review-by">Owen &middot; Booksy Client</div>
+      </article>
+      <article class="review-card">
+        <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>“Ivan was a great barber — my husband and I got the haircuts we’ve finally been looking for, and able to have a Military discount as well!!”</p>
+        <div class="review-by">Royal Palm Beach Family</div>
+      </article>
+      <article class="review-card">
+        <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>“I have been using Louis as my barber for the last 10 years, and family members as well as my son go to him.”</p>
+        <div class="review-by">10-Year Loyal Client</div>
+      </article>
+    </div>
+  </section>
+
+  <section id="visit" class="section" style="padding-top: 0;">
+    <div class="visit-grid">
+      <div class="visit-card">
+        <h3>Shop Hours</h3>
+        <div class="hours-line"><span>Monday – Saturday</span><strong>10:00 AM – 7:00 PM</strong></div>
+        <div class="hours-line"><span>Sunday</span><strong>10:00 AM – 3:00 PM</strong></div>
+        <div class="hours-line"><span>Booking</span><strong>Booksy Recommended &middot; Walk-Ins Welcome</strong></div>
+      </div>
+      <div class="visit-card">
+        <h3>Find Suite 6</h3>
+        <div style="font-size: 18px; font-weight: 700;">11490 Okeechobee Blvd, Suite 6</div>
+        <div style="color: var(--muted);">Royal Palm Beach, FL 33411</div>
+        <a href="tel:+15616606216" class="phone-big">(561) 660-6216</a>
+        <div class="social-row">
+          <a class="social-link" href="https://booksy.com/en-us/673183_lous-spot-barbershop_barber-shop_15961_west-palm-beach" target="_blank" rel="noopener">Book on Booksy</a>
+          <a class="social-link" href="https://www.google.com/maps/search/?api=1&query=Lou%27s+Spot+Barber+Shop%2C+11490+Okeechobee+Blvd+Suite+6%2C+Royal+Palm+Beach%2C+FL+33411" target="_blank" rel="noopener">Directions</a>
+          <a class="social-link" href="https://www.facebook.com/LousSpotBarberShop/" target="_blank" rel="noopener">Facebook</a>
+          <a class="social-link" href="https://www.instagram.com/lous_spot_barbershop/" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="barber-stripe" aria-hidden="true"></div>
+  <footer>
+    &copy; Lou's Spot Barber Shop &middot; 11490 Okeechobee Blvd Suite 6, Royal Palm Beach, FL 33411 &middot; (561) 660-6216
+  </footer>
+</body>
+</html>

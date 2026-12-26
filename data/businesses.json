@@ -1,0 +1,266 @@
+[
+  {
+    "id": "PBC-001",
+    "slug": "561ceviche",
+    "business_name": "561CEVICHE",
+    "category": "Restaurant (Peruvian/ceviche)",
+    "niche": "Peruvian / ceviche",
+    "city": "Royal Palm Beach",
+    "address": "1155 Royal Palm Beach Blvd, Royal Palm Beach, FL 33411",
+    "phone": "(561) 238-4243",
+    "tel": "+15612384243",
+    "email": "561ceviche@gmail.com",
+    "socials": [
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/561ceviche"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/561ceviche/"
+      }
+    ],
+    "rating": "4.8",
+    "review_count": "410",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=561CEVICHE%2C+1155+Royal+Palm+Beach+Blvd%2C+Royal+Palm+Beach%2C+FL+33411",
+    "archetype": "restaurant"
+  },
+  {
+    "id": "PBC-002",
+    "slug": "moms-kitchen",
+    "business_name": "Mom's Kitchen",
+    "category": "Restaurant (American comfort/breakfast)",
+    "niche": "American comfort / breakfast",
+    "city": "Greenacres",
+    "address": "7478 Lake Worth Road, Greenacres, FL 33467",
+    "phone": "(561) 964-4931",
+    "tel": "+15619644931",
+    "email": "",
+    "socials": [
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/momskitchenlakeworth33467"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/momskitchen_33467/"
+      }
+    ],
+    "rating": "4.5",
+    "review_count": "415",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mom%27s+Kitchen%2C+7478+Lake+Worth+Road%2C+Greenacres%2C+FL+33467",
+    "archetype": "restaurant"
+  },
+  {
+    "id": "PBC-003",
+    "slug": "bling-bling-barber",
+    "business_name": "Bling Bling Barber Shop",
+    "category": "Barbershop",
+    "niche": "Barbershop",
+    "city": "West Palm Beach",
+    "address": "1937 N Military Trl H, West Palm Beach, FL 33409",
+    "phone": "(561) 557-4194",
+    "tel": "+15615574194",
+    "email": "blingblingbarbershop1@gmail.com",
+    "socials": [
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/blingblingbarbershop1"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/blingblingbarbershop1/"
+      }
+    ],
+    "rating": "4.7",
+    "review_count": "128",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bling+Bling+Barber+Shop%2C+1937+N+Military+Trl+H%2C+West+Palm+Beach%2C+FL+33409",
+    "archetype": "beauty"
+  },
+  {
+    "id": "PBC-004",
+    "slug": "rnj-landscaping",
+    "business_name": "RNJ Landscaping & Lawn Care, LLC",
+    "category": "Landscaping / lawn care",
+    "niche": "Landscaping / lawn care",
+    "city": "Wellington",
+    "address": "10336 Trianon Pl, Wellington, FL 33449",
+    "phone": "(561) 398-7750",
+    "tel": "+15613987750",
+    "email": "rnjlandscapingfl@gmail.com",
+    "socials": [
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/rnjlandscaping/"
+      }
+    ],
+    "rating": "4.3",
+    "review_count": "52",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=RNJ+Landscaping+%26+Lawn+Care%2C+LLC%2C+10336+Trianon+Pl%2C+Wellington%2C+FL+33449",
+    "archetype": "home_services"
+  },
+  {
+    "id": "PBC-005",
+    "slug": "lous-spot-barber",
+    "business_name": "Lou's Spot Barber Shop",
+    "category": "Barbershop",
+    "niche": "Barbershop",
+    "city": "Royal Palm Beach",
+    "address": "11490 Okeechobee Blvd Suite 6, Royal Palm Beach, FL 33411",
+    "phone": "(561) 660-6216",
+    "tel": "+15616606216",
+    "email": "",
+    "socials": [
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/LousSpotBarberShop/"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/lous_spot_barbershop/"
+      },
+      {
+        "label": "Booksy",
+        "url": "https://booksy.com/en-us/673183_lous-spot-barbershop_barber-shop_15961_west-palm-beach"
+      }
+    ],
+    "rating": "4.4",
+    "review_count": "139",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Lou%27s+Spot+Barber+Shop%2C+11490+Okeechobee+Blvd+Suite+6%2C+Royal+Palm+Beach%2C+FL+33411",
+    "archetype": "beauty"
+  },
+  {
+    "id": "PBC-006",
+    "slug": "keinos-underated",
+    "business_name": "Keino's Underated Barber Studio",
+    "category": "Barbershop",
+    "niche": "Barbershop",
+    "city": "Boynton Beach",
+    "address": "454 N Federal Highway, Boynton Beach, FL 33435",
+    "phone": "(561) 200-4281",
+    "tel": "+15612004281",
+    "email": "",
+    "socials": [
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/p/Underated-Barber-Studio-61562713337925/"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/underatedbarberstudio/"
+      },
+      {
+        "label": "Booksy",
+        "url": "http://underatedbarberstudio.booksy.com/"
+      }
+    ],
+    "rating": "4.9",
+    "review_count": "199",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Keino%27s+Underated+Barber+Studio%2C+454+N+Federal+Highway%2C+Boynton+Beach%2C+FL+33435",
+    "archetype": "beauty"
+  },
+  {
+    "id": "PBC-007",
+    "slug": "andres-barber",
+    "business_name": "Andres Barber Shop",
+    "category": "Barbershop",
+    "niche": "Barbershop",
+    "city": "Lake Worth Beach",
+    "address": "2000 N Dixie Hwy Ste 1, Lake Worth Beach, FL 33460",
+    "phone": "(561) 469-2408",
+    "tel": "+15614692408",
+    "email": "",
+    "socials": [
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/andresbarbershop1561/"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/andresbarbershop561/"
+      },
+      {
+        "label": "Booksy",
+        "url": "https://booksy.com/en-us/1334051_andres-barber-shop_barber-shop_15952_lake-worth"
+      }
+    ],
+    "rating": "4.9",
+    "review_count": "116",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Andres+Barber+Shop%2C+2000+N+Dixie+Hwy+Ste+1%2C+Lake+Worth+Beach%2C+FL+33460",
+    "archetype": "beauty"
+  },
+  {
+    "id": "PBC-008",
+    "slug": "petes-crazy-grill",
+    "business_name": "Pete's Crazy Grill",
+    "category": "Restaurant (BBQ)",
+    "niche": "BBQ",
+    "city": "Riviera Beach",
+    "address": "2601 President Barack Obama Hwy, Riviera Beach, FL 33404",
+    "phone": "(561) 856-1294",
+    "tel": "+15618561294",
+    "email": "",
+    "socials": [
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/petescrazygrill/"
+      }
+    ],
+    "rating": "4.5",
+    "review_count": "236",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pete%27s+Crazy+Grill%2C+2601+President+Barack+Obama+Hwy%2C+Riviera+Beach%2C+FL+33404",
+    "archetype": "restaurant"
+  },
+  {
+    "id": "PBC-009",
+    "slug": "dragon-hot-pot",
+    "business_name": "Dragon Hot Pot & BBQ",
+    "category": "Restaurant (hot pot/BBQ)",
+    "niche": "Hot pot & BBQ",
+    "city": "West Palm Beach",
+    "address": "4611 Okeechobee Blvd Ste 108, West Palm Beach, FL 33417",
+    "phone": "(561) 619-8177",
+    "tel": "+15616198177",
+    "email": "",
+    "socials": [
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/p/Dragon-Hot-Pot-BBQ-61551356002596/"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/dragonhotpot.bbq/"
+      }
+    ],
+    "rating": "4.3",
+    "review_count": "188",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Dragon+Hot+Pot+%26+BBQ%2C+4611+Okeechobee+Blvd+Ste+108%2C+West+Palm+Beach%2C+FL+33417",
+    "archetype": "restaurant"
+  },
+  {
+    "id": "PBC-010",
+    "slug": "lox-box-tacos",
+    "business_name": "Lox Box Ricos Tacos Latin Food",
+    "category": "Food truck (Latin/tacos)",
+    "niche": "Latin tacos / food truck",
+    "city": "Riviera Beach",
+    "address": "6900 Barbour Road, Riviera Beach, FL 33404",
+    "phone": "(561) 667-3448",
+    "tel": "+15616673448",
+    "email": "",
+    "socials": [
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/p/The-Lox-Box-100068849061049"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/loxboxfoodtruck/"
+      }
+    ],
+    "rating": "4.9",
+    "review_count": "73",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Lox+Box+Ricos+Tacos+Latin+Food%2C+6900+Barbour+Road%2C+Riviera+Beach%2C+FL+33404",
+    "archetype": "restaurant"
+  }
+]

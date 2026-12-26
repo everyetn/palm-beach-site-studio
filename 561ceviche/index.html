@@ -1,0 +1,1455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>561CEVICHE | Authentic Peruvian Cevichería &amp; Coastal Kitchen in Royal Palm Beach</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect x='2' y='2' width='40' height='40' rx='10' fill='%23051822' stroke='%23F2B705' stroke-width='2'/%3E%3Cpolygon points='22,7 26.5,12.5 22,18 17.5,12.5' fill='%23C95335'/%3E%3Cpath d='M8 25C13 19.5 19 19.5 24 23.5C28.5 27 33 26 36.5 22' stroke='%2372B834' stroke-width='2.8' fill='none' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <meta name="description" content="561CEVICHE by Executive Chef Daniel Arevalo — authentic Lima coastal Peruvian cevichería in Royal Palm Beach, FL. Freshly cured mahi-mahi ceviche, leche de tigre, jalea mixta, wok-flambéed lomo saltado, chicha morada, and Sunday Lurín breakfast." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,800;1,9..144,500;1,9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --pacific: #082433;
+      --pacific-deep: #051822;
+      --pacific-mid: #0D354A;
+      --stucco: #FAF4E8;
+      --stucco-warm: #F2E7D3;
+      --paper: #FFFDF8;
+      --aji: #F2B705;
+      --aji-soft: #FBE59B;
+      --chicha: #6E1D3B;
+      --chicha-deep: #4E1128;
+      --lime: #72B834;
+      --terracotta: #C95335;
+      --ink: #17232A;
+      --muted: #52636D;
+      --line: rgba(8, 36, 51, 0.13);
+      --line-light: rgba(250, 244, 232, 0.16);
+      --shadow-soft: 0 18px 48px rgba(5, 24, 34, 0.12);
+      --shadow-deep: 0 28px 64px rgba(5, 24, 34, 0.36);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; overflow-x: hidden; }
+    body {
+      margin: 0;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--ink);
+      background: var(--stucco);
+      line-height: 1.62;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    h1, h2, h3, h4 {
+      font-family: 'Fraunces', Georgia, serif;
+      margin: 0;
+      letter-spacing: -0.02em;
+    }
+
+    /* Preview Bar */
+    #pbc-preview-bar {
+      background: #04131B;
+      color: var(--stucco);
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-size: 13px;
+      border-bottom: 2px solid var(--aji);
+      position: relative;
+      z-index: 60;
+    }
+    #pbc-preview-bar strong { color: var(--aji); font-weight: 700; }
+    #pbc-preview-bar a {
+      background: var(--aji);
+      color: var(--pacific-deep);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 12px;
+      letter-spacing: 0.02em;
+      transition: transform 0.18s ease, background 0.18s ease;
+    }
+    #pbc-preview-bar a:hover { transform: translateY(-1px); background: #ffd038; }
+
+    /* Sticky Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(8, 36, 51, 0.95);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(242, 183, 5, 0.24);
+    }
+    .nav-inner {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 13px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--stucco);
+    }
+    .brand-mark { width: 42px; height: 42px; flex-shrink: 0; }
+    .brand-text strong {
+      display: block;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 18px;
+      letter-spacing: 0.08em;
+      line-height: 1.05;
+      color: var(--stucco);
+    }
+    .brand-text span {
+      display: block;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--aji);
+      font-weight: 700;
+      margin-top: 2px;
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      color: rgba(250, 244, 232, 0.88);
+      font-size: 14px;
+      font-weight: 600;
+    }
+    nav a:not(.nav-cta):hover { color: var(--aji); }
+    .nav-cta {
+      background: var(--terracotta);
+      color: #FFFDF8;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 13px;
+      letter-spacing: 0.02em;
+      box-shadow: 0 8px 20px rgba(201, 83, 53, 0.34);
+      transition: transform 0.18s ease, background 0.18s ease;
+    }
+    .nav-cta:hover { transform: translateY(-1px); background: #d95d3e; }
+
+    /* Peruvian Woven Manta / Aguayo Divider */
+    .manta-runner {
+      width: 100%;
+      height: 24px;
+      overflow: hidden;
+      line-height: 0;
+      background: var(--pacific-deep);
+    }
+    .manta-runner svg { width: 100%; height: 24px; display: block; }
+
+    /* Hero — Lima Pacific Coast Meets Barranco Warmth */
+    .hero {
+      position: relative;
+      background:
+        radial-gradient(circle at 82% 18%, rgba(110, 29, 59, 0.38), transparent 44%),
+        radial-gradient(circle at 12% 85%, rgba(114, 184, 52, 0.16), transparent 42%),
+        linear-gradient(150deg, var(--pacific-deep) 0%, var(--pacific) 54%, #0C3245 100%);
+      color: var(--stucco);
+      padding: 58px 24px 72px;
+      overflow: hidden;
+    }
+    /* Subtle colonial Barranco tile grid behind hero */
+    .hero-tile-bg {
+      position: absolute;
+      inset: 0;
+      opacity: 0.055;
+      pointer-events: none;
+    }
+    .hero-grid {
+      position: relative;
+      z-index: 2;
+      max-width: 1220px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.06fr 0.94fr;
+      gap: 52px;
+      align-items: center;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--aji);
+      background: rgba(242, 183, 5, 0.11);
+      border: 1px solid rgba(242, 183, 5, 0.34);
+      padding: 7px 14px;
+      border-radius: 999px;
+      margin-bottom: 20px;
+    }
+    .eyebrow-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--lime);
+      box-shadow: 0 0 0 3px rgba(114, 184, 52, 0.28);
+    }
+    .hero h1 {
+      font-size: clamp(2.55rem, 4.6vw, 4.15rem);
+      line-height: 1.05;
+      font-weight: 800;
+      color: var(--stucco);
+      margin-bottom: 20px;
+    }
+    .hero h1 em {
+      font-style: italic;
+      color: var(--aji);
+      font-weight: 700;
+    }
+    .hero-lead {
+      font-size: 17px;
+      color: rgba(250, 244, 232, 0.86);
+      max-width: 560px;
+      margin: 0 0 28px;
+      line-height: 1.68;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 30px;
+    }
+    .btn-primary {
+      background: var(--aji);
+      color: var(--pacific-deep);
+      padding: 15px 28px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 15px;
+      letter-spacing: 0.01em;
+      box-shadow: 0 14px 32px rgba(242, 183, 5, 0.26);
+      transition: transform 0.18s ease, background 0.18s ease;
+    }
+    .btn-primary:hover { transform: translateY(-2px); background: #ffd038; }
+    .btn-outline {
+      background: rgba(250, 244, 232, 0.08);
+      color: var(--stucco);
+      padding: 15px 24px;
+      border-radius: 999px;
+      border: 1.5px solid rgba(250, 244, 232, 0.34);
+      font-weight: 700;
+      font-size: 15px;
+      transition: background 0.18s ease, border-color 0.18s ease;
+    }
+    .btn-outline:hover { background: rgba(250, 244, 232, 0.16); border-color: var(--aji); }
+
+    .hero-proof {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      padding-top: 22px;
+      border-top: 1px solid var(--line-light);
+    }
+    .proof-item span {
+      display: block;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.13em;
+      color: rgba(250, 244, 232, 0.68);
+      margin-bottom: 4px;
+      font-weight: 700;
+    }
+    .proof-item strong {
+      display: block;
+      font-size: 14.5px;
+      color: var(--stucco);
+      font-weight: 700;
+    }
+    .stars { color: var(--aji); letter-spacing: 2px; font-size: 14px; }
+
+    /* Barranco Arch Hero Visual */
+    .hero-visual {
+      position: relative;
+      padding: 12px 12px 34px 28px;
+    }
+    .barranco-arch-frame {
+      position: relative;
+      border-radius: 210px 210px 24px 24px;
+      overflow: hidden;
+      border: 4px solid rgba(242, 183, 5, 0.72);
+      box-shadow: var(--shadow-deep);
+      aspect-ratio: 4 / 3.45;
+      background: var(--pacific-deep);
+    }
+    .barranco-arch-frame::after {
+      content: "";
+      position: absolute;
+      inset: 10px;
+      border-radius: 198px 198px 16px 16px;
+      border: 1px solid rgba(250, 244, 232, 0.35);
+      pointer-events: none;
+    }
+    .barranco-arch-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+    .hero-inset-card {
+      position: absolute;
+      left: 0;
+      bottom: 8px;
+      width: 196px;
+      background: var(--paper);
+      color: var(--ink);
+      padding: 8px;
+      border-radius: 16px;
+      box-shadow: 0 20px 44px rgba(5, 24, 34, 0.42);
+      border: 2px solid var(--aji);
+    }
+    .hero-inset-card img {
+      width: 100%;
+      height: 112px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 8px;
+    }
+    .hero-inset-card span {
+      display: block;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--chicha);
+      font-weight: 700;
+    }
+    .hero-inset-card strong {
+      display: block;
+      font-family: 'Fraunces', serif;
+      font-size: 14px;
+      color: var(--pacific);
+      line-height: 1.2;
+    }
+    .chicha-seal {
+      position: absolute;
+      top: 16px;
+      right: 0;
+      background: linear-gradient(135deg, var(--chicha) 0%, var(--chicha-deep) 100%);
+      color: var(--stucco);
+      padding: 12px 16px;
+      border-radius: 14px;
+      border: 1.5px solid var(--aji);
+      box-shadow: 0 16px 34px rgba(5, 24, 34, 0.38);
+      text-align: right;
+    }
+    .chicha-seal span {
+      display: block;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--aji);
+      font-weight: 700;
+    }
+    .chicha-seal strong {
+      display: block;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #FFFDF8;
+    }
+
+    /* Info Ribbon */
+    .info-ribbon {
+      background: var(--paper);
+      border-bottom: 1px solid var(--line);
+    }
+    .info-ribbon-inner {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 18px 24px;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .ribbon-item {
+      border-left: 3px solid var(--terracotta);
+      padding-left: 14px;
+    }
+    .ribbon-item:nth-child(2) { border-left-color: var(--aji); }
+    .ribbon-item:nth-child(3) { border-left-color: var(--chicha); }
+    .ribbon-item:nth-child(4) { border-left-color: var(--lime); }
+    .ribbon-item span {
+      display: block;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--muted);
+      font-weight: 700;
+    }
+    .ribbon-item strong {
+      display: block;
+      font-size: 14.5px;
+      color: var(--pacific);
+      margin-top: 2px;
+    }
+
+    /* Shared Section Structure */
+    .section { padding: 78px 24px; }
+    .container { max-width: 1220px; margin: 0 auto; }
+    .kicker {
+      display: inline-block;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--chicha);
+      margin-bottom: 10px;
+    }
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 28px;
+      margin-bottom: 40px;
+      flex-wrap: wrap;
+    }
+    .section-head h2 {
+      font-size: clamp(2.05rem, 3.3vw, 3rem);
+      color: var(--pacific);
+      line-height: 1.08;
+    }
+    .section-sub {
+      max-width: 470px;
+      margin: 0;
+      color: var(--muted);
+      font-size: 15.5px;
+    }
+
+    /* Cultural Pillar Section — El Ritual de la Cevichería */
+    .ritual-section {
+      background:
+        radial-gradient(circle at 100% 0%, rgba(242, 183, 5, 0.13), transparent 36%),
+        radial-gradient(circle at 0% 100%, rgba(110, 29, 59, 0.08), transparent 36%),
+        var(--stucco);
+    }
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 20px;
+      margin-bottom: 28px;
+    }
+    .pillar-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-top: 5px solid var(--lime);
+      border-radius: 18px;
+      padding: 24px 22px;
+      box-shadow: var(--shadow-soft);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .pillar-card.aji { border-top-color: var(--aji); }
+    .pillar-card.terracotta { border-top-color: var(--terracotta); }
+    .pillar-card.chicha { border-top-color: var(--chicha); }
+    .pillar-num {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--muted);
+    }
+    .pillar-card h3 {
+      font-size: 21px;
+      color: var(--pacific);
+      line-height: 1.18;
+    }
+    .pillar-es {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--terracotta);
+      font-style: italic;
+    }
+    .pillar-card p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.62;
+    }
+
+    /* UNESCO Intangible Cultural Heritage Medallion Bar */
+    .unesco-bar {
+      background: linear-gradient(120deg, var(--pacific) 0%, var(--pacific-mid) 65%, var(--chicha-deep) 100%);
+      color: var(--stucco);
+      border-radius: 20px;
+      padding: 24px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      border: 1px solid rgba(242, 183, 5, 0.36);
+      box-shadow: var(--shadow-soft);
+    }
+    .unesco-left {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+    .unesco-medallion {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 50%;
+      background: rgba(242, 183, 5, 0.14);
+      border: 2px solid var(--aji);
+      display: grid;
+      place-items: center;
+    }
+    .unesco-bar span {
+      display: block;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--aji);
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .unesco-bar p {
+      margin: 0;
+      font-size: 14.5px;
+      color: rgba(250, 244, 232, 0.9);
+      max-width: 760px;
+    }
+    .unesco-bar .unesco-tag {
+      flex-shrink: 0;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      background: var(--aji);
+      color: var(--pacific-deep);
+      padding: 9px 16px;
+      border-radius: 999px;
+    }
+
+    /* Interactive Coastal Menu */
+    .menu-section {
+      background: var(--stucco-warm);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .menu-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 30px;
+    }
+    .tab-btn {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 13.5px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      padding: 12px 20px;
+      border-radius: 999px;
+      border: 1.5px solid rgba(8, 36, 51, 0.22);
+      background: var(--paper);
+      color: var(--pacific);
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .tab-btn:hover { border-color: var(--chicha); color: var(--chicha); }
+    .tab-btn.active {
+      background: var(--pacific);
+      color: var(--aji);
+      border-color: var(--pacific);
+      box-shadow: 0 10px 24px rgba(8, 36, 51, 0.22);
+    }
+    .menu-panel { display: none; }
+    .menu-panel.active {
+      display: grid;
+      grid-template-columns: 0.92fr 1.08fr;
+      gap: 28px;
+      align-items: stretch;
+    }
+    .menu-feature-photo {
+      position: relative;
+      border-radius: 22px;
+      overflow: hidden;
+      min-height: 410px;
+      box-shadow: var(--shadow-soft);
+      border: 2px solid rgba(8, 36, 51, 0.12);
+      background: var(--pacific-deep);
+    }
+    .menu-feature-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .menu-feature-caption {
+      position: absolute;
+      inset: auto 0 0 0;
+      padding: 36px 24px 24px;
+      background: linear-gradient(180deg, rgba(5, 24, 34, 0) 0%, rgba(5, 24, 34, 0.92) 55%, rgba(5, 24, 34, 0.97) 100%);
+      color: var(--stucco);
+    }
+    .menu-feature-caption span {
+      display: inline-block;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--aji);
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .menu-feature-caption h3 {
+      font-size: 26px;
+      color: #FFFDF8;
+      margin-bottom: 6px;
+    }
+    .menu-feature-caption p {
+      margin: 0;
+      font-size: 14px;
+      color: rgba(250, 244, 232, 0.85);
+    }
+
+    .dish-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      align-content: start;
+    }
+    .dish-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 20px;
+      transition: transform 0.18s ease, border-color 0.18s ease;
+    }
+    .dish-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--terracotta);
+    }
+    .dish-tag {
+      display: inline-block;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--chicha);
+      background: rgba(110, 29, 59, 0.09);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .dish-card h4 {
+      font-size: 19px;
+      color: var(--pacific);
+      margin-bottom: 6px;
+      line-height: 1.2;
+    }
+    .dish-card p {
+      margin: 0;
+      font-size: 13.8px;
+      color: var(--muted);
+      line-height: 1.56;
+    }
+    .heat-note {
+      grid-column: 1 / -1;
+      background: var(--pacific);
+      color: var(--stucco);
+      border-radius: 14px;
+      padding: 15px 18px;
+      font-size: 13.8px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      border-left: 4px solid var(--aji);
+    }
+    .heat-note strong { color: var(--aji); }
+    .heat-note a { color: var(--aji); font-weight: 800; }
+
+    /* Chef Daniel Arevalo & Barranco Story */
+    .story-section { background: var(--stucco); }
+    .story-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.05fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .story-body h2 {
+      font-size: clamp(2rem, 3.2vw, 2.9rem);
+      color: var(--pacific);
+      line-height: 1.1;
+      margin-bottom: 18px;
+    }
+    .story-body p {
+      margin: 0 0 16px;
+      color: var(--muted);
+      font-size: 15.5px;
+    }
+    .story-quote {
+      margin: 22px 0;
+      padding: 18px 22px;
+      background: var(--paper);
+      border-left: 4px solid var(--chicha);
+      border-radius: 0 14px 14px 0;
+      font-family: 'Fraunces', serif;
+      font-style: italic;
+      font-size: 19px;
+      color: var(--pacific);
+      line-height: 1.45;
+      box-shadow: var(--shadow-soft);
+    }
+    .story-quote cite {
+      display: block;
+      margin-top: 8px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-style: normal;
+      font-size: 12px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--terracotta);
+      font-weight: 700;
+    }
+    .perks-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 22px;
+    }
+    .perk {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      padding: 12px 14px;
+      border-radius: 12px;
+      font-size: 13.8px;
+      font-weight: 700;
+      color: var(--pacific);
+    }
+    .perk-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--lime);
+      flex-shrink: 0;
+    }
+
+    .story-gallery {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      grid-template-rows: 215px 215px;
+      gap: 14px;
+    }
+    .gallery-tile {
+      border-radius: 18px;
+      overflow: hidden;
+      position: relative;
+      border: 2px solid rgba(8, 36, 51, 0.1);
+      box-shadow: var(--shadow-soft);
+    }
+    .gallery-tile.tall {
+      grid-row: 1 / span 2;
+      border-radius: 120px 120px 18px 18px;
+      border-color: rgba(201, 83, 53, 0.38);
+    }
+    .gallery-tile img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .gallery-label {
+      position: absolute;
+      left: 12px;
+      bottom: 12px;
+      background: rgba(5, 24, 34, 0.86);
+      color: var(--stucco);
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      border: 1px solid rgba(242, 183, 5, 0.45);
+    }
+
+    /* Guest Reviews — Deep Chicha Morada & Pacific Band */
+    .reviews-section {
+      background:
+        radial-gradient(circle at 15% 20%, rgba(110, 29, 59, 0.55), transparent 46%),
+        linear-gradient(155deg, var(--pacific-deep) 0%, var(--pacific) 100%);
+      color: var(--stucco);
+    }
+    .reviews-section .kicker { color: var(--aji); }
+    .reviews-section h2 { color: var(--stucco); }
+    .reviews-section .section-sub { color: rgba(250, 244, 232, 0.78); }
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+    .review-card {
+      background: rgba(250, 244, 232, 0.07);
+      border: 1px solid rgba(242, 183, 5, 0.24);
+      border-radius: 18px;
+      padding: 26px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+    .review-card p {
+      margin: 0;
+      font-family: 'Fraunces', serif;
+      font-size: 18px;
+      line-height: 1.5;
+      color: #FFFDF8;
+    }
+    .review-author {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--aji);
+      font-weight: 700;
+    }
+
+    /* Visit & Hours */
+    .visit-section { background: var(--stucco); }
+    .visit-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 26px;
+    }
+    .visit-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 36px 34px;
+      box-shadow: var(--shadow-soft);
+    }
+    .visit-card.dark {
+      background: linear-gradient(155deg, var(--pacific) 0%, var(--pacific-deep) 100%);
+      color: var(--stucco);
+      border-color: rgba(242, 183, 5, 0.34);
+    }
+    .visit-card h3 {
+      font-size: 30px;
+      color: var(--pacific);
+      margin-bottom: 14px;
+    }
+    .visit-card.dark h3 { color: var(--stucco); }
+    .contact-line { margin: 0 0 12px; font-size: 16px; }
+    .contact-phone {
+      display: inline-block;
+      font-family: 'Fraunces', serif;
+      font-size: 30px;
+      font-weight: 800;
+      color: var(--chicha);
+      margin: 4px 0 14px;
+    }
+    .contact-phone:hover { color: var(--terracotta); }
+    .social-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 20px;
+    }
+    .social-link {
+      padding: 10px 16px;
+      border-radius: 999px;
+      background: var(--stucco);
+      border: 1px solid var(--line);
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--pacific);
+      transition: all 0.18s ease;
+    }
+    .social-link:hover { background: var(--pacific); color: var(--aji); border-color: var(--pacific); }
+    .hours-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      padding: 14px 0;
+      border-bottom: 1px solid var(--line-light);
+      font-size: 15px;
+    }
+    .hours-row strong { color: var(--aji); }
+
+    footer {
+      background: var(--pacific-deep);
+      color: rgba(250, 244, 232, 0.78);
+      text-align: center;
+      padding: 28px 20px;
+      font-size: 13.5px;
+      border-top: 3px solid var(--terracotta);
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 1024px) {
+      .hero-grid, .story-grid, .menu-panel.active, .visit-grid {
+        grid-template-columns: 1fr;
+      }
+      .pillars-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .info-ribbon-inner { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .reviews-grid { grid-template-columns: 1fr; }
+      .unesco-bar { flex-direction: column; align-items: flex-start; }
+    }
+    @media (max-width: 720px) {
+      nav a:not(.nav-cta) { display: none; }
+      .nav-inner { padding: 12px 16px; }
+      .hero { padding: 38px 16px 56px; }
+      .hero-proof { grid-template-columns: 1fr; gap: 12px; }
+      .hero-visual { padding: 8px 0 32px; }
+      .barranco-arch-frame { border-radius: 140px 140px 20px 20px; }
+      .barranco-arch-frame::after { border-radius: 130px 130px 14px 14px; }
+      .hero-inset-card { width: 154px; left: 8px; bottom: 0; }
+      .hero-inset-card img { height: 84px; }
+      .chicha-seal { top: 8px; right: 8px; padding: 9px 12px; }
+      .info-ribbon-inner, .pillars-grid, .dish-grid, .perks-grid {
+        grid-template-columns: 1fr;
+      }
+      .story-gallery {
+        grid-template-columns: 1fr;
+        grid-template-rows: 240px 200px 200px;
+      }
+      .gallery-tile.tall { grid-row: auto; border-radius: 90px 90px 18px 18px; }
+      .section { padding: 56px 16px; }
+      .visit-card { padding: 26px 20px; }
+      .menu-feature-photo { min-height: 290px; }
+    }
+  </style>
+</head>
+<body>
+  <div id="pbc-preview-bar">
+    <span>Custom preview built for <strong>561CEVICHE</strong></span>
+    <a href="/palm-beach-site-studio/claim/561ceviche/">Claim This Website &rarr;</a>
+  </div>
+
+  <header>
+    <div class="nav-inner">
+      <a href="#top" class="brand">
+        <svg class="brand-mark" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="40" height="40" rx="10" fill="#051822" stroke="#F2B705" stroke-width="2"/>
+          <!-- Peruvian Chakana / Andean Cross & Pacific Wave -->
+          <polygon points="22,7 26.5,12.5 22,18 17.5,12.5" fill="#C95335"/>
+          <circle cx="22" cy="12.5" r="2" fill="#FAF4E8"/>
+          <path d="M8 25C13 19.5 19 19.5 24 23.5C28.5 27 33 26 36.5 22" stroke="#72B834" stroke-width="2.6" stroke-linecap="round"/>
+          <path d="M8 31.5C13 26.5 19 26.5 24 30C28.5 33 33 32 36.5 28.5" stroke="#F2B705" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>
+        <div class="brand-text">
+          <strong>561CEVICHE</strong>
+          <span>Lima Coastal Cevichería</span>
+        </div>
+      </a>
+      <nav>
+        <a href="#ritual">The Ritual</a>
+        <a href="#menu">Coastal Menu</a>
+        <a href="#story">Chef Daniel</a>
+        <a href="#reviews">Guest Love</a>
+        <a href="#visit">Hours &amp; Visit</a>
+        <a href="tel:5612384243" class="nav-cta">Call (561) 238-4243</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="top" class="hero">
+    <!-- Subtle Barranco Colonial Azulejo Tile Pattern -->
+    <svg class="hero-tile-bg" width="100%" height="100%" aria-hidden="true">
+      <defs>
+        <pattern id="barranco-tile" width="64" height="64" patternUnits="userSpaceOnUse">
+          <path d="M32 4 L60 32 L32 60 L4 32 Z" fill="none" stroke="#F2B705" stroke-width="1"/>
+          <circle cx="32" cy="32" r="9" fill="none" stroke="#FAF4E8" stroke-width="1"/>
+          <path d="M0 0 L12 12 M64 0 L52 12 M0 64 L12 52 M64 64 L52 52" stroke="#72B834" stroke-width="1"/>
+        </pattern>
+      </defs>
+      <rect width="100%" height="100%" fill="url(#barranco-tile)"/>
+    </svg>
+
+    <div class="hero-grid">
+      <div>
+        <div class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          Lima, Perú &rarr; Royal Palm Beach, FL
+        </div>
+        <h1>Lima’s Coast, <em>Cured Fresh</em> in Bright Limón Sutil.</h1>
+        <p class="hero-lead">
+          Fresh-cut mahi-mahi and plump shrimp cured the second you order in bright Peruvian leche de tigre — plated with sweet camote, giant Andean choclo, and crunchy cancha alongside crispy jalea mixta, wok-flambéed lomo saltado, and Sunday Lurín breakfast.
+        </p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn-primary">Explore the Peruvian Menu &rarr;</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=561CEVICHE%2C+1155+Royal+Palm+Beach+Blvd%2C+Royal+Palm+Beach%2C+FL+33411" target="_blank" rel="noopener" class="btn-outline">Directions &amp; Patio</a>
+        </div>
+        <div class="hero-proof">
+          <div class="proof-item">
+            <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            <strong>4.8 &middot; 410 Local Reviews</strong>
+          </div>
+          <div class="proof-item">
+            <span>Table Welcome</span>
+            <strong>Complimentary Warm Soup</strong>
+          </div>
+          <div class="proof-item">
+            <span>Executive Chef &amp; Owner</span>
+            <strong>Daniel Arevalo</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="barranco-arch-frame">
+          <img src="./img/hero-ceviche.jpg" alt="Authentic Peruvian ceviche plated in ceramic stoneware with choclo corn, glazed camote sweet potato, crispy calamari, and cancha at 561CEVICHE" />
+        </div>
+        <div class="hero-inset-card">
+          <img src="./img/leche-de-tigre.jpg" alt="Vibrant Peruvian Leche de Tigre al Ají Amarillo served cold with red onion and cancha" />
+          <span>Cured to Order</span>
+          <strong>Leche de Tigre &amp; Ají Amarillo</strong>
+        </div>
+        <div class="chicha-seal">
+          <span>Peruvian Tradition</span>
+          <strong>Fresh Limón Sutil Daily</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Andean Manta / Aguayo Woven Textile Runner -->
+  <div class="manta-runner" aria-hidden="true">
+    <svg viewBox="0 0 1200 24" preserveAspectRatio="none">
+      <defs>
+        <pattern id="manta-weave" width="60" height="24" patternUnits="userSpaceOnUse">
+          <rect width="60" height="24" fill="#082433"/>
+          <rect y="0" width="60" height="3" fill="#F2B705"/>
+          <rect y="3" width="60" height="2" fill="#6E1D3B"/>
+          <rect y="19" width="60" height="2" fill="#C95335"/>
+          <rect y="21" width="60" height="3" fill="#F2B705"/>
+          <polygon points="15,5 25,12 15,19 5,12" fill="#C95335"/>
+          <polygon points="15,8 20,12 15,16 10,12" fill="#FAF4E8"/>
+          <polygon points="45,5 55,12 45,19 35,12" fill="#72B834"/>
+          <polygon points="45,8 50,12 45,16 40,12" fill="#F2B705"/>
+          <rect x="29" y="10" width="2" height="4" fill="#FAF4E8"/>
+        </pattern>
+      </defs>
+      <rect width="1200" height="24" fill="url(#manta-weave)"/>
+    </svg>
+  </div>
+
+  <!-- Info Ribbon -->
+  <div class="info-ribbon">
+    <div class="info-ribbon-inner">
+      <div class="ribbon-item">
+        <span>Royal Palm Beach</span>
+        <strong>1155 Royal Palm Beach Blvd</strong>
+      </div>
+      <div class="ribbon-item">
+        <span>Mon–Sat Kitchen</span>
+        <strong>Mon–Thu 11:30–9 &middot; Fri–Sat 11:30–10</strong>
+      </div>
+      <div class="ribbon-item">
+        <span>Sunday Tradition</span>
+        <strong>Lurín Breakfast Opens at 9:00 AM</strong>
+      </div>
+      <div class="ribbon-item">
+        <span>Coastal Patio</span>
+        <strong>Dog-Friendly Outdoor Seating</strong>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cultural Pillars — El Ritual de la Cevichería -->
+  <section id="ritual" class="section ritual-section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="kicker">El Ritual de la Cevichería</span>
+          <h2>Four Pillars of True Peruvian Coastal Cooking</h2>
+        </div>
+        <p class="section-sub">
+          From Miraflores and Barranco to Royal Palm Beach, great Peruvian ceviche isn’t marinated hours ahead — it’s a lively, made-to-order balance of citrus, chili heat, crunch, and coastal warmth.
+        </p>
+      </div>
+
+      <div class="pillars-grid">
+        <div class="pillar-card">
+          <span class="pillar-num">01 &middot; The Citrus Cure</span>
+          <h3>Leche de Tigre</h3>
+          <span class="pillar-es">“Tiger’s Milk” — never pre-made</span>
+          <p>Freshly squeezed key lime (limón sutil), Peruvian ají limo, red onion sliced en pluma, cilantro, and chilled fish essence — tossed with your fish the moment you order.</p>
+        </div>
+        <div class="pillar-card aji">
+          <span class="pillar-num">02 &middot; The Sacred Trio</span>
+          <h3>Choclo, Cancha &amp; Camote</h3>
+          <span class="pillar-es">Crunch, sweet &amp; bright acidity</span>
+          <p>Tender giant Andean choclo corn, salty toasted cancha serrana, and honey-glazed sweet potato (camote) cool the spice and give every bite classic Lima texture.</p>
+        </div>
+        <div class="pillar-card terracotta">
+          <span class="pillar-num">03 &middot; Chifa &amp; Nikkei</span>
+          <h3>Wok Flame &amp; Raw Bar</h3>
+          <span class="pillar-es">Peru’s living culinary crossroads</span>
+          <p>Delicate Japanese-Peruvian tiraditos in golden ají amarillo sit side-by-side with smoky Chinese-Peruvian Lomo Saltado seared over high wok flame.</p>
+        </div>
+        <div class="pillar-card chicha">
+          <span class="pillar-num">04 &middot; Glass &amp; Table</span>
+          <h3>Chicha Morada &amp; Soul</h3>
+          <span class="pillar-es">Purple corn &amp; family hospitality</span>
+          <p>House-brewed spiced purple corn chicha morada with pineapple, cinnamon, clove, and fresh lime — paired with our complimentary warm house soup at every table.</p>
+        </div>
+      </div>
+
+      <div class="unesco-bar">
+        <div class="unesco-left">
+          <div class="unesco-medallion" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+              <polygon points="14,2 17,9 24,9 18.5,13.5 20.5,21 14,16.5 7.5,21 9.5,13.5 4,9 11,9" stroke="#F2B705" stroke-width="1.8" fill="rgba(242,183,5,0.22)"/>
+            </svg>
+          </div>
+          <div>
+            <span>UNESCO Intangible Cultural Heritage &middot; Inscribed December 2023</span>
+            <p>Peruvian Ceviche is officially recognized by UNESCO as an expression of Peru’s traditional cuisine — celebrating coastal fishermen, vibrant ajíes, and the joy of gathering around a shared table.</p>
+          </div>
+        </div>
+        <span class="unesco-tag">100% Made to Order</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive 4-Tab Peruvian Coastal Menu -->
+  <section id="menu" class="section menu-section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="kicker">La Carta Costeña &middot; Prepared Fresh</span>
+          <h2>Our Peruvian Coastal Menu</h2>
+        </div>
+        <p class="section-sub">
+          Explore our raw bar ceviches, golden ají amarillo tiraditos, high-flame criollo wok plates, and beloved Sunday Lurín breakfast.
+        </p>
+      </div>
+
+      <div class="menu-tabs" role="tablist">
+        <button class="tab-btn active" data-tab="ceviches" role="tab" aria-selected="true">Ceviches &amp; Leche de Tigre</button>
+        <button class="tab-btn" data-tab="tiraditos" role="tab" aria-selected="false">Tiraditos, Jalea &amp; Causas</button>
+        <button class="tab-btn" data-tab="wok" role="tab" aria-selected="false">Wok &amp; Criollo Classics</button>
+        <button class="tab-btn" data-tab="drinks" role="tab" aria-selected="false">Chicha Morada, Sunday &amp; Sweets</button>
+      </div>
+
+      <!-- Tab 1: Ceviches & Leche de Tigre -->
+      <div class="menu-panel active" id="tab-ceviches">
+        <div class="menu-feature-photo">
+          <img src="./img/hero-ceviche.jpg" alt="Fresh Peruvian fish and shrimp ceviche with choclo, sweet potato, crispy calamari, and cancha" />
+          <div class="menu-feature-caption">
+            <span>Raw Bar Signature</span>
+            <h3>Ceviche de Pescado y Camarones</h3>
+            <p>Catch-of-the-day mahi-mahi and plump shrimp cured to order in bright limón sutil, Peruvian ají, glazed camote, giant choclo, and crunchy cancha.</p>
+          </div>
+        </div>
+        <div class="dish-grid">
+          <div class="dish-card">
+            <span class="dish-tag">House Favorite</span>
+            <h4>Ceviche de Pescado y Camarones</h4>
+            <p>Fresh mahi-mahi and tender shrimp cured in zesty key lime with thinly sliced red onion, sweet camote, giant Peruvian choclo corn, and toasted cancha.</p>
+          </div>
+          <div class="dish-card">
+            <span class="dish-tag">Lima Raw Bar</span>
+            <h4>Leche de Tigre Clásica</h4>
+            <p>Peru’s invigorating citrus-and-ají tiger’s milk served ice-cold with tender cubes of fresh fish, red onion, cilantro, and crispy cancha.</p>
+          </div>
+          <div class="dish-card">
+            <span class="dish-tag">Shareable Flight</span>
+            <h4>Ceviche Trio Sampler</h4>
+            <p>Three signature Peruvian cures in one vibrant tasting flight — highlighting classic limón sutil, golden ají amarillo, and coastal spice.</p>
+          </div>
+          <div class="dish-card">
+            <span class="dish-tag">Coastal Medley</span>
+            <h4>Ceviche Mixto</h4>
+            <p>A generous Pacific medley of catch-of-the-day fish, shrimp, and mixed seafood tossed to order in our bright house lime-and-ají marinade.</p>
+          </div>
+          <div class="heat-note">
+            <span><strong>Choose Your Lima Heat:</strong> Mild, Medium, or Classic Peruvian Ají Limo Spice — cured the moment you order.</span>
+            <a href="tel:5612384243">Ask Today’s Catch: (561) 238-4243 &rarr;</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab 2: Tiraditos, Jalea & Causas -->
+      <div class="menu-panel" id="tab-tiraditos">
+        <div class="menu-feature-photo">
+          <img src="./img/jalea-mixta.jpg" alt="Crispy Peruvian Jalea Mixta fried seafood platter with golden yuca" />
+          <div class="menu-feature-caption">
+            <span>Crispy &amp; Delicate Coastal Plates</span>
+            <h3>Jalea Mixta &amp; Tiradito</h3>
+            <p>Golden-fried mixed seafood crowned with zesty salsa criolla and hot fried yuca, alongside silky Nikkei-style raw fish bathed in ají amarillo.</p>
+          </div>
+        </div>
+        <div class="dish-grid">
+          <div class="dish-card">
+            <span class="dish-tag">Nikkei Classic</span>
+            <h4>Tiradito al Ají Amarillo</h4>
+            <p>Silky hand-sliced raw fish dressed in fresh Peruvian key lime and velvety golden ají amarillo citrus emulsion — no onions, pure clean flavor.</p>
+          </div>
+          <div class="dish-card">
+            <span class="dish-tag">Crispy &amp; Shareable</span>
+            <h4>Jalea Mixta</h4>
+            <p>Golden-fried mixed seafood platter crowned with bright red-onion salsa criolla, tartar, and hot crisp fried yuca.</p>
+          </div>
+          <div class="dish-card">
+            <span class="dish-tag">Lima Tradition</span>
+            <h4>Causa Limeña &amp; Papa a la Huancaína</h4>
+            <p>Velvety Peruvian yellow-potato classics — whipped with lime and ají amarillo or draped in creamy golden huancaína sauce.</p>
+          </div>
+          <div class="dish-card">
+            <span class="dish-tag">Guest Favorite</span>
+            <h4>Tamales Peruanos</h4>
+            <p>Savory steamed Peruvian corn masa served warm alongside crisp, lime-dressed red-onion salsa criolla.</p>
+          </div>
+          <div class="heat-note">
+            <span><strong>Complimentary Welcome:</strong> Every dine-in table begins with a steaming bowl of our house Peruvian soup.</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab 3: Wok & Criollo Classics -->
+      <div class="menu-panel" id="tab-wok">
+        <div class="menu-feature-photo">
+          <img src="./img/lomo-saltado.jpg" alt="Wok-flambéed Peruvian Lomo Saltado with beef, red onions, tomatoes, golden fries, and steamed rice" />
+          <div class="menu-feature-caption">
+            <span>Chifa Wok &amp; Criollo Kitchen</span>
+            <h3>Lomo Saltado Clásico</h3>
+            <p>High-flame wok-seared beef strips tossed with crisp red onions, ripe tomatoes, soy, and vinegar — plated with golden fries and fluffy white rice.</p>
+          </div>
+        </div>
+        <div class="dish-grid">
+          <div class="dish-card">
+            <span class="dish-tag">Wok-Flambéed Icon</span>
+            <h4>Lomo Saltado</h4>
+            <p>Tender strips of beef seared over high flame with red onions, tomatoes, soy, and vinegar — served with golden fries and steamed rice. Also available with shrimp.</p>
+          </div>
+          <div class="dish-card">
+            <span class="dish-tag">Velvety &amp; Bold</span>
+            <h4>Tallarín a la Huancaína</h4>
+            <p>Al dente pasta bathed in our rich Peruvian ají amarillo cheese sauce — comforting, vibrant, and deeply flavorful.</p>
+          </div>
+          <div class="dish-card">
+            <span class="dish-tag">Hearty Criollo</span>
+            <h4>Tacu Tacu a lo Pobre</h4>
+            <p>Crispy pan-seared rice and seasoned Peruvian canary beans topped the traditional Lima way for a full coastal feast.</p>
+          </div>
+          <div class="dish-card">
+            <span class="dish-tag">Concert Night Favorite</span>
+            <h4>Dine-In &amp; Easy Takeout</h4>
+            <p>Minutes from the iThink Financial Amphitheatre — stop in for a smoky criollo dinner before the show or call ahead for fast pickup.</p>
+          </div>
+          <div class="heat-note">
+            <span><strong>Seared Over High Flame:</strong> Every wok dish is cooked fresh to order for true Peruvian Chifa smokiness.</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab 4: Chicha Morada, Sunday & Sweets -->
+      <div class="menu-panel" id="tab-drinks">
+        <div class="menu-feature-photo">
+          <img src="./img/shrimp-ceviche.jpg" alt="Coastal lime-kissed shrimp and Peruvian table specialties at 561CEVICHE" />
+          <div class="menu-feature-caption">
+            <span>Sundays from 9:00 AM &middot; House Refreshers</span>
+            <h3>Sunday Lurín Breakfast &amp; Chicha Morada</h3>
+            <p>Gather the family on Sunday morning for crispy Pan con Chicharrón, warm tamales, house-brewed spiced purple corn Chicha Morada, and rich Peruvian chocolate cake.</p>
+          </div>
+        </div>
+        <div class="dish-grid">
+          <div class="dish-card">
+            <span class="dish-tag">Sundays at 9 AM</span>
+            <h4>Sunday Lurín Breakfast</h4>
+            <p>Our beloved Sunday morning Peruvian breakfast tradition — come early, settle onto our breezy patio, and linger with family.</p>
+          </div>
+          <div class="dish-card">
+            <span class="dish-tag">Morning Legend</span>
+            <h4>Pan con Chicharrón</h4>
+            <p>Crispy slow-cooked pork piled onto warm crusty bread with sweet glazed camote slices and zesty red-onion salsa criolla.</p>
+          </div>
+          <div class="dish-card">
+            <span class="dish-tag">Peruvian Refreshers</span>
+            <h4>Chicha Morada, Maracuyá &amp; Inca Kola</h4>
+            <p>House-brewed purple corn chicha morada spiced with pineapple, cinnamon, clove, and lime — plus bright passionfruit juice and golden Inca Kola.</p>
+          </div>
+          <div class="dish-card">
+            <span class="dish-tag">House Dessert</span>
+            <h4>Torta de Chocolate</h4>
+            <p>Rich, moist Peruvian chocolate layer cake — the sweet finish Royal Palm Beach regulars ask for every visit.</p>
+          </div>
+          <div class="heat-note">
+            <span><strong>Bring Your Pup Too:</strong> Our breezy outdoor patio is dog-friendly all week long.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Andean Manta Runner 2 -->
+  <div class="manta-runner" aria-hidden="true">
+    <svg viewBox="0 0 1200 24" preserveAspectRatio="none">
+      <rect width="1200" height="24" fill="url(#manta-weave)"/>
+    </svg>
+  </div>
+
+  <!-- Chef Daniel Arevalo & Story -->
+  <section id="story" class="section story-section">
+    <div class="container story-grid">
+      <div class="story-body">
+        <span class="kicker">Hospitality the Peruvian Way</span>
+        <h2>Chef Daniel Arevalo’s Coastal Table in Royal Palm Beach.</h2>
+        <p>
+          Led by Executive Chef &amp; Owner <strong>Daniel Arevalo</strong> right on Royal Palm Beach Blvd near the iThink Financial Amphitheatre, 561CEVICHE brings the unhurried warmth of a neighborhood Lima cevichería to Palm Beach County — starting every dine-in table with a complimentary bowl of warm house soup.
+        </p>
+        <blockquote class="story-quote">
+          “Bright key lime, real Peruvian ají, and scratch-made criollo comfort — cooked fresh the moment you sit down, the way coastal Lima tastes.”
+          <cite>561CEVICHE &middot; Royal Palm Beach, FL</cite>
+        </blockquote>
+        <p>
+          Whether you’re dropping in at lunch for freshly cured mahi-mahi ceviche and a cold glass of chicha morada, sharing smoky lomo saltado before a concert, or bringing the whole family for Sunday morning Lurín breakfast on our dog-friendly patio, you’re always welcomed like family.
+        </p>
+        <div class="perks-grid">
+          <div class="perk"><span class="perk-dot"></span> Complimentary Warm Soup</div>
+          <div class="perk"><span class="perk-dot"></span> Dog-Friendly Outdoor Patio</div>
+          <div class="perk"><span class="perk-dot"></span> Sunday Lurín Breakfast at 9 AM</div>
+          <div class="perk"><span class="perk-dot"></span> Dine-In &amp; Fast Takeout</div>
+        </div>
+      </div>
+
+      <div class="story-gallery">
+        <div class="gallery-tile tall">
+          <img src="./img/tiradito.jpg" alt="Peruvian coastal platter with choclo, cancha, chifles, and yuca" />
+          <span class="gallery-label">Choclo &amp; Cancha</span>
+        </div>
+        <div class="gallery-tile">
+          <img src="./img/lomo-saltado.jpg" alt="Wok-flambéed Peruvian Lomo Saltado with fries and rice" />
+          <span class="gallery-label">Lomo Saltado</span>
+        </div>
+        <div class="gallery-tile">
+          <img src="./img/jalea-mixta.jpg" alt="Crispy Peruvian Jalea Mixta seafood platter" />
+          <span class="gallery-label">Jalea Mixta</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guest Love -->
+  <section id="reviews" class="section reviews-section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="kicker">4.8 Stars &middot; 410 Local Reviews</span>
+          <h2>Loved Across Royal Palm Beach</h2>
+        </div>
+        <p class="section-sub">
+          From Peruvian food lovers craving real leche de tigre to neighborhood families gathering every Sunday morning.
+        </p>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div>
+            <div class="stars" style="margin-bottom: 12px;">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>“The Lurín breakfast and ceviches, like the mahi-mahi and shrimp, are highly recommended for their excellent flavors.”</p>
+          </div>
+          <span class="review-author">Verified Royal Palm Beach Guest</span>
+        </div>
+        <div class="review-card">
+          <div>
+            <div class="stars" style="margin-bottom: 12px;">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>“Wonderful food… the ceviche, tamales, and dessert were super delicious!!!”</p>
+          </div>
+          <span class="review-author">Verified Local Diner</span>
+        </div>
+        <div class="review-card">
+          <div>
+            <div class="stars" style="margin-bottom: 12px;">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>“The authentic Peruvian dishes, such as the lomo saltado, are exquisite.”</p>
+          </div>
+          <span class="review-author">Verified Palm Beach Guest</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hours & Visit -->
+  <section id="visit" class="section visit-section">
+    <div class="container visit-grid">
+      <div class="visit-card">
+        <span class="kicker">Visit the Cevichería</span>
+        <h3>561CEVICHE</h3>
+        <p class="contact-line"><strong>1155 Royal Palm Beach Blvd</strong><br />Royal Palm Beach, FL 33411</p>
+        <a href="tel:5612384243" class="contact-phone">(561) 238-4243</a>
+        <p class="contact-line" style="color: var(--muted);">Email: <a href="mailto:561ceviche@gmail.com" style="color: var(--pacific); font-weight: 700;">561ceviche@gmail.com</a></p>
+        <div class="social-row">
+          <a href="https://www.google.com/maps/search/?api=1&query=561CEVICHE%2C+1155+Royal+Palm+Beach+Blvd%2C+Royal+Palm+Beach%2C+FL+33411" target="_blank" rel="noopener" class="social-link">Open in Google Maps</a>
+          <a href="https://www.instagram.com/561ceviche/" target="_blank" rel="noopener" class="social-link">Instagram</a>
+          <a href="https://www.facebook.com/561ceviche" target="_blank" rel="noopener" class="social-link">Facebook</a>
+        </div>
+      </div>
+
+      <div class="visit-card dark">
+        <span class="kicker" style="color: var(--lime);">Kitchen Hours</span>
+        <h3>Come Hungry. Leave Happy.</h3>
+        <div class="hours-row">
+          <span>Monday – Thursday</span>
+          <strong>11:30 AM – 9:00 PM</strong>
+        </div>
+        <div class="hours-row">
+          <span>Friday – Saturday</span>
+          <strong>11:30 AM – 10:00 PM</strong>
+        </div>
+        <div class="hours-row">
+          <span>Sunday (Lurín Breakfast &amp; Lunch)</span>
+          <strong>9:00 AM – 7:00 PM</strong>
+        </div>
+        <p style="margin-top: 20px; font-size: 14px; color: rgba(250, 244, 232, 0.8);">
+          Walk-ins welcome daily. Breezy outdoor patio seating is open and dog-friendly. Call ahead for takeout or Sunday morning family tables.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 561CEVICHE &middot; Executive Chef Daniel Arevalo &middot; 1155 Royal Palm Beach Blvd, Royal Palm Beach, FL 33411 &middot; (561) 238-4243
+  </footer>
+
+  <script>
+    document.querySelectorAll('.tab-btn').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        document.querySelectorAll('.tab-btn').forEach(function (b) {
+          b.classList.remove('active');
+          b.setAttribute('aria-selected', 'false');
+        });
+        document.querySelectorAll('.menu-panel').forEach(function (p) {
+          p.classList.remove('active');
+        });
+        btn.classList.add('active');
+        btn.setAttribute('aria-selected', 'true');
+        var panel = document.getElementById('tab-' + btn.getAttribute('data-tab'));
+        if (panel) panel.classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>
